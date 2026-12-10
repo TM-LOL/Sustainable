@@ -155,3 +155,9 @@ body.gate header,body.gate footer{display:none}body.gate .signin{min-height:100v
 
 /* smaller footer logo */
 .flogo{height:40px;margin-bottom:10px}
+
+/* center photo backgrounds (home hero and member login) */
+.hero{background:linear-gradient(105deg,rgba(18,28,66,.9),rgba(27,42,94,.5)),url(../assets/images/hero.jpg) center/cover,#121c42}
+.signin{background:linear-gradient(rgba(18,28,66,.6),rgba(18,28,66,.78)),url(../assets/images/hero.jpg) center/cover,#121c42}
+/* hero logo: top right, out of the headline's way */
+.herologo{top:28px;right:20px;transform:none;width:170px;padding:10px;border-radius:14px}
