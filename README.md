@@ -36,3 +36,13 @@ All grants are stored in `data/internal-grants.json`, grouped by budget year. To
 - `status` is one of `completed`, `ongoing`, `inactive` (shown as "Inactive – Deadline Passed") or `tbc` (shown as "Status to be confirmed").
 - `team` is a list of groups, each with a `role` label (for example "Co-Principal Investigators" or "Research Team Members") and a list of `names`.
 - A new year looks like: `{"year":2027,"projects":[ ... ]}`.
+
+## Projects sections and facilities (all data-driven)
+Each page reads a JSON file in `data/`. Add a record to the list and the page, filters and counts update. Leave out any field you do not know; nothing is shown for missing fields.
+- `external-projects.json`: external projects (`label`, `topic`, `title`, `pi`, `coinv`, `institutions`, `code`, `grant_date`, `deadline`, `status`).
+- `consultancy-projects.json`: consultancy (`client`, `label`, `area`, `title`, `pi`, `experts`, `grant_date`, `status`).
+- `technology-transfer.json`: technology transfer projects (`category`, `year`, `title`, `pi`, `copi`, `members`).
+- `community-engagement.json`: activities (`type` = Training, Seminar or Workshop; `date_text`, `year`, `venue`, `org`, `internal`, `topics`, `outcome`). Do not guess missing years.
+- `infrastructure.json`: `available`, `procurement` and `planned` equipment. Move an item between stages only when the change is confirmed (planned, under_procurement, delivered, installed, commissioned, operational).
+- Facility photographs go in `assets/images/facilities/`: `3d-printer.jpg`, `workstations.jpg`, `interactive-classroom.jpg`, `meeting-room.jpg`.
+- Budgets and other financial figures are intentionally not stored in these public files.
