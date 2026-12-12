@@ -410,3 +410,13 @@ footer .copy p{margin:0}
 .stages li.now{background:var(--navy);border-color:var(--navy);color:#fff}.stages li.now:after{color:var(--gold-l)}
 .card.eq{gap:10px}.card.eq h3{font-size:17px}
 .fcat{margin:36px 0 14px;color:var(--navy)}
+
+/* facilities: numbered status stages and planned laboratory areas */
+.stages li{display:inline-flex;align-items:center;gap:7px}
+.stages li b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--alt);color:var(--navy);font-size:11px}
+.stages li.now b{background:var(--gold);color:var(--navy-d)}
+.stages li.done{background:#f6f7fa;color:var(--navy)}.stages li.done b{background:var(--navy);color:#fff}
+.labs5{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.labs5 li{background:#fff;border:1px solid var(--silver);border-top:4px solid var(--gold);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.labs5 b{color:var(--navy);font-size:15.5px;line-height:1.3}.labs5 span{font-size:14px;color:var(--mut);line-height:1.5}
+.card.eq .ctag{margin-bottom:2px}
