@@ -44,5 +44,5 @@ Each page reads a JSON file in `data/`. Add a record to the list and the page, f
 - `technology-transfer.json`: technology transfer projects (`category`, `year`, `title`, `pi`, `copi`, `members`).
 - `community-engagement.json`: activities (`type` = Training, Seminar or Workshop; `date_text`, `year`, `venue`, `org`, `internal`, `topics`, `outcome`). Do not guess missing years.
 - `infrastructure.json`: `available`, `procurement` and `planned` equipment. Move an item between stages only when the change is confirmed (planned, under_procurement, delivered, installed, commissioned, operational).
-- Facility photographs go in `assets/images/facilities/`: `3d-printer.jpg`, `workstations.jpg`, `interactive-classroom.jpg`, `meeting-room.jpg`.
+- Facility photographs go in `assets/images/facilities/` and are named `3d-printer`, `workstations`, `interactive-classroom` and `meeting-room`, with the extension `.webp` (`.jpg`, `.jpeg` or `.png` also work). Upload them with **Add file > Upload files**, not **Create new file**.
 - Budgets and other financial figures are intentionally not stored in these public files.
