@@ -1,0 +1,32 @@
+{
+ "_note": "Consultancy projects. Client names are shown as text labels. Financial data is intentionally not stored.",
+ "projects": [
+  {
+   "id": "con-furtu",
+   "client": "FURTU",
+   "label": "Environmental and Social Impact Assessment",
+   "area": "Environmental and Social Impact Assessment",
+   "title": "Consultancy Services for Environmental and Social Impact Assessment Study of the Abijata-Shala Soda Ash S.C. Project",
+   "pi": "Dr. Abebe Worku",
+   "grant_date": "9 February 2021",
+   "status": "ongoing"
+  },
+  {
+   "id": "con-etre",
+   "client": "ETRE",
+   "label": "Low-Speed Weigh-in-Motion System",
+   "area": "Equipment Testing and Commissioning",
+   "title": "Consultancy Service for Supply, Installation, Commissioning and Testing of Low-Speed Weigh-in-Motion System",
+   "pi": "Dr. Ali Shemsedin",
+   "experts": [
+    "Mr. Tewodros Ali",
+    "Dr. Belete Sirhabizu",
+    "Mr. Fekade Walle",
+    "Dr. Milkias Berhanu",
+    "Dr. Melaku Desta"
+   ],
+   "grant_date": "15 July 2017",
+   "status": "ongoing"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "_note": "External projects. status: ongoing | completed. Fields with no value are simply omitted. Financial data is intentionally not stored.",
+ "projects": [
+  {
+   "id": "ext-rainwater",
+   "label": "Rooftop Rainwater Harvesting",
+   "topic": "Sustainable Water Technologies",
+   "title": "Design, Construction and Application of Low-Cost Rooftop Rainwater Harvesting Technologies for Domestic Use in Ethiopia and Production of a Guideline Document",
+   "code": "EA-14/28-1/22",
+   "institutions": [
+    "CBChE",
+    "AASTU",
+    "EWTI"
+   ],
+   "grant_date": "10 June 2022",
+   "status": "ongoing"
+  },
+  {
+   "id": "ext-electrochem",
+   "label": "Electrochemical Science and Innovative Materials",
+   "topic": "Electrochemical Materials",
+   "title": "Electrochemical Science and Innovative Materials for Sustainable Africa Development",
+   "pi": "Dr. Getachew Adam",
+   "status": "ongoing"
+  },
+  {
+   "id": "ext-solar-jobs",
+   "label": "Solar Jobs for Young Women",
+   "topic": "Solar Energy and Gender",
+   "title": "Solar Jobs for Young Woman",
+   "pi": "Dr. Getachew Adam",
+   "coinv": [
+    "Dr. Abebe"
+   ],
+   "grant_date": "1 July 2024",
+   "deadline": "31 October 2028",
+   "status": "ongoing"
+  },
+  {
+   "id": "ext-leap-re",
+   "label": "Europe–Africa Renewable Energy Partnership",
+   "topic": "Renewable Energy Partnerships",
+   "title": "Long-Term Europe–Africa Partnership on Renewable Energy: Energy Village, LEAP-RE",
+   "pi": "Dr. Getachew Adam",
+   "grant_date": "6 June 2022",
+   "status": "ongoing"
+  },
+  {
+   "id": "ext-impact-he",
+   "label": "International Higher Education Cooperation",
+   "topic": "Higher Education Cooperation",
+   "title": "Capacity Building for Synergies, Impact Assessment and Management of International Higher Education Cooperation Funds (IMPACT HE)",
+   "pi": "Dr. Tsedekech",
+   "grant_date": "11 January 2024",
+   "deadline": "31 December 2028",
+   "status": "ongoing"
+  },
+  {
+   "id": "ext-drought",
+   "label": "Climate Change and Hydrological Drought Assessment",
+   "topic": "Climate Change and Water Resources",
+   "title": "Assessment of Climate Change Impacts on Meteorological, Agricultural and Hydrological Droughts in the Upper Blue Nile River Basin, Ethiopia",
+   "pi": "Dr. Getachew Tegegne",
+   "coinv": [
+    "Assefa Melesse"
+   ],
+   "grant_date": "6 June 2022",
+   "deadline": "1 June 2024",
+   "status": "ongoing"
+  },
+  {
+   "id": "ext-wind",
+   "label": "Small-Scale Wind Turbine Development",
+   "topic": "Small-Scale Wind Energy",
+   "title": "Design, Model and Analysis of Small-Scale Wind Turbine for Water Pumping and Household Electrification for Small Communities",
+   "pi": "Dr. Milkias Berhanu",
+   "status": "ongoing"
+  },
+  {
+   "id": "ext-edu-abcm",
+   "label": "Student-Centred Higher Education Collaboration",
+   "topic": "Higher Education Cooperation",
+   "title": "Capacity Building on Student-Centred Synergy Education in Cameroon, Ethiopia, Mauritius and Mozambique (EDU-ABCM)",
+   "pi": "Dr. Yalew W/amanuel",
+   "status": "ongoing"
+  }
+ ]
+}

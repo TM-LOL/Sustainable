@@ -1,0 +1,45 @@
+{
+ "_note": "Technology transfer projects. Add further projects to the list as they are documented.",
+ "projects": [
+  {
+   "id": "tt-uil-2022",
+   "category": "University–Industry Linkage (UIL)",
+   "year": 2022,
+   "title": "University–Industry Linkage (UIL) – 2022",
+   "pi": "Dr. Abebe Worku",
+   "copi": [
+    {
+     "name": "Ajanaw Fenta",
+     "affiliation": "EWTI"
+    }
+   ],
+   "members": [
+    {
+     "name": "Negussie Gashaye"
+    },
+    {
+     "name": "Arkbom Hailu"
+    },
+    {
+     "name": "Dinku Seyoum"
+    },
+    {
+     "name": "Tamene Hailu",
+     "affiliation": "EWTI"
+    },
+    {
+     "name": "Chalchisa Milkisa"
+    },
+    {
+     "name": "Bimerew Bizualem"
+    },
+    {
+     "name": "Mesfine Tafesse"
+    },
+    {
+     "name": "Musin Kelel"
+    }
+   ]
+  }
+ ]
+}

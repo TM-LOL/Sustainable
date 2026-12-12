@@ -1,0 +1,78 @@
+{
+ "_note": "Facilities and infrastructure. Stages: planned > under_procurement > delivered > installed > commissioned > operational. Change a status only when confirmed.",
+ "available": [
+  {
+   "id": "fac-3d",
+   "title": "3D Printing and Prototyping",
+   "description": "The Center has one 3D printer. It is available as a technical resource that can support prototyping, engineering design, model fabrication and practical development activities where applicable.",
+   "image": "assets/images/facilities/3d-printer.jpg",
+   "alt": "The Center’s 3D printer"
+  },
+  {
+   "id": "fac-workstations",
+   "title": "Postgraduate Workstations",
+   "description": "Dedicated postgraduate workstations provide an environment for research, academic work, technical analysis, and collaboration among postgraduate students and researchers.",
+   "image": "assets/images/facilities/workstations.jpg",
+   "alt": "Postgraduate workstations at the Center"
+  },
+  {
+   "id": "fac-classrooms",
+   "title": "Interactive Learning and Training Facilities",
+   "description": "SECoE’s interactive classrooms support modern teaching, technical training, academic presentations, and hybrid learning. Equipped with digital screens, cameras, and microphones, these spaces facilitate interactive sessions and live-streamed activities, enabling participation beyond the physical classroom.",
+   "image": "assets/images/facilities/interactive-classroom.jpg",
+   "alt": "Interactive classroom with digital screens"
+  },
+  {
+   "id": "fac-meeting",
+   "title": "Meeting and Collaboration Spaces",
+   "description": "Dedicated meeting spaces provide an environment for research discussions, institutional meetings, project coordination, and collaboration with academic and industry partners.",
+   "image": "assets/images/facilities/meeting-room.jpg",
+   "alt": "Meeting room at the Center"
+  }
+ ],
+ "procurement": [
+  {
+   "id": "pr-wind-solar-trainer",
+   "title": "Wind and Solar Energy Comprehensive Trainer",
+   "application": "Integrated wind and solar energy training.",
+   "relevance": "Renewable energy generation and hybrid energy system experimentation.",
+   "status": "under_procurement"
+  },
+  {
+   "id": "pr-mixer",
+   "title": "High-Speed Mixer (Overhead Stirrer)",
+   "application": "Laboratory mixing and material preparation.",
+   "relevance": "Preparation of experimental materials, suspensions, and mixtures.",
+   "status": "under_procurement"
+  },
+  {
+   "id": "pr-biomass-unit",
+   "title": "Computer-Controlled Biomass Process Unit",
+   "application": "Biomass processing and process experimentation.",
+   "relevance": "Biomass conversion, process monitoring, and experimental process control.",
+   "status": "under_procurement"
+  },
+  {
+   "id": "pr-wind-gen",
+   "title": "Wind Energy Generator Training Device",
+   "application": "Wind energy generation and practical training.",
+   "relevance": "Wind energy conversion and generator performance experiments.",
+   "status": "under_procurement"
+  },
+  {
+   "id": "pr-solar-kit",
+   "title": "Solar Teaching Experiment Kit",
+   "application": "Solar photovoltaic education and experimentation.",
+   "relevance": "Solar energy conversion and practical photovoltaic experiments.",
+   "status": "under_procurement"
+  },
+  {
+   "id": "pr-reactor",
+   "title": "1 L Chemical Laboratory Jacketed Glass Reactor Vessel with Digital Display",
+   "application": "Controlled laboratory reactions and material processing.",
+   "relevance": "Experimental synthesis and process development.",
+   "status": "under_procurement"
+  }
+ ],
+ "planned": []
+}

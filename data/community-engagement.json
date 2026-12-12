@@ -1,0 +1,150 @@
+{
+ "_note": "Community engagement activities. type: Training | Seminar | Workshop. Omit any field that is not known (do not guess dates or years). internal:true marks Center-internal organizers.",
+ "activities": [
+  {
+   "id": "ce-generator",
+   "title": "Generator Maintenance",
+   "type": "Training",
+   "org": "ETRE",
+   "internal": false,
+   "venue": "ETRE",
+   "topics": "Generator operation, preventive maintenance, and troubleshooting.",
+   "outcome": "Enhanced generator maintenance and operational reliability skills."
+  },
+  {
+   "id": "ce-analytics",
+   "title": "Data Analytics and Visualization",
+   "type": "Training",
+   "org": "ETRE",
+   "internal": false,
+   "venue": "ETRE",
+   "topics": "Data analysis tools, visualization techniques, and reporting.",
+   "outcome": "Improved data interpretation and decision-making capability."
+  },
+  {
+   "id": "ce-gis",
+   "title": "GIS for Crash and Traffic Mapping",
+   "type": "Training",
+   "org": "ETRE",
+   "internal": false,
+   "venue": "ETRE",
+   "topics": "GIS applications, traffic mapping, and spatial data analysis.",
+   "outcome": "Enhanced traffic data management and mapping skills."
+  },
+  {
+   "id": "ce-spc-daylight",
+   "title": "Statistical Process Control",
+   "type": "Training",
+   "org": "Daylight Engineering",
+   "internal": false,
+   "date_text": "17 September 2025",
+   "date": "2025-09-17",
+   "year": 2025,
+   "venue": "Daylight Engineering",
+   "topics": "Process efficiency, quality monitoring, and decision-making.",
+   "outcome": "Improved process monitoring and quality control practices."
+  },
+  {
+   "id": "ce-green-energy",
+   "title": "Green Energy Development",
+   "type": "Seminar",
+   "org": "Anega Energies",
+   "internal": false,
+   "date_text": "2 November 2018",
+   "date": "2018-11-02",
+   "year": 2018,
+   "venue": "SE",
+   "topics": "Manufacturing – AEM; pyrolysis and gasifiers; stoves, pellets, charcoal buyback, and circular sustainability.",
+   "outcome": "Increased awareness of sustainable energy technologies and circular economy approaches."
+  },
+  {
+   "id": "ce-adv-manufacturing",
+   "title": "Advanced Manufacturing Cell",
+   "type": "Seminar",
+   "org": "VPRTT, SECoE",
+   "internal": true,
+   "date_text": "1 December 2025",
+   "date": "2025-12-01",
+   "year": 2025,
+   "venue": "SE",
+   "topics": "Advanced manufacturing systems, smart manufacturing technologies, and industrial applications.",
+   "outcome": "Increased awareness of advanced manufacturing technologies and applications."
+  },
+  {
+   "id": "ce-sugar",
+   "title": "Industry–Academia Workshop on Strengthening Collaboration between AASTU and the Sugar Industry",
+   "type": "Workshop",
+   "org": "Sugar Industry Group",
+   "internal": false,
+   "date_text": "24 February 2026",
+   "date": "2026-02-24",
+   "year": 2026,
+   "venue": "SE",
+   "topics": "Ethiopian sugar industry overview, future direction, and the role of joint research with the university.",
+   "outcome": "Strengthened collaboration opportunities between academia and industry and initiated documentation of challenges facing the sugar industries."
+  },
+  {
+   "id": "ce-curriculum",
+   "title": "Internal Curriculum Validation Workshop",
+   "type": "Workshop",
+   "org": "SECoE",
+   "internal": true,
+   "date_text": "18 March 2026",
+   "date": "2026-03-18",
+   "year": 2026,
+   "venue": "SE",
+   "topics": "Curriculum review, academic quality assurance, and program improvement.",
+   "outcome": "Improved curriculum alignment with industry and academic requirements."
+  },
+  {
+   "id": "ce-tud-training",
+   "title": "Sustainable Engineering Education Training Program with TU Dresden",
+   "type": "Training",
+   "org": "SECoE",
+   "internal": true,
+   "date_text": "15 April",
+   "venue": "SE",
+   "topics": "Sustainable engineering education and teaching methodologies.",
+   "outcome": "Enhanced capacity in sustainable engineering education delivery."
+  },
+  {
+   "id": "ce-tud-workshop",
+   "title": "Sustainable Engineering Education",
+   "type": "Workshop",
+   "org": "TU Dresden",
+   "internal": false,
+   "date_text": "16–18 March",
+   "venue": "SE",
+   "topics": "Research opportunities abroad, networking with researchers, research collaboration development, and research presentations by a professor and PhD students.",
+   "outcome": "Improved awareness of international academic opportunities and strengthened research networking and collaboration skills."
+  },
+  {
+   "id": "ce-ai",
+   "title": "Introduction to Artificial Intelligence for Smart Manufacturing Firms",
+   "type": "Training",
+   "org": "Metal Manufacturing Firm",
+   "internal": false
+  },
+  {
+   "id": "ce-plc",
+   "title": "Automation and Programmable Logic Controllers (PLCs)",
+   "type": "Training",
+   "org": "Metal Manufacturing Firm",
+   "internal": false
+  },
+  {
+   "id": "ce-spc-metal",
+   "title": "Statistical Process Control (SPC)",
+   "type": "Training",
+   "org": "Metal Manufacturing Firm",
+   "internal": false
+  },
+  {
+   "id": "ce-marketing",
+   "title": "Marketing",
+   "type": "Training",
+   "org": "Metal Manufacturing Firm",
+   "internal": false
+  }
+ ]
+}
