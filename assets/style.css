@@ -375,3 +375,38 @@ footer .copy p{margin:0}
 .gg{margin-top:10px}.gg h4{margin:0 0 2px;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
 .gg p{margin:0;font-size:14.5px;line-height:1.55;color:var(--fg)}
 @media(max-width:640px){.gbar{margin:0 -20px}.gc{padding:16px}}
+
+/* ===== projects sections: external, consultancy, technology transfer, community ===== */
+.lintro{max-width:780px;margin:0 0 20px;font-size:16.5px;line-height:1.7;color:var(--fg)}
+.gtools.lp{margin-top:6px}
+.ggrid.one{grid-template-columns:minmax(0,820px)}
+.gnone{grid-column:1/-1}
+.gc.wide{gap:14px}
+.ctag{align-self:flex-start;display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#7d5f17;background:#fbf6e6;border:1px solid var(--gold-l);border-radius:5px;padding:3px 9px}
+.cfull{margin:-4px 0 0;font-size:14px;line-height:1.5;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cinst{margin:0;font-size:14px;color:var(--fg)}.cinst b{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin-right:6px}
+.client{font-weight:800;font-size:13px;letter-spacing:.08em;color:var(--gold-l);background:var(--navy-d);border-radius:5px;padding:5px 12px}
+.aff{font-size:11px;font-weight:700;letter-spacing:.05em;color:#7d5f17;background:#fbf6e6;border:1px solid var(--gold-l);border-radius:4px;padding:0 6px;margin-left:2px}
+.etype{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;border-radius:999px;padding:3px 11px;border:1px solid}
+.etype.training{background:#e8ecf7;color:#1b2a5e;border-color:#aab6dd}
+.etype.seminar{background:#f6ecd2;color:#6b4f10;border-color:#dcc58a}
+.etype.workshop{background:#efe7fa;color:#4a2a82;border-color:#c9b5ea}
+.intl{font-size:11.5px;font-weight:700;color:#3c4350;background:#eceef2;border:1px solid #c5c9d1;border-radius:5px;padding:2px 8px}
+.cmeta{margin:0;display:grid;gap:6px}.cmeta div{display:flex;gap:10px;align-items:baseline}
+.cmeta dt{flex:0 0 auto;min-width:92px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.cmeta dd{margin:0;font-size:15px;color:var(--fg)}.muted{color:var(--mut);font-size:13px}
+/* facilities */
+.fgrid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card.fac{padding:0;overflow:hidden;gap:0}
+.fimg{position:relative;aspect-ratio:16/10;background:linear-gradient(150deg,var(--navy),var(--navy-d));display:grid;place-items:center;border-bottom:4px solid var(--gold);overflow:hidden}
+.fimg span{font-size:54px;color:var(--gold);opacity:.55}
+.fimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card.fac:hover .fimg img{transform:scale(1.04)}
+.fbody{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.fbody h3{margin:4px 0 0;font-size:20px}.fbody p{margin:0;font-size:15.5px;line-height:1.65;color:var(--fg)}
+.stages{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 auto 28px;padding:0}
+.stages li{font-size:12.5px;font-weight:600;color:var(--mut);border:1px solid var(--silver);background:#fff;border-radius:999px;padding:5px 14px}
+.stages li:not(:last-child):after{content:"›";margin-left:12px;color:var(--gold)}
+.stages li.now{background:var(--navy);border-color:var(--navy);color:#fff}.stages li.now:after{color:var(--gold-l)}
+.card.eq{gap:10px}.card.eq h3{font-size:17px}
+.fcat{margin:36px 0 14px;color:var(--navy)}
