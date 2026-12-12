@@ -1,0 +1,319 @@
+{
+ "_note": "Internal research grants by budget year. status: completed | ongoing | inactive (Inactive – Deadline Passed) | tbc (Status to be confirmed). team roles are shown exactly as listed. To add a year or project, add an object here; the page updates automatically.",
+ "years": [
+  {
+   "year": 2021,
+   "projects": [
+    {
+     "ref": "IG 16/2021",
+     "title": "Sustainable Renewable Resources Optimization in Un-electrified Regions of Ethiopia",
+     "pi": "Dr. Abraham Debebe Woldeyohannes",
+     "status": "completed",
+     "team": [
+      {
+       "role": "Co-Investigators and Members",
+       "names": [
+        "Dereje Engida",
+        "Tigabu Abebe"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IG 18/2021",
+     "title": "Understanding the Prospects of Hydropower Reservoir Systems under Present and Future Hydro-Climatic Variability in the Genale-Dawa Basin, Ethiopia",
+     "pi": "Mr. Elias Bezabeh Tegenie",
+     "status": "completed"
+    },
+    {
+     "ref": "IG 19/2021",
+     "title": "Computational and Experimental Analysis and Performance Improvement of the Pump as a Turbine for Micro-Hydropower Applications",
+     "pi": "Dr. Misrak Girma",
+     "status": "completed",
+     "team": [
+      {
+       "role": "Co-Investigators",
+       "names": [
+        "Abdulbasit Nasir",
+        "Dr. Edessa Dribsa"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IG 24/2021",
+     "title": "Stabilization of Weak Expansive Subgrade Soil Using Plant-Based Additives",
+     "pi": "Dr. Fitsum Tesfaye",
+     "status": "completed",
+     "team": [
+      {
+       "role": "Research Team Members",
+       "names": [
+        "Dr. Elyas Assefa",
+        "Dr. Girma Gonfa",
+        "Ayenew Yihune",
+        "Yitayou Eshete",
+        "Alemu Deba",
+        "Belachew G/wold",
+        "Teshome Birhanu",
+        "Asfachew Belete",
+        "Derara Neguse",
+        "Nigist Abera",
+        "Tizeta Eredachew",
+        "Amare Yeshaneh",
+        "Oliyad Megersa",
+        "Tariku Bekele",
+        "Wondimu Medo"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "projects": [
+    {
+     "ref": "IG 28/2022",
+     "title": "Improving the Combustion Performance of Jatropha, Soybean and Castor Biofuels and Their Blends in a Single-Cylinder Compression-Ignition Engine",
+     "pi": "Dr. Dinku Seyoum",
+     "status": "tbc",
+     "team": [
+      {
+       "role": "Co-Principal Investigators",
+       "names": [
+        "Teshome Goa",
+        "Atsedemariam Ayalew",
+        "Tewodros Taye",
+        "Michael Bate"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IG 15/2022",
+     "title": "Nanostructured Semiconductor Materials for Photovoltaic and Photo/Electrochemical Catalytic Renewable Fuel Generation: Synthesis, Characterization and Device Fabrication",
+     "pi": "Dr. Getachew Adam",
+     "status": "completed",
+     "team": [
+      {
+       "role": "Co-Principal Investigators",
+       "names": [
+        "Mesfin Atlaw"
+       ]
+      },
+      {
+       "role": "Research Team Members",
+       "names": [
+        "Samueal Abicho",
+        "Dawit Tibebu",
+        "Getasilie Asefa"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IG 30/2022",
+     "title": "Assessment of Climate Change Impacts on Meteorological, Agricultural and Hydrological Extremes in the Upper Blue Nile River Basin, Ethiopia",
+     "pi": "Dr. Getachew Tegegne",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Co-Principal Investigators",
+       "names": [
+        "Assefa M. Melese"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IG 28/2022",
+     "title": "Designing Improved Renewable Energy (Wind Energy) Integration to the Grid Based on Power Network Reliability Responses",
+     "pi": "Dr. Teshome Goa",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Co-Principal Investigators",
+       "names": [
+        "Dinku Seyoum",
+        "Tewodros Getachew",
+        "Yarred Tassew",
+        "Wondowosen Wube"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IG 32/2022",
+     "title": "Development of a Solar Box Cooker for a One-Size Family and Comparison of Cooker Performance and Cooking Quality",
+     "pi": "Mr. Arkbom Hailu",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Research Team Members",
+       "names": [
+        "Mr. Solomon Tibebu",
+        "Mr. Feyera Gobena"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IG 29/2022",
+     "title": "Evaluation of Remotely Sensed Actual Evapotranspiration Products for Water Availability Assessment in Urban-Rural Continuum Catchments: The Case of Akaki Catchment, Ethiopia",
+     "pi": "Dr. Yohannes Degu",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Co-Principal Investigators",
+       "names": [
+        "Abebe Worku"
+       ]
+      },
+      {
+       "role": "Research Team Members",
+       "names": [
+        "Getahun Kebede"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "projects": [
+    {
+     "ref": "IGP 010/2023",
+     "title": "Soil Erosion Estimation and Risk Assessment",
+     "pi": "Dr. Israel Tessema",
+     "status": "inactive"
+    },
+    {
+     "ref": "IGP 015/2023",
+     "title": "Numerical and Experimental Investigation of Small-Scale Wind Turbines with Blended Airfoils for Horizontal-Axis Rotation",
+     "pi": "Dr. Aklilu Tesfamichael",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Co-Principal Investigators",
+       "names": [
+        "Dr. Belayneh Yitayew"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IGP 014/2023",
+     "title": "Simultaneous Extraction and Transesterification of Non-Edible Oilseed Triglycerides for Biodiesel Production Using Renewable-Resource-Derived Heterogeneous Catalysts",
+     "pi": "Dr. Ali Shemsedin",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Co-Principal Investigators",
+       "names": [
+        "Amsalu Gosu",
+        "Dr. Belacew Zegale"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "projects": [
+    {
+     "ref": "IRG 20/2024",
+     "title": "Experimental Investigation on the Effect of Nanobiochar Additives in Croton macropcarpus Biodiesel-Diesel Blends with Antioxidants on the Performance and Emission Characteristics of CI Engines",
+     "pi": "Dr. Samson Mekbib",
+     "status": "completed",
+     "team": [
+      {
+       "role": "Research Team Members",
+       "names": [
+        "Adem Siraj"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "projects": [
+    {
+     "ref": "IRG 32/2024",
+     "title": "Wind Energy Forecasting for Uncertainty Reduction and Grid Integration Using Deep Learning Methods",
+     "pi": "Dr. Milkias Berhanu",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Research Team Members",
+       "names": [
+        "Dr. Kemal Ibrahim",
+        "Issaias Gidey (PhD Candidate)"
+       ]
+      }
+     ]
+    },
+    {
+     "ref": "IRG 33/2024",
+     "title": "Impacts of Climate and Land Use/Land Cover Changes on River Flow, Soil Erosion and Hydropower in the Upper Awash Basin",
+     "pi": "Dr. Mulugeta Admas",
+     "status": "ongoing",
+     "team": [
+      {
+       "role": "Research Team Members",
+       "names": [
+        "Abraha Baraki",
+        "Honey Mohammed"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "projects": [
+    {
+     "ref": "IRG 27/2026",
+     "title": "Comparative Assessment of Total Cost of Ownership and Decarbonization Potential of Electric and Compressed Natural Gas Vehicles against Conventional Vehicles, and Electric Vehicle User Experience Survey in Ethiopia",
+     "pi": "Dr. Adem Siraj",
+     "status": "ongoing"
+    },
+    {
+     "ref": "IRG 30/2026",
+     "title": "Experimental and Numerical Investigation of Latent Heat Storage Performance Enhanced by Metal Foam with Nanoparticles for Solar-Powered Cooling",
+     "pi": "Dr. Melaku Desta",
+     "status": "ongoing"
+    },
+    {
+     "ref": "IRG 32/2026",
+     "title": "Service-Constrained Optimization of Off-Grid Solar EV Fast Charging and Battery Selection along Ethiopian Corridors",
+     "pi": "Dr. Mintesinot Gizaw",
+     "status": "ongoing"
+    },
+    {
+     "ref": "IRG 28/2026",
+     "title": "Synthesis, Characterization and Performance Evaluation of Activated-Carbon-Supported CaO Nanoparticles and Bifunctional Heterogeneous Catalysts for Biodiesel Production",
+     "pi": "Dr. Kibebe Sahile",
+     "status": "ongoing"
+    },
+    {
+     "ref": "IRG 29/2026",
+     "title": "An Alternative Approach to Sustainable Electricity Generation Using Earth's Gravity",
+     "pi": "Mr. Yoseph Antonios",
+     "status": "ongoing"
+    },
+    {
+     "ref": "IRG 31/2026",
+     "title": "Biomass-Derived Activated Carbon/NiO Composite Electrode for Sustainable and High-Performance Supercapacitors",
+     "pi": "Dr. Aselfech Sorsa",
+     "status": "ongoing"
+    }
+   ]
+  }
+ ]
+}
