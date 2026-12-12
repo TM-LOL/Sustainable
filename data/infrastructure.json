@@ -5,28 +5,28 @@
    "id": "fac-3d",
    "title": "3D Printing and Prototyping",
    "description": "The Center has one 3D printer. It is available as a technical resource that can support prototyping, engineering design, model fabrication and practical development activities where applicable.",
-   "image": "assets/images/facilities/3d-printer.jpg",
+   "image": "assets/images/facilities/3d-printer",
    "alt": "The Center’s 3D printer"
   },
   {
    "id": "fac-workstations",
    "title": "Postgraduate Workstations",
    "description": "Dedicated postgraduate workstations provide an environment for research, academic work, technical analysis, and collaboration among postgraduate students and researchers.",
-   "image": "assets/images/facilities/workstations.jpg",
+   "image": "assets/images/facilities/workstations",
    "alt": "Postgraduate workstations at the Center"
   },
   {
    "id": "fac-classrooms",
    "title": "Interactive Learning and Training Facilities",
    "description": "SECoE’s interactive classrooms support modern teaching, technical training, academic presentations, and hybrid learning. Equipped with digital screens, cameras, and microphones, these spaces facilitate interactive sessions and live-streamed activities, enabling participation beyond the physical classroom.",
-   "image": "assets/images/facilities/interactive-classroom.jpg",
+   "image": "assets/images/facilities/interactive-classroom",
    "alt": "Interactive classroom with digital screens"
   },
   {
    "id": "fac-meeting",
    "title": "Meeting and Collaboration Spaces",
    "description": "Dedicated meeting spaces provide an environment for research discussions, institutional meetings, project coordination, and collaboration with academic and industry partners.",
-   "image": "assets/images/facilities/meeting-room.jpg",
+   "image": "assets/images/facilities/meeting-room",
    "alt": "Meeting room at the Center"
   }
  ],
@@ -74,5 +74,70 @@
    "status": "under_procurement"
   }
  ],
- "planned": []
+ "planned": [
+  {
+   "id": "pl-pv-trainer",
+   "category": "Solar Energy Systems",
+   "title": "Solar Photovoltaic Power Generation System Trainer",
+   "description": "A planned photovoltaic training and research system with dual-axis sun tracking, battery charge and discharge management, inverter and load systems, and PC-based monitoring. It is specified to support experiments on off-grid system planning, MPPT, battery sizing, inverter configuration and power-quality monitoring.",
+   "status": "planned"
+  },
+  {
+   "id": "pl-pv-bench",
+   "category": "Solar Energy Systems",
+   "title": "Solar Energy Generation Training Bench",
+   "description": "A planned bench-type solar training system with outdoor-capable panels on adjustable supports, simulated light sources, a solar radiation sensor, and grid-connected and off-grid inverters with a wind–solar controller. It is specified to support both grid-tied and off-grid experiments.",
+   "status": "planned"
+  },
+  {
+   "id": "pl-pv-portable",
+   "category": "Solar Energy Systems",
+   "title": "Solar Power Generation Experiment Box (Portable)",
+   "description": "A planned portable photovoltaic training kit in a transport case, intended to demonstrate solar cell operation, charge controller behaviour and inverter function using sunlight or a simulated light source. It is suited to demonstration and field training.",
+   "status": "planned"
+  },
+  {
+   "id": "pl-hybrid",
+   "category": "Hybrid Wind–Solar Systems",
+   "title": "Photovoltaic and Wind Energy Training Device",
+   "description": "A planned large-scale integrated wind–solar hybrid platform combining photovoltaic and wind power supply, an inverter and load system, and PC-based monitoring. It is specified to support experiments from hybrid system planning and MPPT design to commissioning and power-quality analysis.",
+   "status": "planned"
+  },
+  {
+   "id": "pl-hydrogen",
+   "category": "Hydrogen and Fuel Cell Systems",
+   "title": "Hydrogen Fuel Cell Training Device",
+   "description": "A planned training system for hydrogen production, storage and fuel cell operation, with a PEM electrolyzer, low-pressure hydrogen storage, a PEM fuel cell stack, power conditioning and safety monitoring. It is specified to support electrolysis, fuel cell polarization and efficiency experiments, and integration with a photovoltaic system.",
+   "status": "planned"
+  },
+  {
+   "id": "pl-microgrid",
+   "category": "Smart Grid and Microgrid Systems",
+   "title": "Smart Grid (Solar / Wind / Fuel Cell) Training System – Microgrid Laboratory",
+   "description": "A planned modular microgrid system integrating conventional (diesel or gas simulation), wind, photovoltaic, hydroelectric-simulation, battery and flywheel storage plants on a common busbar with SCADA energy management. It is specified to support studies such as grid synchronization, island-mode transition, energy management strategies and power-quality analysis.",
+   "status": "planned"
+  }
+ ],
+ "labs": [
+  {
+   "name": "Solar Photovoltaic Systems",
+   "description": "Photovoltaic generation, characterization and system design training."
+  },
+  {
+   "name": "Wind Energy Systems",
+   "description": "Wind turbine and wind generator experiments."
+  },
+  {
+   "name": "Hybrid Wind–Solar Systems",
+   "description": "Combined wind and solar generation with storage, inverters and monitoring."
+  },
+  {
+   "name": "Hydrogen and Fuel Cell Systems",
+   "description": "Hydrogen production, storage and fuel cell experiments."
+  },
+  {
+   "name": "Smart Grid and Microgrid Systems",
+   "description": "A modular microgrid laboratory integrating multiple generation and storage plants."
+  }
+ ]
 }
