@@ -29,3 +29,10 @@ Without this, the site is fully public. To switch member login on you need a fre
 4. **Project Settings > API**: copy the Project URL and the `anon` public key into `assets/config.js`. Never use the `service_role` key.
 5. Commit. Log in at #login; administrators then see an Upload form on the Resources page.
 Files are stored in a private bucket; Supabase checks permissions on its servers for every download.
+
+## Internal research grants (Projects > Internal Research Grants)
+All grants are stored in `data/internal-grants.json`, grouped by budget year. To add a project or a new year, edit that file on github.com; the page, year buttons, counts and search update automatically.
+- Project fields: `ref` (grant reference, exactly as issued), `title`, `pi`, `status`, and optional `team`.
+- `status` is one of `completed`, `ongoing`, `inactive` (shown as "Inactive – Deadline Passed") or `tbc` (shown as "Status to be confirmed").
+- `team` is a list of groups, each with a `role` label (for example "Co-Principal Investigators" or "Research Team Members") and a list of `names`.
+- A new year looks like: `{"year":2027,"projects":[ ... ]}`.
