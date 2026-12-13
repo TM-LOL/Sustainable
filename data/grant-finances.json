@@ -1,0 +1,100 @@
+{
+ "_note": "Financial records for internal research grants. Attach a record to a project with its project_id from internal-grants.json. Amounts are numbers (no commas). Leave out any field that is unknown. 'budget' lists approved budget categories with items {name, quantity, amount}; the section is shown only when present. Set verification.confirmed to true only after the institution confirms the records belong to the project.",
+ "finances": [
+  {
+   "project_id": "igp-014-2023",
+   "currency": "ETB",
+   "allocated": 498100,
+   "spent": 329466,
+   "verification": {
+    "confirmed": false,
+    "note": "These records are shown as supplied. The date calendar (Ethiopian or Gregorian) and the link to grant IGP 014/2023 are awaiting institutional confirmation."
+   },
+   "budget": [],
+   "records": [
+    {
+     "no": 1,
+     "date": "24/01/2016",
+     "requested_by": "Dr. Ali",
+     "activity": "Per diem",
+     "details": "Three investigators to Hawassa for 10 days",
+     "amount": 14310
+    },
+    {
+     "no": 2,
+     "details": "Three investigators to Adama for 10 days",
+     "amount": 14310
+    },
+    {
+     "no": 3,
+     "activity": "Labour assistance",
+     "details": "Advance payment",
+     "amount": 20000
+    },
+    {
+     "no": 4,
+     "date": "15/04/2016",
+     "activity": "Per diem",
+     "details": "Per diem for two investigators for 15 days, raw material collection",
+     "amount": 14100
+    },
+    {
+     "no": 5,
+     "date": "29/06/2016",
+     "activity": "Daily labour",
+     "details": "Advance payment",
+     "amount": 30000
+    },
+    {
+     "no": 6,
+     "date": "27/12/2016",
+     "activity": "Per diem",
+     "details": "Per diem for two investigators for 24 days, Hawassa",
+     "amount": 22896
+    },
+    {
+     "no": 7,
+     "date": "14/01/2018",
+     "activity": "Per diem",
+     "details": "Per diem for three investigators for 15 days",
+     "amount": 21150
+    },
+    {
+     "no": 8,
+     "date": "02/04/2018",
+     "activity": "Laboratory work",
+     "details": "Catalyst synthesis, characterization and testing",
+     "amount": 67500
+    },
+    {
+     "no": 9,
+     "date": "17/06/2018",
+     "activity": "Laboratory work",
+     "details": "Simulation, extraction and transesterification",
+     "amount": 66000
+    },
+    {
+     "no": 10,
+     "date": "30/06/2018",
+     "activity": "Per diem",
+     "details": "Two people for 3 days to Adama",
+     "amount": 9600
+    },
+    {
+     "no": 11,
+     "date": "22/11/2018",
+     "activity": "Labour assistance",
+     "details": "Details not specified",
+     "amount": 26800
+    },
+    {
+     "no": 12,
+     "date": "22/11/2018",
+     "activity": "Laboratory work",
+     "details": "Simultaneous extraction and transesterification",
+     "amount": 22800
+    }
+   ]
+  }
+ ]
+}
