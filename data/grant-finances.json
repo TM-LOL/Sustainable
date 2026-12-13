@@ -5,96 +5,151 @@
    "project_id": "igp-014-2023",
    "currency": "ETB",
    "allocated": 498100,
-   "spent": 329466,
    "verification": {
     "confirmed": false,
-    "note": "These records are shown as supplied. The date calendar (Ethiopian or Gregorian) and the link to grant IGP 014/2023 are awaiting institutional confirmation."
+    "note": "Ethiopian-calendar dates are converted to Gregorian for display. The link between these records and grant IGP 014/2023, and the category assignments below, are awaiting institutional confirmation."
    },
    "budget": [],
    "records": [
     {
      "no": 1,
-     "date": "24/01/2016",
      "requested_by": "Dr. Ali",
      "activity": "Per diem",
      "details": "Three investigators to Hawassa for 10 days",
-     "amount": 14310
+     "amount": 14310,
+     "date_original": "24/01/2016",
+     "category": "E",
+     "map_basis": "activity label"
     },
     {
      "no": 2,
      "details": "Three investigators to Adama for 10 days",
-     "amount": 14310
+     "amount": 14310,
+     "requested_by": "Dr. Ali"
     },
     {
      "no": 3,
      "activity": "Labour assistance",
      "details": "Advance payment",
-     "amount": 20000
+     "amount": 20000,
+     "requested_by": "Dr. Ali",
+     "category": "F",
+     "map_basis": "activity label"
     },
     {
      "no": 4,
-     "date": "15/04/2016",
      "activity": "Per diem",
      "details": "Per diem for two investigators for 15 days, raw material collection",
-     "amount": 14100
+     "amount": 14100,
+     "requested_by": "Dr. Ali",
+     "date_original": "15/04/2016",
+     "category": "E",
+     "map_basis": "activity label"
     },
     {
      "no": 5,
-     "date": "29/06/2016",
      "activity": "Daily labour",
      "details": "Advance payment",
-     "amount": 30000
+     "amount": 30000,
+     "requested_by": "Dr. Ali",
+     "date_original": "29/06/2016",
+     "category": "F",
+     "map_basis": "activity label"
     },
     {
      "no": 6,
-     "date": "27/12/2016",
      "activity": "Per diem",
      "details": "Per diem for two investigators for 24 days, Hawassa",
-     "amount": 22896
+     "amount": 22896,
+     "requested_by": "Dr. Ali",
+     "date_original": "27/12/2016",
+     "category": "E",
+     "map_basis": "activity label"
     },
     {
      "no": 7,
-     "date": "14/01/2018",
      "activity": "Per diem",
      "details": "Per diem for three investigators for 15 days",
-     "amount": 21150
+     "amount": 21150,
+     "requested_by": "Dr. Ali",
+     "date_original": "14/01/2018",
+     "category": "E",
+     "map_basis": "activity label"
     },
     {
      "no": 8,
-     "date": "02/04/2018",
      "activity": "Laboratory work",
      "details": "Catalyst synthesis, characterization and testing",
-     "amount": 67500
+     "amount": 67500,
+     "requested_by": "Dr. Ali",
+     "date_original": "02/04/2018"
     },
     {
      "no": 9,
-     "date": "17/06/2018",
      "activity": "Laboratory work",
      "details": "Simulation, extraction and transesterification",
-     "amount": 66000
+     "amount": 66000,
+     "requested_by": "Dr. Ali",
+     "date_original": "17/06/2018"
     },
     {
      "no": 10,
-     "date": "30/06/2018",
      "activity": "Per diem",
      "details": "Two people for 3 days to Adama",
-     "amount": 9600
+     "amount": 9600,
+     "requested_by": "Dr. Ali",
+     "date_original": "30/06/2018",
+     "category": "E",
+     "map_basis": "activity label"
     },
     {
      "no": 11,
-     "date": "22/11/2018",
      "activity": "Labour assistance",
      "details": "Details not specified",
-     "amount": 26800
+     "amount": 26800,
+     "requested_by": "Dr. Ali",
+     "date_original": "22/11/2018",
+     "category": "F",
+     "map_basis": "activity label"
     },
     {
      "no": 12,
-     "date": "22/11/2018",
      "activity": "Laboratory work",
      "details": "Simultaneous extraction and transesterification",
-     "amount": 22800
+     "amount": 22800,
+     "requested_by": "Dr. Ali",
+     "date_original": "22/11/2018"
     }
-   ]
+   ],
+   "categories": [
+    {
+     "code": "A",
+     "name": "Chemical and Material Costs"
+    },
+    {
+     "code": "B",
+     "name": "Laboratory Glassware and Equipment"
+    },
+    {
+     "code": "C",
+     "name": "Extraction, Transesterification and Characterization"
+    },
+    {
+     "code": "D",
+     "name": "Catalyst Characterization Costs"
+    },
+    {
+     "code": "E",
+     "name": "Per Diem and Transportation"
+    },
+    {
+     "code": "F",
+     "name": "Labour Costs"
+    }
+   ],
+   "reported_spent": 329466,
+   "calendar": "Dates are recorded in the Ethiopian calendar where the year is below 2020 and are converted to Gregorian for display. The original Ethiopian date is kept in the record.",
+   "_note": "budget: list of {code, items:[{id,name,unit,quantity,days,unit_cost,amount}]} using the category codes above. records: category/line link a record to the approved budget (leave out when unsure; it is then shown as 'Unmapped – Requires Financial Review'). The approved budget is the baseline and is never changed by expenditure."
   }
  ]
 }
