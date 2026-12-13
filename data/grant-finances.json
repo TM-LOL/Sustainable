@@ -9,7 +9,531 @@
     "confirmed": false,
     "note": "Ethiopian-calendar dates are converted to Gregorian for display. The link between these records and grant IGP 014/2023, and the category assignments below, are awaiting institutional confirmation."
    },
-   "budget": [],
+   "budget": [
+    {
+     "code": "A",
+     "items": [
+      {
+       "id": "a1",
+       "name": "jatropha carcus L. seed",
+       "unit": "kg",
+       "quantity": 50,
+       "unit_cost": 100,
+       "amount": 5000
+      },
+      {
+       "id": "a2",
+       "name": "castor seeds",
+       "unit": "kg",
+       "quantity": 50,
+       "unit_cost": 100,
+       "amount": 5000
+      },
+      {
+       "id": "a3",
+       "name": "ethanol",
+       "unit": "liter",
+       "quantity": 10,
+       "unit_cost": 500,
+       "amount": 5000
+      },
+      {
+       "id": "a4",
+       "name": "petroleum ether",
+       "unit": "liter",
+       "quantity": 7.5,
+       "unit_cost": 700,
+       "amount": 5250
+      },
+      {
+       "id": "a5",
+       "name": "n-Hexane HPLC grade",
+       "unit": "liter",
+       "quantity": 10,
+       "unit_cost": 1000,
+       "amount": 10000
+      },
+      {
+       "id": "a6",
+       "name": "propanol",
+       "unit": "liter",
+       "quantity": 10,
+       "unit_cost": 700,
+       "amount": 7000
+      },
+      {
+       "id": "a7",
+       "name": "Acetone",
+       "unit": "liter",
+       "quantity": 7.5,
+       "unit_cost": 700,
+       "amount": 5250
+      },
+      {
+       "id": "a8",
+       "name": "Methanol HPLC grade",
+       "unit": "liter",
+       "quantity": 10,
+       "unit_cost": 1000,
+       "amount": 10000
+      },
+      {
+       "id": "a9",
+       "name": "sulfuric acid",
+       "unit": "liter",
+       "quantity": 2.5,
+       "unit_cost": 1000,
+       "amount": 1000
+      },
+      {
+       "id": "a10",
+       "name": "Hydrochloric acid",
+       "unit": "liter",
+       "quantity": 2.5,
+       "unit_cost": 1000,
+       "amount": 1000
+      },
+      {
+       "id": "a11",
+       "name": "potassium oxide",
+       "unit": "gram",
+       "quantity": 500,
+       "unit_cost": 1000,
+       "amount": 1000
+      },
+      {
+       "id": "a12",
+       "name": "sodium hydroxide",
+       "unit": "gram",
+       "quantity": 500,
+       "unit_cost": 1000,
+       "amount": 1000
+      },
+      {
+       "id": "a13",
+       "name": "barium oxide",
+       "unit": "gram",
+       "quantity": 500,
+       "unit_cost": 2000,
+       "amount": 2000
+      },
+      {
+       "id": "a14",
+       "name": "zirconium",
+       "unit": "gram",
+       "quantity": 500,
+       "unit_cost": 3000,
+       "amount": 3000
+      },
+      {
+       "id": "a15",
+       "name": "potassium nitrate",
+       "unit": "gram",
+       "quantity": 500,
+       "unit_cost": 3500,
+       "amount": 3500
+      },
+      {
+       "id": "a16",
+       "name": "starch soluble",
+       "unit": "gram",
+       "quantity": 100,
+       "unit_cost": 500,
+       "amount": 500
+      },
+      {
+       "id": "a17",
+       "name": "potassium iodide",
+       "unit": "gram",
+       "quantity": 250,
+       "unit_cost": 1500,
+       "amount": 1500
+      },
+      {
+       "id": "a18",
+       "name": "sodium thiosulfate",
+       "unit": "gram",
+       "quantity": 250,
+       "unit_cost": 500,
+       "amount": 500
+      },
+      {
+       "id": "a19",
+       "name": "ethyl acetate",
+       "unit": "liter",
+       "quantity": 5,
+       "unit_cost": 1000,
+       "amount": 5000
+      },
+      {
+       "id": "a20",
+       "name": "benzoic acid",
+       "unit": "gram",
+       "quantity": 500,
+       "unit_cost": 1000,
+       "amount": 1000
+      },
+      {
+       "id": "a21",
+       "name": "zircony nitrate",
+       "unit": "gram",
+       "quantity": 500,
+       "unit_cost": 1500,
+       "amount": 1500
+      }
+     ]
+    },
+    {
+     "code": "B",
+     "items": [
+      {
+       "id": "b1",
+       "name": "three neck round bottom flask 150ml",
+       "unit": "PCs",
+       "quantity": 5,
+       "unit_cost": 500,
+       "amount": 2500
+      },
+      {
+       "id": "b2",
+       "name": "two neck round botom flask,50ml",
+       "unit": "PCs",
+       "quantity": 3,
+       "unit_cost": 500,
+       "amount": 1500
+      },
+      {
+       "id": "b3",
+       "name": "three neck round bottom flask 250ml",
+       "unit": "PCs",
+       "quantity": 5,
+       "unit_cost": 500,
+       "amount": 2500
+      },
+      {
+       "id": "b4",
+       "name": "soxhlet glass extractor",
+       "unit": "PCs",
+       "quantity": 2,
+       "unit_cost": 10000,
+       "amount": 20000
+      },
+      {
+       "id": "b5",
+       "name": "soxhlet thimble",
+       "unit": "PCs",
+       "quantity": 10,
+       "unit_cost": 1500,
+       "amount": 15000
+      },
+      {
+       "id": "b6",
+       "name": "dished crucibles",
+       "unit": "PCs",
+       "quantity": 7,
+       "unit_cost": 700,
+       "amount": 4900
+      },
+      {
+       "id": "b7",
+       "name": "crucibles",
+       "unit": "PCs",
+       "quantity": 10,
+       "unit_cost": 300,
+       "amount": 3000
+      },
+      {
+       "id": "b8",
+       "name": "variable volume graduated pipettes",
+       "unit": "PCs",
+       "quantity": 2,
+       "unit_cost": 3500,
+       "amount": 7000
+      },
+      {
+       "id": "b9",
+       "name": "carbony with spigot,10L,5L",
+       "unit": "PCs",
+       "quantity": 2,
+       "unit_cost": 2000,
+       "amount": 4000
+      },
+      {
+       "id": "b10",
+       "name": "ANALYTICAL FUNNEL,35MM,45MM,55MM,100MM",
+       "unit": "PCs",
+       "quantity": 4,
+       "unit_cost": 500,
+       "amount": 2000
+      },
+      {
+       "id": "b11",
+       "name": "bulk bag pipette tip,10ul,250ul,1000ul",
+       "unit": "pack",
+       "quantity": 3,
+       "unit_cost": 1000,
+       "amount": 3000
+      },
+      {
+       "id": "b12",
+       "name": "separating funnel,pear shape 60ml,125ml,250ml",
+       "unit": "PCs",
+       "quantity": 5,
+       "unit_cost": 400,
+       "amount": 2000
+      },
+      {
+       "id": "b13",
+       "name": "reduction connecting adapters",
+       "unit": "PCs",
+       "quantity": 10,
+       "unit_cost": 300,
+       "amount": 3000
+      },
+      {
+       "id": "b14",
+       "name": "what man 41 filter paper",
+       "unit": "pack",
+       "quantity": 5,
+       "unit_cost": 500,
+       "amount": 2500
+      },
+      {
+       "id": "b15",
+       "name": "alumunium foil",
+       "unit": "kg/roll/pack",
+       "quantity": 3,
+       "unit_cost": 1000,
+       "amount": 3000
+      },
+      {
+       "id": "b16",
+       "name": "liquide detergent",
+       "unit": "liter",
+       "quantity": 2,
+       "unit_cost": 200,
+       "amount": 400
+      },
+      {
+       "id": "b17",
+       "name": "syringes filter",
+       "unit": "PCs",
+       "quantity": 25,
+       "unit_cost": 150,
+       "amount": 3750
+      },
+      {
+       "id": "b18",
+       "name": "filter paper forsiring filter",
+       "unit": "pack",
+       "quantity": 5,
+       "unit_cost": 1000,
+       "amount": 5000
+      },
+      {
+       "id": "b19",
+       "name": "boston round diagostic bottle",
+       "unit": "PCs",
+       "quantity": 10,
+       "unit_cost": 500,
+       "amount": 5000
+      },
+      {
+       "id": "b20",
+       "name": "micro centrifuge tub/eppendrof centerfuge tub,1.5ml,2ml",
+       "unit": "pack",
+       "quantity": 1,
+       "unit_cost": 2000,
+       "amount": 2000
+      },
+      {
+       "id": "b21",
+       "name": "ice bucket with lid",
+       "unit": "PCs",
+       "quantity": 1,
+       "unit_cost": 5000,
+       "amount": 5000
+      },
+      {
+       "id": "b22",
+       "name": "brush",
+       "unit": "PCs",
+       "quantity": 5,
+       "unit_cost": 120,
+       "amount": 600
+      },
+      {
+       "id": "b23",
+       "name": "glove",
+       "unit": "pack",
+       "quantity": 5,
+       "unit_cost": 250,
+       "amount": 1250
+      },
+      {
+       "id": "b24",
+       "name": "spoon",
+       "unit": "PCs",
+       "quantity": 10,
+       "unit_cost": 50,
+       "amount": 500
+      }
+     ]
+    },
+    {
+     "code": "C",
+     "items": [
+      {
+       "id": "c1",
+       "name": "NMR analysis",
+       "unit": "# of samples",
+       "quantity": 30,
+       "unit_cost": 1000,
+       "amount": 30000
+      },
+      {
+       "id": "c2",
+       "name": "GC-MS analysis",
+       "unit": "# of samples",
+       "quantity": 6,
+       "unit_cost": 2000,
+       "amount": 12000
+      },
+      {
+       "id": "c3",
+       "name": "flash point",
+       "unit": "# of samples",
+       "quantity": 6,
+       "unit_cost": 1000,
+       "amount": 6000
+      },
+      {
+       "id": "c4",
+       "name": "cloud point",
+       "unit": "# of samples",
+       "quantity": 6,
+       "unit_cost": 1000,
+       "amount": 6000
+      },
+      {
+       "id": "c5",
+       "name": "pour point",
+       "unit": "# of samples",
+       "quantity": 6,
+       "unit_cost": 1000,
+       "amount": 6000
+      },
+      {
+       "id": "c6",
+       "name": "calorific value",
+       "unit": "# of samples",
+       "quantity": 6,
+       "unit_cost": 1000,
+       "amount": 6000
+      }
+     ]
+    },
+    {
+     "code": "D",
+     "items": [
+      {
+       "id": "d1",
+       "name": "XRD analysis",
+       "unit": "# of samples",
+       "quantity": 10,
+       "unit_cost": 1000,
+       "amount": 10000
+      },
+      {
+       "id": "d2",
+       "name": "TGA analysis",
+       "unit": "# of samples",
+       "quantity": 5,
+       "unit_cost": 1000,
+       "amount": 5000
+      },
+      {
+       "id": "d3",
+       "name": "SEM-EDX analysis",
+       "unit": "# of samples",
+       "quantity": 10,
+       "unit_cost": 1000,
+       "amount": 10000
+      },
+      {
+       "id": "d4",
+       "name": "XRD analysis",
+       "unit": "# of samples",
+       "quantity": 10,
+       "unit_cost": 1500,
+       "amount": 15000
+      },
+      {
+       "id": "d5",
+       "name": "DSC analysis",
+       "unit": "# of samples",
+       "quantity": 5,
+       "unit_cost": 1000,
+       "amount": 5000
+      },
+      {
+       "id": "d6",
+       "name": "XRF analysis",
+       "unit": "# of samples",
+       "quantity": 7,
+       "unit_cost": 2500,
+       "amount": 17500
+      },
+      {
+       "id": "d7",
+       "name": "surface area analysis",
+       "unit": "# of samples",
+       "quantity": 7,
+       "unit_cost": 1000,
+       "amount": 5000
+      }
+     ]
+    },
+    {
+     "code": "E",
+     "items": [
+      {
+       "id": "e1",
+       "name": "perdiem",
+       "unit": "# of person",
+       "quantity": 3,
+       "days": 70,
+       "unit_cost": 460,
+       "amount": 96600
+      },
+      {
+       "id": "e2",
+       "name": "transportation cost",
+       "unit": "# of person",
+       "quantity": 12,
+       "unit_cost": 1900,
+       "amount": 22800,
+       "quantity_text": "3*4",
+       "unit_cost_text": "950*2"
+      }
+     ]
+    },
+    {
+     "code": "F",
+     "items": [
+      {
+       "id": "f1",
+       "name": "daily labor cost",
+       "unit": "# of person",
+       "quantity": 12,
+       "days": 384,
+       "unit_cost": 200,
+       "amount": 76800,
+       "days_text": "32*12"
+      }
+     ]
+    }
+   ],
    "records": [
     {
      "no": 1,
@@ -19,7 +543,8 @@
      "amount": 14310,
      "date_original": "24/01/2016",
      "category": "E",
-     "map_basis": "activity label"
+     "map_basis": "activity label",
+     "line": "e1"
     },
     {
      "no": 2,
@@ -44,7 +569,8 @@
      "requested_by": "Dr. Ali",
      "date_original": "15/04/2016",
      "category": "E",
-     "map_basis": "activity label"
+     "map_basis": "activity label",
+     "line": "e1"
     },
     {
      "no": 5,
@@ -54,7 +580,8 @@
      "requested_by": "Dr. Ali",
      "date_original": "29/06/2016",
      "category": "F",
-     "map_basis": "activity label"
+     "map_basis": "activity label",
+     "line": "f1"
     },
     {
      "no": 6,
@@ -64,7 +591,8 @@
      "requested_by": "Dr. Ali",
      "date_original": "27/12/2016",
      "category": "E",
-     "map_basis": "activity label"
+     "map_basis": "activity label",
+     "line": "e1"
     },
     {
      "no": 7,
@@ -74,7 +602,8 @@
      "requested_by": "Dr. Ali",
      "date_original": "14/01/2018",
      "category": "E",
-     "map_basis": "activity label"
+     "map_basis": "activity label",
+     "line": "e1"
     },
     {
      "no": 8,
@@ -100,7 +629,8 @@
      "requested_by": "Dr. Ali",
      "date_original": "30/06/2018",
      "category": "E",
-     "map_basis": "activity label"
+     "map_basis": "activity label",
+     "line": "e1"
     },
     {
      "no": 11,
@@ -149,7 +679,8 @@
    ],
    "reported_spent": 329466,
    "calendar": "Dates are recorded in the Ethiopian calendar where the year is below 2020 and are converted to Gregorian for display. The original Ethiopian date is kept in the record.",
-   "_note": "budget: list of {code, items:[{id,name,unit,quantity,days,unit_cost,amount}]} using the category codes above. records: category/line link a record to the approved budget (leave out when unsure; it is then shown as 'Unmapped – Requires Financial Review'). The approved budget is the baseline and is never changed by expenditure."
+   "_note": "budget: list of {code, items:[{id,name,unit,quantity,days,unit_cost,amount}]} using the category codes above. records: category/line link a record to the approved budget (leave out when unsure; it is then shown as 'Unmapped – Requires Financial Review'). The approved budget is the baseline and is never changed by expenditure.",
+   "budget_note": "Entered exactly as in the approved proposal. Item names, units, quantities, unit costs and totals are not corrected. Where the source shows an expression (3*4, 950*2, 32*12) the expression is displayed and its calculated value is used for checking. The source lists chemicals and glassware under one heading; items are grouped here as A (chemicals, reagents, raw materials) and B (glassware, equipment, consumables)."
   }
  ]
 }
