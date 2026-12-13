@@ -430,3 +430,29 @@ footer .copy p{margin:0}
 .fimg img[src*="3d-printer"]{object-fit:contain!important;padding:12px;background:#eef0f5}
 .fimg:has(img[src*="3d-printer"]){background:#eef0f5}
 .card.fac:hover .fimg img[src*="3d-printer"]{transform:none}
+
+/* ===== project budget and expenditure ===== */
+.gc:has(.fin[open]){grid-column:1/-1}
+.gt.fin>summary{color:#7d5f17}
+.fin-in{padding-top:12px;display:grid;gap:12px}
+.fsum{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.fcd{background:var(--alt);border:1px solid var(--silver);border-top:4px solid var(--navy);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.fcd.rem{border-top-color:var(--gold)}
+.fcd span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.fcd b{font-size:19px;color:var(--navy-d);line-height:1.25}
+.pbar{height:12px;border-radius:999px;background:#e3e6ee;overflow:hidden}
+.pbar span{display:block;height:100%;background:linear-gradient(90deg,var(--navy),var(--gold));border-radius:999px;transition:width .6s}
+.pbl{margin:-4px 0 0;font-size:13px;color:var(--mut)}
+.finnote,.finwarn{margin:0;font-size:13.5px;line-height:1.5;border-radius:6px;padding:9px 12px}
+.finnote{background:#fbf6e6;border:1px solid var(--gold-l);color:#5a4410}
+.finwarn{background:#fdecec;border:1px solid #f0b7b7;color:#7a1f1f}
+.gt.sub{margin-top:2px}
+.tscroll{overflow-x:auto;margin-top:10px;border:1px solid var(--silver);border-radius:6px}
+.ft{width:100%;border-collapse:collapse;font-size:13.5px;min-width:560px}
+.ft th,.ft td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--silver);vertical-align:top}
+.ft thead th{background:var(--navy);color:#fff;font-size:12px;letter-spacing:.04em;white-space:nowrap}
+.ft .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ft tbody tr:nth-child(even){background:#f8f9fb}
+.ft tr.cat th{background:#fbf6e6;color:var(--navy-d)}.ft tr.cat td{background:#fbf6e6;font-weight:700}
+.ft tfoot th,.ft tfoot td{background:#eef0f5;font-weight:800;color:var(--navy-d);border-bottom:0}
+.dash{color:var(--mut)}
