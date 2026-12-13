@@ -680,7 +680,9 @@
    "reported_spent": 329466,
    "calendar": "Dates are recorded in the Ethiopian calendar where the year is below 2020 and are converted to Gregorian for display. The original Ethiopian date is kept in the record.",
    "_note": "budget: list of {code, items:[{id,name,unit,quantity,days,unit_cost,amount}]} using the category codes above. records: category/line link a record to the approved budget (leave out when unsure; it is then shown as 'Unmapped – Requires Financial Review'). The approved budget is the baseline and is never changed by expenditure.",
-   "budget_note": "Entered exactly as in the approved proposal. Item names, units, quantities, unit costs and totals are not corrected. Where the source shows an expression (3*4, 950*2, 32*12) the expression is displayed and its calculated value is used for checking. The source lists chemicals and glassware under one heading; items are grouped here as A (chemicals, reagents, raw materials) and B (glassware, equipment, consumables)."
+   "budget_note": "Entered exactly as in the approved proposal. Item names, units, quantities, unit costs and totals are not corrected. Where the source shows an expression (3*4, 950*2, 32*12) the expression is displayed and its calculated value is used for checking. The source lists chemicals and glassware under one heading; items are grouped here as A (chemicals, reagents, raw materials) and B (glassware, equipment, consumables).",
+   "default_requester": "Dr. Ali",
+   "updated": "13 December 2026"
   }
  ]
 }
