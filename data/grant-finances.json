@@ -683,6 +683,1430 @@
    "budget_note": "Entered exactly as in the approved proposal. Item names, units, quantities, unit costs and totals are not corrected. Where the source shows an expression (3*4, 950*2, 32*12) the expression is displayed and its calculated value is used for checking. The source lists chemicals and glassware under one heading; items are grouped here as A (chemicals, reagents, raw materials) and B (glassware, equipment, consumables).",
    "default_requester": "Dr. Ali",
    "updated": "13 December 2026"
+  },
+  {
+   "project_id": "ext-wind",
+   "currency": "ETB",
+   "allocated": 994750,
+   "categories": [
+    {
+     "code": "A",
+     "name": "Project costs"
+    },
+    {
+     "code": "B",
+     "name": "AASTU overhead cost (10%)"
+    },
+    {
+     "code": "C",
+     "name": "Contingency (5%)"
+    },
+    {
+     "code": "D",
+     "name": "Costs to be covered by AASTU (not part of the project total)"
+    }
+   ],
+   "budget": [
+    {
+     "code": "A",
+     "items": [
+      {
+       "name": "Per diem cost for feasibility study at different times",
+       "unit": "person/day",
+       "quantity": 4,
+       "days": 5,
+       "frequency": 22,
+       "unit_cost": 1000,
+       "amount": 440000,
+       "note": "Source: 4*5*22*1000 (1,000 per day per person).",
+       "id": "ext-wind-a1"
+      },
+      {
+       "name": "Communication cost, such as internet, mobile card and others",
+       "unit": "lump sum",
+       "amount": 21000,
+       "note": "Source: 1*1000 for the PI (12,000) and 3*300*10 for members (9,000); 12,000 + 9,000 = 21,000.",
+       "id": "ext-wind-a2"
+      },
+      {
+       "name": "Coordination or remuneration cost for 12 months",
+       "unit": "month",
+       "quantity": 12,
+       "unit_cost": 3000,
+       "amount": 36000,
+       "id": "ext-wind-a3"
+      },
+      {
+       "name": "EWTI supervision team for 4 members for 10 days (per diem)",
+       "unit": "person/day",
+       "quantity": 4,
+       "days": 10,
+       "frequency": 5,
+       "unit_cost": 1000,
+       "amount": 200000,
+       "note": "Source: 4*10*5*1000.",
+       "id": "ext-wind-a4"
+      },
+      {
+       "name": "Inception report, draft final and final report preparation",
+       "unit": "lump sum",
+       "amount": 40000,
+       "id": "ext-wind-a5"
+      },
+      {
+       "name": "Printing, copying, laminating, scanning, binding, etc.",
+       "unit": "lump sum",
+       "amount": 10000,
+       "id": "ext-wind-a6"
+      },
+      {
+       "name": "Industry visiting and visiting seminars, PI and 3 members for 10 days",
+       "unit": "person/day",
+       "quantity": 4,
+       "days": 10,
+       "frequency": 2,
+       "unit_cost": 1000,
+       "amount": 80000,
+       "note": "Source: 2*10*4*1000.",
+       "id": "ext-wind-a7"
+      },
+      {
+       "name": "Labour cost during feasibility studies and prototype work",
+       "unit": "lump sum",
+       "amount": 43000,
+       "note": "Source lists 20,000 and 25,000, which add to 45,000; the stated amount is 43,000.",
+       "id": "ext-wind-a8"
+      }
+     ],
+     "stated_subtotal": 865000
+    },
+    {
+     "code": "B",
+     "items": [
+      {
+       "name": "10% AASTU overhead cost",
+       "unit": "%",
+       "amount": 86500,
+       "note": "10% of 865,000.",
+       "id": "ext-wind-b1"
+      }
+     ]
+    },
+    {
+     "code": "C",
+     "items": [
+      {
+       "name": "5% contingency",
+       "unit": "%",
+       "amount": 43250,
+       "note": "5% of 865,000.",
+       "id": "ext-wind-c1"
+      }
+     ]
+    },
+    {
+     "code": "D",
+     "items": [
+      {
+       "name": "Disseminating the project: prototype implementation cost",
+       "unit": "lump sum",
+       "amount": 220000,
+       "id": "ext-wind-d1"
+      },
+      {
+       "name": "Car rent for feasibility study",
+       "unit": "lump sum",
+       "amount": 70000,
+       "id": "ext-wind-d2"
+      }
+     ],
+     "outside_total": true
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Milkias Berhanu, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "budget_note": "Matches the external project 'Small-Scale Wind Turbine Development' (grand total 994,750).",
+   "source_corrections": [
+    "Spelling: communication cost such, drafit, visting siminars, coverd, dissiminating, prototayp, feasebility, perdiem."
+   ]
+  },
+  {
+   "project_id": "irg-33-2024",
+   "currency": "ETB",
+   "allocated": 494500,
+   "categories": [
+    {
+     "code": "1",
+     "name": "Data back-up, plot setup and sediment tank"
+    },
+    {
+     "code": "2",
+     "name": "Primary data collection costs (trained and untrained human expenses)"
+    },
+    {
+     "code": "3",
+     "name": "Transport, visiting and site travelling"
+    },
+    {
+     "code": "4",
+     "name": "Per diem for researchers"
+    }
+   ],
+   "budget": [
+    {
+     "code": "1",
+     "items": [
+      {
+       "name": "Data back-up drive (flash disk)",
+       "amount": 1000,
+       "id": "irg-33-2024-11"
+      },
+      {
+       "name": "Plot setup, preparation and measuring of surface runoff onsite",
+       "amount": 30000,
+       "id": "irg-33-2024-12"
+      },
+      {
+       "name": "Sediment tank preparation, installation and measuring sediment volume",
+       "amount": 42000,
+       "id": "irg-33-2024-13"
+      }
+     ],
+     "stated_subtotal": 73000
+    },
+    {
+     "code": "2",
+     "items": [
+      {
+       "name": "Land use/cover ground truth data cost",
+       "amount": 39000,
+       "id": "irg-33-2024-21"
+      },
+      {
+       "name": "Topographic map ground truth data cost",
+       "amount": 24000,
+       "id": "irg-33-2024-22"
+      },
+      {
+       "name": "River level and flow measurement cost",
+       "amount": 68000,
+       "id": "irg-33-2024-23"
+      },
+      {
+       "name": "Lake bathymetry measurement cost",
+       "amount": 92000,
+       "id": "irg-33-2024-24"
+      },
+      {
+       "name": "Sediment concentration measurement cost",
+       "amount": 79000,
+       "id": "irg-33-2024-25"
+      },
+      {
+       "name": "Meteorological data collection and certainty checking cost",
+       "amount": 22000,
+       "id": "irg-33-2024-26"
+      }
+     ],
+     "stated_subtotal": 324000
+    },
+    {
+     "code": "3",
+     "items": [
+      {
+       "name": "Transport, visiting and site travelling",
+       "amount": 37000,
+       "id": "irg-33-2024-31"
+      }
+     ]
+    },
+    {
+     "code": "4",
+     "items": [
+      {
+       "name": "Per diem for researchers (in two years of research time)",
+       "unit": "man-days",
+       "quantity": 150,
+       "unit_cost": 493,
+       "amount": 60000,
+       "note": "Source: 150-man days × 493 birr.",
+       "id": "irg-33-2024-41"
+      }
+     ]
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Mulugeta Admas, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "budget_note": "Category headings 1 and 3 are descriptive labels added for presentation; the source gives no heading for item 1.",
+   "source_corrections": [
+    "Spelling: surtace, sedment, measurnment, metreological, reaserchers, perdiem."
+   ]
+  },
+  {
+   "project_id": "irg-20-2024",
+   "currency": "ETB",
+   "allocated": 488760,
+   "categories": [
+    {
+     "code": "A",
+     "name": "Approved budget items"
+    }
+   ],
+   "budget": [
+    {
+     "code": "A",
+     "items": [
+      {
+       "name": "Cost of chemicals and equipment",
+       "amount": 224200,
+       "note": "Source item 1.",
+       "id": "irg-20-2024-a1"
+      },
+      {
+       "name": "Transport for two researchers",
+       "amount": 13500,
+       "note": "Source item 2.",
+       "id": "irg-20-2024-a2"
+      },
+      {
+       "name": "Per diem for two researchers",
+       "amount": 78660,
+       "note": "Source item 3.",
+       "id": "irg-20-2024-a3"
+      },
+      {
+       "name": "Seed transport",
+       "amount": 4500,
+       "note": "Source item 4.",
+       "id": "irg-20-2024-a4"
+      },
+      {
+       "name": "Labour for seed collection and preparation",
+       "amount": 67500,
+       "note": "Source item 6.",
+       "id": "irg-20-2024-a5"
+      },
+      {
+       "name": "Biofuel characterization",
+       "amount": 22400,
+       "note": "Source item 7.",
+       "id": "irg-20-2024-a6"
+      },
+      {
+       "name": "Nano-biochar production (ball milling)",
+       "amount": 10000,
+       "note": "Source item 8.",
+       "id": "irg-20-2024-a7"
+      },
+      {
+       "name": "Nano-biochar characterization",
+       "amount": 29200,
+       "note": "Source item 9.",
+       "id": "irg-20-2024-a8"
+      },
+      {
+       "name": "Engine performance testing at Jimma University",
+       "amount": 10000,
+       "note": "Source item 10.",
+       "id": "irg-20-2024-a9"
+      }
+     ]
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Samson Mekbib, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "budget_note": "The source numbering skips item 5. The stated grand total (488,760) is 28,800 more than the listed items (459,960); a missing item may explain this.",
+   "source_corrections": [
+    "Spelling: discription, reaserchers, perdiem; 'Jima university' read as Jimma University."
+   ]
+  },
+  {
+   "project_id": "igp-015-2023",
+   "currency": "ETB",
+   "allocated": 499462,
+   "categories": [
+    {
+     "code": "A",
+     "name": "Material and production cost"
+    },
+    {
+     "code": "B",
+     "name": "Personnel and transportation cost"
+    },
+    {
+     "code": "C",
+     "name": "Contingency (5%)"
+    }
+   ],
+   "budget": [
+    {
+     "code": "A",
+     "items": [
+      {
+       "name": "Blade (fiber glass)",
+       "unit": "kg",
+       "quantity": 65,
+       "unit_cost": 250,
+       "amount": 16250,
+       "id": "igp-015-2023-a1"
+      },
+      {
+       "name": "Shaft (carbon steel)",
+       "unit": "pieces",
+       "quantity": 2,
+       "unit_cost": 3500,
+       "amount": 7000,
+       "id": "igp-015-2023-a2"
+      },
+      {
+       "name": "Bearing (steel)",
+       "unit": "pieces",
+       "quantity": 8,
+       "unit_cost": 500,
+       "amount": 4000,
+       "id": "igp-015-2023-a3"
+      },
+      {
+       "name": "Hexagonal head bolt (M10×1.5-10H)",
+       "unit": "pieces",
+       "quantity": 20,
+       "unit_cost": 50,
+       "amount": 1000,
+       "id": "igp-015-2023-a4"
+      },
+      {
+       "name": "Nut (M10×1.5-10H)",
+       "unit": "pieces",
+       "quantity": 20,
+       "unit_cost": 30,
+       "amount": 600,
+       "id": "igp-015-2023-a5"
+      },
+      {
+       "name": "Washer (M10)",
+       "unit": "pieces",
+       "quantity": 20,
+       "unit_cost": 20,
+       "amount": 400,
+       "id": "igp-015-2023-a6"
+      },
+      {
+       "name": "Generator",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 30000,
+       "amount": 30000,
+       "id": "igp-015-2023-a7"
+      },
+      {
+       "name": "Inverter",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 25000,
+       "amount": 25000,
+       "id": "igp-015-2023-a8"
+      },
+      {
+       "name": "Li+ battery",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 40000,
+       "amount": 40000,
+       "id": "igp-015-2023-a9"
+      },
+      {
+       "name": "Tower (3041 stainless steel tube)",
+       "unit": "meter",
+       "quantity": 10,
+       "unit_cost": 1000,
+       "amount": 10000,
+       "id": "igp-015-2023-a10"
+      },
+      {
+       "name": "Hub",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 10000,
+       "amount": 10000,
+       "id": "igp-015-2023-a11"
+      },
+      {
+       "name": "Gear box",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 25000,
+       "amount": 25000,
+       "id": "igp-015-2023-a12"
+      },
+      {
+       "name": "Brake",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 7000,
+       "amount": 7000,
+       "id": "igp-015-2023-a13"
+      },
+      {
+       "name": "Nacelle (fiber glass)",
+       "unit": "kg",
+       "quantity": 30,
+       "unit_cost": 500,
+       "amount": 15000,
+       "id": "igp-015-2023-a14"
+      },
+      {
+       "name": "Shroud (bamboo)",
+       "unit": "pieces",
+       "quantity": 100,
+       "unit_cost": 50,
+       "amount": 5000,
+       "id": "igp-015-2023-a15"
+      },
+      {
+       "name": "3D printing for airfoils",
+       "unit": "pieces",
+       "quantity": 12,
+       "unit_cost": 2000,
+       "amount": 24000,
+       "id": "igp-015-2023-a16"
+      },
+      {
+       "name": "3D printing, wind turbine blade",
+       "unit": "pieces",
+       "quantity": 4,
+       "unit_cost": 4000,
+       "amount": 16000,
+       "id": "igp-015-2023-a17"
+      },
+      {
+       "name": "Electric wire",
+       "unit": "meter",
+       "quantity": 50,
+       "unit_cost": 60,
+       "amount": 3000,
+       "id": "igp-015-2023-a18"
+      },
+      {
+       "name": "Conduit",
+       "unit": "meter",
+       "quantity": 40,
+       "unit_cost": 50,
+       "amount": 2000,
+       "id": "igp-015-2023-a19"
+      },
+      {
+       "name": "Multimeter (208A RAM DCCM)",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 2500,
+       "amount": 2500,
+       "id": "igp-015-2023-a20"
+      },
+      {
+       "name": "Dynamometer",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 15000,
+       "amount": 15000,
+       "id": "igp-015-2023-a21"
+      },
+      {
+       "name": "Purchasing wind data (wind speed and direction)",
+       "unit": "years",
+       "quantity": 3,
+       "unit_cost": 2000,
+       "amount": 6000,
+       "id": "igp-015-2023-a22"
+      },
+      {
+       "name": "Cost for testing blade at EDU",
+       "unit": "sample",
+       "quantity": 15,
+       "unit_cost": 1000,
+       "amount": 15000,
+       "id": "igp-015-2023-a23"
+      },
+      {
+       "name": "SSD (1 TB)",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 12000,
+       "amount": 12000,
+       "id": "igp-015-2023-a24"
+      },
+      {
+       "name": "RAM (32 GB DDR5)",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 13000,
+       "amount": 13000,
+       "id": "igp-015-2023-a25"
+      },
+      {
+       "name": "Purchasing ANSYS software (ANSYS 2022)",
+       "unit": "pieces",
+       "quantity": 1,
+       "unit_cost": 30000,
+       "amount": 30000,
+       "id": "igp-015-2023-a26"
+      },
+      {
+       "name": "Internet package (unlimited)",
+       "unit": "years",
+       "quantity": 2,
+       "unit_cost": 6000,
+       "amount": 12000,
+       "id": "igp-015-2023-a27"
+      },
+      {
+       "name": "Conference registration fee",
+       "unit": "paper",
+       "quantity": 2,
+       "unit_cost": 15000,
+       "amount": 30000,
+       "id": "igp-015-2023-a28"
+      }
+     ],
+     "stated_subtotal": 376750
+    },
+    {
+     "code": "B",
+     "items": [
+      {
+       "name": "Preliminary survey of Adama wind farm (personnel)",
+       "unit": "person",
+       "quantity": 2,
+       "days": 6,
+       "frequency": 1,
+       "unit_cost": 459,
+       "amount": 5508,
+       "id": "igp-015-2023-b1"
+      },
+      {
+       "name": "Collecting wind data from Adama (personnel)",
+       "unit": "person",
+       "quantity": 3,
+       "days": 4,
+       "frequency": 1,
+       "unit_cost": 459,
+       "amount": 5508,
+       "id": "igp-015-2023-b2"
+      },
+      {
+       "name": "Field work for purchasing materials (personnel)",
+       "unit": "person",
+       "quantity": 2,
+       "days": 6,
+       "frequency": 2,
+       "unit_cost": 144.8,
+       "amount": 3475,
+       "id": "igp-015-2023-b3"
+      },
+      {
+       "name": "Printing the 3D prototype at the Ministry of Innovation and Technology (personnel)",
+       "unit": "person",
+       "quantity": 2,
+       "days": 8,
+       "frequency": 1,
+       "unit_cost": 144.8,
+       "amount": 2317,
+       "id": "igp-015-2023-b4"
+      },
+      {
+       "name": "Carrying out experiments at EDU (personnel)",
+       "unit": "person",
+       "quantity": 2,
+       "days": 10,
+       "frequency": 2,
+       "unit_cost": 363,
+       "amount": 14520,
+       "id": "igp-015-2023-b5"
+      },
+      {
+       "name": "Professional to train software (personnel)",
+       "unit": "person",
+       "quantity": 2,
+       "days": 20,
+       "frequency": 1,
+       "unit_cost": 500,
+       "amount": 20000,
+       "id": "igp-015-2023-b6"
+      },
+      {
+       "name": "Professional to assemble the turbine (personnel)",
+       "unit": "person",
+       "quantity": 4,
+       "days": 5,
+       "frequency": 1,
+       "unit_cost": 500,
+       "amount": 10000,
+       "id": "igp-015-2023-b7"
+      },
+      {
+       "name": "Transport during preliminary survey of Adama wind farm",
+       "unit": "person",
+       "quantity": 2,
+       "days": 5,
+       "frequency": 1,
+       "unit_cost": 400,
+       "amount": 4000,
+       "id": "igp-015-2023-b8"
+      },
+      {
+       "name": "Transport for collecting wind data from Adama",
+       "unit": "person",
+       "quantity": 3,
+       "days": 4,
+       "frequency": 1,
+       "unit_cost": 400,
+       "amount": 4800,
+       "id": "igp-015-2023-b9"
+      },
+      {
+       "name": "Transport during 3D printing at MIoT",
+       "unit": "person",
+       "quantity": 2,
+       "days": 8,
+       "frequency": 2,
+       "unit_cost": 400,
+       "amount": 12800,
+       "id": "igp-015-2023-b10"
+      },
+      {
+       "name": "Transport for laboratory work at EDU",
+       "unit": "person",
+       "quantity": 2,
+       "days": 10,
+       "frequency": 2,
+       "unit_cost": 400,
+       "amount": 16000,
+       "id": "igp-015-2023-b11"
+      }
+     ],
+     "stated_subtotal": 98928
+    },
+    {
+     "code": "C",
+     "items": [
+      {
+       "name": "Contingency (5%)",
+       "unit": "%",
+       "amount": 23784,
+       "note": "5% of 475,678 (A + B), rounded.",
+       "id": "igp-015-2023-c1"
+      }
+     ]
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Aklilu Tesfamichael, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "budget_note": "Per diem lines with a unit cost of 144.8 are rounded to whole birr in the source (3,475 and 2,317).",
+   "source_corrections": [
+    "Spelling: Naccelle, Invertor, packege, personal (personnel), fild, carring, premimilary, Contigency, 3 D."
+   ]
+  },
+  {
+   "project_id": "igp-010-2023",
+   "currency": "ETB",
+   "allocated": 197120,
+   "categories": [
+    {
+     "code": "1",
+     "name": "Stationery"
+    },
+    {
+     "code": "2",
+     "name": "Printing service"
+    },
+    {
+     "code": "3",
+     "name": "Services related to field work and surveys"
+    },
+    {
+     "code": "4",
+     "name": "Transport cost"
+    },
+    {
+     "code": "5",
+     "name": "Communication, administration and training"
+    },
+    {
+     "code": "6",
+     "name": "Miscellaneous expenses (10%)"
+    }
+   ],
+   "budget": [
+    {
+     "code": "1",
+     "items": [
+      {
+       "name": "Pen",
+       "unit": "pieces",
+       "quantity": 10,
+       "unit_cost": 20,
+       "amount": 200,
+       "note": "Source shows 2,00; read as 200 (10 × 20).",
+       "id": "igp-010-2023-11"
+      },
+      {
+       "name": "Writing pads",
+       "unit": "pieces",
+       "quantity": 10,
+       "unit_cost": 50,
+       "amount": 500,
+       "note": "Source shows 5,00; read as 500 (10 × 50).",
+       "id": "igp-010-2023-12"
+      },
+      {
+       "name": "Paper",
+       "unit": "lump sum",
+       "amount": 2000,
+       "id": "igp-010-2023-13"
+      }
+     ],
+     "stated_subtotal": 2700
+    },
+    {
+     "code": "2",
+     "items": [
+      {
+       "name": "Printer toner",
+       "unit": "pieces",
+       "quantity": 2,
+       "unit_cost": 1500,
+       "amount": 3000,
+       "id": "igp-010-2023-21"
+      },
+      {
+       "name": "Color printing",
+       "unit": "pages",
+       "quantity": 40,
+       "unit_cost": 10,
+       "amount": 1000,
+       "id": "igp-010-2023-22"
+      }
+     ],
+     "stated_subtotal": 4000
+    },
+    {
+     "code": "3",
+     "items": [
+      {
+       "name": "Per diem (for main researchers)",
+       "unit": "lump sum",
+       "amount": 38000,
+       "id": "igp-010-2023-31"
+      },
+      {
+       "name": "Payment for data collectors",
+       "unit": "lump sum",
+       "amount": 58000,
+       "id": "igp-010-2023-32"
+      },
+      {
+       "name": "Fee for battery cell",
+       "unit": "pairs",
+       "quantity": 10,
+       "unit_cost": 50,
+       "amount": 500,
+       "id": "igp-010-2023-33"
+      },
+      {
+       "name": "Topographic map purchase",
+       "amount": 3000,
+       "id": "igp-010-2023-34"
+      }
+     ],
+     "stated_subtotal": 99500
+    },
+    {
+     "code": "4",
+     "items": [
+      {
+       "name": "Car rent (including driver and fuel costs)",
+       "unit": "lump sum",
+       "amount": 63000,
+       "id": "igp-010-2023-41"
+      }
+     ]
+    },
+    {
+     "code": "5",
+     "items": [
+      {
+       "name": "Communication cost",
+       "unit": "lump sum",
+       "amount": 10000,
+       "id": "igp-010-2023-51"
+      }
+     ],
+     "stated_subtotal": 10000
+    },
+    {
+     "code": "6",
+     "items": [
+      {
+       "name": "Miscellaneous expenses",
+       "unit": "%",
+       "amount": 17920,
+       "note": "Source line shows 17,720; the subtotal (17,920) and 10% of 179,200 both give 17,920, so 17,920 is used.",
+       "id": "igp-010-2023-61"
+      }
+     ],
+     "stated_subtotal": 17920
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Israel Tessema, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "source_corrections": [
+    "Amounts: 2,00 read as 200; 5,00 read as 500; miscellaneous line 17,720 read as 17,920.",
+    "Spelling: Lis, swrvice, uint, tatal, stationary (stationery), perdiem, researrchers."
+   ]
+  },
+  {
+   "project_id": "ig-32-2022",
+   "currency": "ETB",
+   "allocated": 380820,
+   "categories": [
+    {
+     "code": "A",
+     "name": "Project budget items"
+    },
+    {
+     "code": "B",
+     "name": "Contingency (10%)"
+    }
+   ],
+   "budget": [
+    {
+     "code": "A",
+     "items": [
+      {
+       "name": "Wood, Australia (6X45X2mm)",
+       "quantity": 10,
+       "unit_cost": 800,
+       "amount": 8000,
+       "id": "ig-32-2022-a1"
+      },
+      {
+       "name": "MDF wood (2X1)",
+       "quantity": 4,
+       "unit_cost": 1200,
+       "amount": 4800,
+       "id": "ig-32-2022-a2"
+      },
+      {
+       "name": "Mylar tape",
+       "quantity": 5,
+       "unit_cost": 700,
+       "amount": 3500,
+       "id": "ig-32-2022-a3"
+      },
+      {
+       "name": "Glass (1X1)",
+       "quantity": 4,
+       "unit_cost": 600,
+       "amount": 2400,
+       "id": "ig-32-2022-a4"
+      },
+      {
+       "name": "Aluminum foil",
+       "unit": "pack",
+       "quantity": 4,
+       "unit_cost": 1000,
+       "amount": 4000,
+       "id": "ig-32-2022-a5"
+      },
+      {
+       "name": "Small tiles",
+       "quantity": 12,
+       "unit_cost": 500,
+       "amount": 6000,
+       "id": "ig-32-2022-a6"
+      },
+      {
+       "name": "Metal sheet (2X1)",
+       "quantity": 4,
+       "unit_cost": 1400,
+       "amount": 6400,
+       "id": "ig-32-2022-a7"
+      },
+      {
+       "name": "Black spray",
+       "quantity": 10,
+       "unit_cost": 240,
+       "amount": 2400,
+       "id": "ig-32-2022-a8"
+      },
+      {
+       "name": "Pot",
+       "quantity": 4,
+       "unit_cost": 700,
+       "amount": 2800,
+       "id": "ig-32-2022-a9"
+      },
+      {
+       "name": "Adhesive",
+       "quantity": 5,
+       "unit_cost": 500,
+       "amount": 2500,
+       "id": "ig-32-2022-a10"
+      },
+      {
+       "name": "Fiber glass",
+       "unit": "kg",
+       "quantity": 2,
+       "unit_cost": 1200,
+       "amount": 2400,
+       "id": "ig-32-2022-a11"
+      },
+      {
+       "name": "Labour",
+       "quantity": 5,
+       "unit_cost": 2000,
+       "amount": 20000,
+       "id": "ig-32-2022-a12"
+      },
+      {
+       "name": "Food cost",
+       "amount": 10000,
+       "id": "ig-32-2022-a13"
+      },
+      {
+       "name": "Cooking fuel cost",
+       "amount": 50000,
+       "id": "ig-32-2022-a14"
+      },
+      {
+       "name": "Transportation cost",
+       "amount": 30000,
+       "id": "ig-32-2022-a15"
+      },
+      {
+       "name": "Stationery cost",
+       "amount": 2000,
+       "id": "ig-32-2022-a16"
+      },
+      {
+       "name": "Manufacturing cost",
+       "amount": 20000,
+       "id": "ig-32-2022-a17"
+      },
+      {
+       "name": "Pyranometers",
+       "quantity": 2,
+       "unit_cost": 7000,
+       "amount": 14000,
+       "id": "ig-32-2022-a18"
+      },
+      {
+       "name": "Data logger",
+       "quantity": 1,
+       "unit_cost": 25000,
+       "amount": 25000,
+       "id": "ig-32-2022-a19"
+      },
+      {
+       "name": "Cooked food nutrient and cooking quality",
+       "amount": 90000,
+       "id": "ig-32-2022-a20"
+      },
+      {
+       "name": "Per diem for field test in different areas of Ethiopia",
+       "amount": 40000,
+       "id": "ig-32-2022-a21"
+      }
+     ]
+    },
+    {
+     "code": "B",
+     "items": [
+      {
+       "name": "Contingency (10%)",
+       "unit": "%",
+       "amount": 34620,
+       "note": "Source line reads 'contagions 10%'; read as contingency.",
+       "id": "ig-32-2022-b1"
+      }
+     ]
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Mr. Arkbom Hailu, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "budget_note": "Source dimension column values are shown in the item names. Two lines do not multiply out (metal sheet, labour); they are flagged and not changed.",
+   "source_corrections": [
+    "Spelling: maylar (mylar), tylers (tiles), adhesieve, coooked, stationary (stationery), contagions (contingency), perdiem."
+   ]
+  },
+  {
+   "project_id": "ig-30-2022",
+   "currency": "ETB",
+   "allocated": 495500,
+   "categories": [
+    {
+     "code": "1",
+     "name": "Stationery and material cost"
+    },
+    {
+     "code": "2",
+     "name": "Per diem payment and related costs"
+    },
+    {
+     "code": "3",
+     "name": "Transportation cost for different flow gauging station sites"
+    },
+    {
+     "code": "4",
+     "name": "Miscellaneous expenses"
+    }
+   ],
+   "budget": [
+    {
+     "code": "1",
+     "items": [
+      {
+       "name": "Stationery cost",
+       "amount": 10000,
+       "id": "ig-30-2022-11"
+      },
+      {
+       "name": "Instrument cost for streamflow measurement devices",
+       "amount": 25000,
+       "id": "ig-30-2022-12"
+      },
+      {
+       "name": "Instrument installation cost",
+       "amount": 10000,
+       "id": "ig-30-2022-13"
+      },
+      {
+       "name": "Meteorological data cost",
+       "amount": 5000,
+       "id": "ig-30-2022-14"
+      }
+     ],
+     "stated_subtotal": 50000
+    },
+    {
+     "code": "2",
+     "items": [
+      {
+       "name": "Per diem payment",
+       "amount": 99000,
+       "id": "ig-30-2022-21"
+      },
+      {
+       "name": "Technical labour cost during data measurement",
+       "amount": 75000,
+       "id": "ig-30-2022-22"
+      },
+      {
+       "name": "Training for river water level data collectors",
+       "amount": 25000,
+       "id": "ig-30-2022-23"
+      },
+      {
+       "name": "River water level data collectors",
+       "amount": 59000,
+       "id": "ig-30-2022-24"
+      },
+      {
+       "name": "Travel and accommodation costs for the PI to attend conferences",
+       "amount": 97000,
+       "id": "ig-30-2022-25"
+      }
+     ],
+     "stated_subtotal": 355500
+    },
+    {
+     "code": "3",
+     "items": [
+      {
+       "name": "Transportation cost for different flow gauging station sites",
+       "amount": 55000,
+       "id": "ig-30-2022-31"
+      }
+     ],
+     "stated_subtotal": 55000
+    },
+    {
+     "code": "4",
+     "items": [
+      {
+       "name": "Miscellaneous expenses",
+       "amount": 35000,
+       "id": "ig-30-2022-41"
+      }
+     ]
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Getachew Tegegne, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "budget_note": "This amount (495,500) also matches the external project 'Climate Change and Hydrological Drought Assessment'.",
+   "source_corrections": [
+    "Spelling: devises (devices), measurment, stationary (stationery), perdiem."
+   ]
+  },
+  {
+   "project_id": "ig-28-2022-b",
+   "currency": "ETB",
+   "allocated": 472500,
+   "categories": [
+    {
+     "code": "1",
+     "name": "Laboratory test payment"
+    },
+    {
+     "code": "2",
+     "name": "Per diem payment for five investigators"
+    },
+    {
+     "code": "3",
+     "name": "Transportation expenses for on-site visit"
+    },
+    {
+     "code": "4",
+     "name": "Disseminating the project"
+    },
+    {
+     "code": "5",
+     "name": "Miscellaneous expenses"
+    }
+   ],
+   "budget": [
+    {
+     "code": "1",
+     "items": [
+      {
+       "name": "Data collection, modelling and analysis costs in Ethiopian Power work",
+       "amount": 80000,
+       "id": "ig-28-2022-b-11"
+      },
+      {
+       "name": "Material cost for inception report, draft final and final report preparation; printing, copying, laminating, binding, etc.",
+       "amount": 15000,
+       "id": "ig-28-2022-b-12"
+      },
+      {
+       "name": "Labour cost during feasibility study and prototype work",
+       "amount": 15000,
+       "id": "ig-28-2022-b-13"
+      }
+     ],
+     "stated_subtotal": 110000
+    },
+    {
+     "code": "2",
+     "items": [
+      {
+       "name": "Per diem for five investigators",
+       "amount": 90000,
+       "note": "Covers visiting the existing wind farms (Adama-I and II) for data collection and validation; visiting ongoing wind farms including the Asela 100 MW wind farm and other feasible areas (at least 5); and data collection from EEP and EEU.",
+       "id": "ig-28-2022-b-21"
+      }
+     ]
+    },
+    {
+     "code": "3",
+     "items": [
+      {
+       "name": "Impact test on wind integration with the grid at Adama-I wind farm (induction generator type)",
+       "amount": 25000,
+       "id": "ig-28-2022-b-31"
+      },
+      {
+       "name": "Impact test on wind integration with the grid at Adama-II wind farm (DFIG generator type)",
+       "amount": 25000,
+       "id": "ig-28-2022-b-32"
+      }
+     ],
+     "stated_subtotal": 50000
+    },
+    {
+     "code": "4",
+     "items": [
+      {
+       "name": "Disseminating the project (small-scale wind power system cost), prototype implementation cost",
+       "amount": 200000,
+       "id": "ig-28-2022-b-41"
+      }
+     ]
+    },
+    {
+     "code": "5",
+     "items": [
+      {
+       "name": "Miscellaneous expenses",
+       "amount": 22500,
+       "id": "ig-28-2022-b-51"
+      }
+     ]
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Teshome Goa, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "source_corrections": [
+    "Subtotal written as 50.000.00 read as 50,000.",
+    "Spelling: priniting, visting, miscellaneouse, perdiem."
+   ]
+  },
+  {
+   "project_id": "ig-29-2022",
+   "currency": "ETB",
+   "allocated": 498280.68,
+   "categories": [
+    {
+     "code": "1",
+     "name": "Stationery and material cost"
+    },
+    {
+     "code": "2",
+     "name": "Per diem and technical costs"
+    },
+    {
+     "code": "3",
+     "name": "Transportation expense"
+    },
+    {
+     "code": "4",
+     "name": "Miscellaneous expenses (10%)"
+    }
+   ],
+   "budget": [
+    {
+     "code": "1",
+     "items": [
+      {
+       "name": "Stationery and material cost",
+       "amount": 6000,
+       "id": "ig-29-2022-11"
+      },
+      {
+       "name": "Meters and tubes, rope, flat wood and angle iron",
+       "amount": 20000,
+       "id": "ig-29-2022-12"
+      },
+      {
+       "name": "Safety shoes, gloves and rain clothes for work in the river",
+       "amount": 10500,
+       "id": "ig-29-2022-13"
+      },
+      {
+       "name": "Cement, gravel stone and sand",
+       "amount": 5000,
+       "id": "ig-29-2022-14"
+      },
+      {
+       "name": "Water level instruments and installation cost for river levels and stream flow measurement",
+       "amount": 38000,
+       "note": "The source repeats 38,000 on the wrapped description line; it is counted once.",
+       "id": "ig-29-2022-15"
+      },
+      {
+       "name": "Meteorological and remote sensing data cost",
+       "amount": 5000,
+       "id": "ig-29-2022-16"
+      }
+     ],
+     "stated_subtotal": 91500
+    },
+    {
+     "code": "2",
+     "items": [
+      {
+       "name": "Per diem payment for three investigators",
+       "amount": 99980.44,
+       "id": "ig-29-2022-21"
+      },
+      {
+       "name": "Technical labour cost during stream flow measurement",
+       "amount": 65000,
+       "id": "ig-29-2022-22"
+      },
+      {
+       "name": "Training for stream water data collectors",
+       "amount": 20000,
+       "id": "ig-29-2022-23"
+      },
+      {
+       "name": "River water level data collectors",
+       "amount": 73502,
+       "id": "ig-29-2022-24"
+      },
+      {
+       "name": "Stakeholder consultation meeting for extracting historical information and validating ETa data products",
+       "amount": 20000,
+       "id": "ig-29-2022-25"
+      }
+     ],
+     "stated_subtotal": 278502
+    },
+    {
+     "code": "3",
+     "items": [
+      {
+       "name": "Transportation and per diem for travelling to rivers, reservoirs and flow gauge station sites",
+       "amount": 90000,
+       "id": "ig-29-2022-31"
+      }
+     ],
+     "stated_subtotal": 90000
+    },
+    {
+     "code": "4",
+     "items": [
+      {
+       "name": "Miscellaneous expenses",
+       "unit": "%",
+       "amount": 45298.24,
+       "note": "10% of the stated total of 452,982.",
+       "id": "ig-29-2022-41"
+      }
+     ]
+    }
+   ],
+   "records": [],
+   "updated": "13 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Approved proposal budget for Dr. Yohannes Degu, entered from the proposal document. Expenditure records have not been entered."
+   },
+   "budget_note": "The stated subtotal for category 1 (91,500) does not match its items (84,500) and category 2 (278,502) differs from its items (278,482.44). The stated total before miscellaneous expenses (452,982) agrees with the items.",
+   "source_corrections": [
+    "Spelling: patment, theree, techinical, traning, co;;ectors, stackecholder, measurnment, reserviors, meteological, remot, tubi (read as tubes), stationary (stationery), perdiem."
+   ]
   }
  ]
 }
