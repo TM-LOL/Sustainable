@@ -480,3 +480,16 @@ footer .copy p{margin:0}
 .signin input[type=email],.signin input[type=password],.signin input[type=text]{background:rgba(255,255,255,.93);border-color:#5d6575}
 .signin .logo{background:rgba(255,255,255,.92)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.signin{--glass:.9}}
+
+/* sign-in: narrower, taller and clearer glass so the building shows through */
+.signin{--glass:.34;background:linear-gradient(rgba(18,28,66,.22),rgba(18,28,66,.4)),url(../assets/images/hero.jpg) center/cover,#121c42}
+.signin .box{max-width:340px;padding:30px 26px 24px;border-radius:18px;-webkit-backdrop-filter:blur(3px) saturate(1.1);backdrop-filter:blur(3px) saturate(1.1);border:1px solid rgba(255,255,255,.55);border-top:6px solid var(--gold);box-shadow:0 24px 60px rgba(8,14,40,.4)}
+.signin .logo{width:92px;margin:0 auto 14px}
+.signin h1{font-size:21px;margin:0 4px 6px;text-shadow:0 0 10px rgba(255,255,255,.75)}
+.signin .sub{margin:0 0 22px;text-shadow:0 0 10px rgba(255,255,255,.75)}
+.signin label{margin-bottom:15px;text-shadow:0 0 8px rgba(255,255,255,.8)}
+.signin input[type=email],.signin input[type=password],.signin input[type=text]{padding:12px 13px}
+.signin .show{margin:2px 0 18px;text-shadow:0 0 8px rgba(255,255,255,.8)}
+.signin .go{padding:13px}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.signin{--glass:.8}}
+@media(max-height:760px){.signin .box{padding:20px 24px 16px}.signin .logo{width:66px;margin-bottom:8px}.signin h1{font-size:18px}.signin .sub{margin-bottom:12px}.signin label{margin-bottom:9px}.signin .show{margin-bottom:10px}.signin .go{padding:10px}}
