@@ -469,3 +469,14 @@ footer .copy p{margin:0}
 .tscroll.tall{max-height:560px;overflow:auto}
 .tscroll.tall .ft thead th{position:sticky;top:0;z-index:1}
 .ft td .flag{display:block;margin-top:3px;width:fit-content}
+
+/* sign-in: more transparent glass card, building clearly visible behind it */
+.signin{--glass:.58;background:linear-gradient(rgba(18,28,66,.38),rgba(18,28,66,.55)),url(../assets/images/hero.jpg) center/cover,#121c42}
+.signin .box{background:rgba(250,248,243,var(--glass));-webkit-backdrop-filter:blur(16px) saturate(1.15);backdrop-filter:blur(16px) saturate(1.15);border:1px solid rgba(255,255,255,.45);border-top:6px solid var(--gold);box-shadow:0 24px 60px rgba(8,14,40,.45)}
+.signin h1{color:#0d1535}
+.signin .sub{color:#1c2332;font-weight:500}
+.signin label{color:#0b1020;font-weight:600}
+.signin .show{color:#0b1020}
+.signin input[type=email],.signin input[type=password],.signin input[type=text]{background:rgba(255,255,255,.93);border-color:#5d6575}
+.signin .logo{background:rgba(255,255,255,.92)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.signin{--glass:.9}}
