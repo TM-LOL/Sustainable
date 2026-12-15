@@ -550,7 +550,12 @@
      "no": 2,
      "details": "Three investigators to Adama for 10 days",
      "amount": 14310,
-     "requested_by": "Dr. Ali"
+     "requested_by": "Dr. Ali",
+     "category": "E",
+     "line": "e1",
+     "map_basis": "ledger lists this record in its per diem column",
+     "activity": "Per diem",
+     "note": "Activity not stated in the original ledger row; the ledger shows the amount in its per diem column."
     },
     {
      "no": 3,
@@ -640,7 +645,8 @@
      "requested_by": "Dr. Ali",
      "date_original": "22/11/2018",
      "category": "F",
-     "map_basis": "activity label"
+     "map_basis": "activity label",
+     "review_note": "The ledger's per diem column omits this amount (9,600), so its per diem total (86,766) is 9,600 lower than the per diem records listed here (96,366)."
     },
     {
      "no": 12,
@@ -682,7 +688,13 @@
    "_note": "budget: list of {code, items:[{id,name,unit,quantity,days,unit_cost,amount}]} using the category codes above. records: category/line link a record to the approved budget (leave out when unsure; it is then shown as 'Unmapped – Requires Financial Review'). The approved budget is the baseline and is never changed by expenditure.",
    "budget_note": "Entered exactly as in the approved proposal. Item names, units, quantities, unit costs and totals are not corrected. Where the source shows an expression (3*4, 950*2, 32*12) the expression is displayed and its calculated value is used for checking. The source lists chemicals and glassware under one heading; items are grouped here as A (chemicals, reagents, raw materials) and B (glassware, equipment, consumables).",
    "default_requester": "Dr. Ali",
-   "updated": "13 December 2026"
+   "updated": "15 December 2026",
+   "reported_perdiem": {
+    "budget": 96600,
+    "spent": 86766,
+    "balance": 9834
+   },
+   "reported_balance": 168634
   },
   {
    "project_id": "ext-wind",
@@ -939,16 +951,74 @@
      ]
     }
    ],
-   "records": [],
-   "updated": "13 December 2026",
+   "records": [
+    {
+     "no": 1,
+     "date_original": "25/03/2017",
+     "requested_by": "Dr. Mulugeta Admas",
+     "activity": "Per diem",
+     "details": "Per diem for 1 investigator for 15 days to Hawassa",
+     "amount": 7080,
+     "category": "4",
+     "line": "irg-33-2024-41",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 2,
+     "requested_by": "Dr. Mulugeta Admas",
+     "activity": "Data collection",
+     "details": "Advance payment",
+     "amount": 90000,
+     "category": "2",
+     "map_basis": "activity label matches an approved budget category"
+    },
+    {
+     "no": 3,
+     "date_original": "17/06/2017",
+     "requested_by": "Dr. Mulugeta Admas",
+     "activity": "Per diem",
+     "details": "Per diem for 1 investigator for 15 days to Hawassa",
+     "amount": 7155,
+     "category": "4",
+     "line": "irg-33-2024-41",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 4,
+     "date_original": "01/08/2017",
+     "requested_by": "Dr. Mulugeta Admas",
+     "activity": "Per diem",
+     "details": "Per diem for 1 investigator for 15 days to Hawassa",
+     "amount": 7155,
+     "category": "4",
+     "line": "irg-33-2024-41",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 5,
+     "requested_by": "Dr. Mulugeta Admas",
+     "activity": "Data collection and transport",
+     "details": "Advance payment",
+     "amount": 125000
+    }
+   ],
+   "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Mulugeta Admas, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
    },
    "budget_note": "Category headings 1 and 3 are descriptive labels added for presentation; the source gives no heading for item 1.",
    "source_corrections": [
     "Spelling: surtace, sedment, measurnment, metreological, reaserchers, perdiem."
-   ]
+   ],
+   "default_requester": "Dr. Mulugeta Admas",
+   "reported_spent": 236390,
+   "reported_balance": 258110,
+   "reported_perdiem": {
+    "budget": 60000,
+    "spent": 21390,
+    "balance": 38610
+   }
   },
   {
    "project_id": "irg-20-2024",
@@ -1021,16 +1091,220 @@
      ]
     }
    ],
-   "records": [],
-   "updated": "13 December 2026",
+   "records": [
+    {
+     "no": 1,
+     "date_original": "22/05/2016",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "2 investigators for 15 days for data collection",
+     "amount": 14100,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 2,
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Labour",
+     "details": "Advance payment",
+     "amount": 24600,
+     "category": "A",
+     "line": "irg-20-2024-a5",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 3,
+     "date_original": "24/07/2016",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "1 investigator for 3 days and 1 investigator for 10 days",
+     "amount": 6110,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 4,
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Biofuel characterization and nano-biochar production",
+     "details": "Advance payment",
+     "amount": 33000
+    },
+    {
+     "no": 5,
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Air ticket procurement",
+     "details": "AA to Jimma round trip",
+     "amount": 7078,
+     "category": "A",
+     "line": "irg-20-2024-a2",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 6,
+     "date_original": "21/01/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "2 investigators for 11 days to Adama and Jimma",
+     "amount": 10098,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 7,
+     "date_original": "23/01/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Laboratory",
+     "details": "Nano-biochar characterization",
+     "amount": 22000,
+     "category": "A",
+     "line": "irg-20-2024-a8",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 8,
+     "date_original": "29/02/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "1 investigator for 15 days to Adama and 1 investigator for 25 days to Jimma",
+     "amount": 18800,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 9,
+     "date_original": "8/4/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Transport cost for Adem to Jimma and AA",
+     "amount": 1570,
+     "category": "A",
+     "line": "irg-20-2024-a2",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 10,
+     "date_original": "18/04/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Nano-biochar characterization, seed collection and seed decortication",
+     "details": "Advance payment",
+     "amount": 60100
+    },
+    {
+     "no": 11,
+     "date_original": "18/04/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "Two investigators to Jimma and Fiche for 21 and 20 days respectively",
+     "amount": 16482,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 12,
+     "date_original": "17/06/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "1 investigator for 10 days to Harar",
+     "amount": 4700,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 13,
+     "date_original": "5/9/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "1 investigator for 10 days to Fiche",
+     "amount": 4020,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 14,
+     "date_original": "4/9/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Air ticket procurement",
+     "details": "Transport cost for Samson to and from Dire Dawa (estimated)",
+     "amount": 9000,
+     "category": "A",
+     "line": "irg-20-2024-a2",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 15,
+     "date_original": "08/09/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Air ticket procurement",
+     "details": "Transport cost for Samson to and from Arba Minch (estimated)",
+     "amount": 9000,
+     "category": "A",
+     "line": "irg-20-2024-a2",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 16,
+     "date_original": "14/12/2017",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "1 investigator for 4 days to Adama",
+     "amount": 1836,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 17,
+     "date_original": "7/1/2018",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Laboratory experiment",
+     "details": "Advance payment",
+     "amount": 75798
+    },
+    {
+     "no": 18,
+     "date_original": "30/12/2016",
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Per diem",
+     "details": "1 investigator for 15 days to Harar",
+     "amount": 7050,
+     "category": "A",
+     "line": "irg-20-2024-a3",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 19,
+     "requested_by": "Dr. Samson Mekbib",
+     "activity": "Chemical cost",
+     "details": "Purchased",
+     "amount": 80865,
+     "category": "A",
+     "line": "irg-20-2024-a1",
+     "map_basis": "activity label matches an approved budget line"
+    }
+   ],
+   "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Samson Mekbib, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
    },
    "budget_note": "The source numbering skips item 5. The stated grand total (488,760) is 28,800 more than the listed items (459,960); a missing item may explain this.",
    "source_corrections": [
     "Spelling: discription, reaserchers, perdiem; 'Jima university' read as Jimma University."
-   ]
+   ],
+   "default_requester": "Dr. Samson Mekbib",
+   "reported_spent": 406207,
+   "reported_balance": 82553,
+   "reported_perdiem": {
+    "budget": 78660,
+    "spent": 83196,
+    "balance": -4536
+   }
   },
   {
    "project_id": "igp-015-2023",
@@ -1410,16 +1684,151 @@
      ]
     }
    ],
-   "records": [],
-   "updated": "13 December 2026",
+   "records": [
+    {
+     "no": 1,
+     "date_original": "13/02/2016",
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Per diem",
+     "details": "Per diem for 26 days for two investigators",
+     "amount": 23868,
+     "category": "B",
+     "map_basis": "activity label matches an approved budget category"
+    },
+    {
+     "no": 2,
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Preliminary survey and data collection",
+     "details": "Advance payment for fuel",
+     "amount": 8608
+    },
+    {
+     "no": 3,
+     "date_original": "15/01/2017",
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Per diem",
+     "details": "Per diem for 16 days for two investigators to Adama",
+     "amount": 14688,
+     "category": "B",
+     "map_basis": "activity label matches an approved budget category"
+    },
+    {
+     "no": 4,
+     "date_original": "14/4/2017",
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Advance payment",
+     "details": "Production cost, wind turbine",
+     "amount": 97000,
+     "category": "A",
+     "map_basis": "activity label matches an approved budget category"
+    },
+    {
+     "no": 5,
+     "date_original": "20/10/2017",
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Purchase request",
+     "requested_amount": 107610,
+     "note": "Shown in the request column of the ledger, not in the utilized column. It is a pending request and is not counted as expenditure.",
+     "date_note": "Written as 20/10/17; read as 2017."
+    },
+    {
+     "no": 6,
+     "date_original": "12/1/2018",
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Per diem",
+     "details": "Per diem for carrying out experiments on airfoils at Adama",
+     "amount": 30520,
+     "category": "B",
+     "map_basis": "activity label matches an approved budget category"
+    },
+    {
+     "no": 7,
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Per diem",
+     "details": "Per diem for professionals to assemble the turbine",
+     "amount": 10000,
+     "category": "B",
+     "line": "igp-015-2023-b7",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 8,
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Testing",
+     "details": "Cost for testing performance of airfoils at ASTU",
+     "amount": 15000,
+     "category": "A",
+     "line": "igp-015-2023-a23",
+     "map_basis": "activity label matches an approved budget line",
+     "note": "Details name ASTU; the approved budget line names EDU."
+    },
+    {
+     "no": 9,
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Per diem",
+     "details": "Per diem for data collection during turbine field test at AASTU",
+     "amount": 6000,
+     "category": "B",
+     "map_basis": "activity label matches an approved budget category"
+    },
+    {
+     "no": 10,
+     "date_original": "27/02/2018",
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Per diem",
+     "details": "Per diem for 9 days for 2 investigators to Adama",
+     "amount": 28926,
+     "category": "B",
+     "map_basis": "activity label matches an approved budget category"
+    },
+    {
+     "no": 11,
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Advance payment",
+     "details": "Lab work: testing the performance of airfoils",
+     "amount": 15000,
+     "category": "A",
+     "line": "igp-015-2023-a23",
+     "map_basis": "activity label matches an approved budget line",
+     "review_note": "Same activity and amount as record 8. Confirm this is not a duplicate entry."
+    },
+    {
+     "no": 12,
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Advance payment",
+     "details": "For wind power assembly",
+     "amount": 10000,
+     "category": "B",
+     "line": "igp-015-2023-b7",
+     "map_basis": "activity label matches an approved budget line",
+     "review_note": "Same activity and amount as record 7. Confirm this is not a duplicate entry."
+    },
+    {
+     "no": 13,
+     "requested_by": "Dr. Aklilu Tesfamichael",
+     "activity": "Advance payment",
+     "details": "Data collection",
+     "amount": 6000,
+     "review_note": "Same activity and amount as record 9. Confirm this is not a duplicate entry."
+    }
+   ],
+   "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Aklilu Tesfamichael, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
    },
    "budget_note": "Per diem lines with a unit cost of 144.8 are rounded to whole birr in the source (3,475 and 2,317).",
    "source_corrections": [
     "Spelling: Naccelle, Invertor, packege, personal (personnel), fild, carring, premimilary, Contigency, 3 D."
-   ]
+   ],
+   "default_requester": "Dr. Aklilu Tesfamichael",
+   "reported_spent": 265609.75,
+   "reported_balance": 233852.25,
+   "reported_perdiem": {
+    "budget": 98928,
+    "spent": 114002,
+    "balance": -15074
+   }
   },
   {
    "project_id": "igp-010-2023",
@@ -1572,16 +1981,56 @@
      "stated_subtotal": 17920
     }
    ],
-   "records": [],
-   "updated": "13 December 2026",
+   "records": [
+    {
+     "no": 1,
+     "date_original": "23/05/2016",
+     "requested_by": "Dr. Israel Tessema",
+     "activity": "Per diem",
+     "details": "1 investigator for 15 days",
+     "amount": 7050,
+     "category": "3",
+     "line": "igp-010-2023-31",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 2,
+     "requested_by": "Dr. Israel Tessema",
+     "activity": "Advance payment",
+     "details": "Data collectors",
+     "amount": 28600,
+     "category": "3",
+     "line": "igp-010-2023-32",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 3,
+     "date_original": "29/08/2016",
+     "requested_by": "Dr. Israel Tessema",
+     "activity": "Per diem",
+     "details": "1 investigator for 15 days",
+     "amount": 7050,
+     "category": "3",
+     "line": "igp-010-2023-31",
+     "map_basis": "activity label matches an approved budget line"
+    }
+   ],
+   "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Israel Tessema, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
    },
    "source_corrections": [
     "Amounts: 2,00 read as 200; 5,00 read as 500; miscellaneous line 17,720 read as 17,920.",
     "Spelling: Lis, swrvice, uint, tatal, stationary (stationery), perdiem, researrchers."
-   ]
+   ],
+   "default_requester": "Dr. Israel Tessema",
+   "reported_spent": 42700,
+   "reported_balance": 154420,
+   "reported_perdiem": {
+    "budget": 38000,
+    "spent": 14100
+   }
   },
   {
    "project_id": "ig-32-2022",
@@ -1751,16 +2200,118 @@
      ]
     }
    ],
-   "records": [],
-   "updated": "13 December 2026",
+   "records": [
+    {
+     "no": 1,
+     "date_original": "21/3/2016",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Per diem",
+     "details": "Per diem for 15 days for two investigators to Adama",
+     "amount": 13770,
+     "category": "A",
+     "line": "ig-32-2022-a21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 2,
+     "date_original": "26/04/2016",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Labour",
+     "details": "Part of advance payment of 80,000",
+     "amount": 20000,
+     "category": "A",
+     "line": "ig-32-2022-a12",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date of the 80,000 advance payment request."
+    },
+    {
+     "no": 3,
+     "date_original": "26/04/2016",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Cooking fuel cost",
+     "details": "Part of advance payment of 80,000",
+     "amount": 50000,
+     "category": "A",
+     "line": "ig-32-2022-a14",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date of the 80,000 advance payment request."
+    },
+    {
+     "no": 4,
+     "date_original": "26/04/2016",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Food cost",
+     "details": "Part of advance payment of 80,000",
+     "amount": 10000,
+     "category": "A",
+     "line": "ig-32-2022-a13",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date of the 80,000 advance payment request."
+    },
+    {
+     "no": 5,
+     "date_original": "27/7/2016",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Per diem",
+     "details": "Per diem for 15 days for one investigator to Hawassa",
+     "amount": 7155,
+     "category": "A",
+     "line": "ig-32-2022-a21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 6,
+     "date_original": "7/4/2017",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Per diem",
+     "details": "15 days to Adama for two investigators",
+     "amount": 13770,
+     "category": "A",
+     "line": "ig-32-2022-a21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 7,
+     "date_original": "28/09/2018",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Advance payment",
+     "details": "Box cooker manufacture",
+     "amount": 20000,
+     "category": "A",
+     "line": "ig-32-2022-a17",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Written as 28/9/18; read as 2018."
+    },
+    {
+     "no": 8,
+     "date_original": "28/09/2018",
+     "requested_by": "Mr. Arkbom Hailu",
+     "activity": "Cooked food nutrient and cooking quality",
+     "amount": 90000,
+     "category": "A",
+     "line": "ig-32-2022-a20",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above (28/9/18)."
+    }
+   ],
+   "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Mr. Arkbom Hailu, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
    },
    "budget_note": "Source dimension column values are shown in the item names. Two lines do not multiply out (metal sheet, labour); they are flagged and not changed.",
    "source_corrections": [
     "Spelling: maylar (mylar), tylers (tiles), adhesieve, coooked, stationary (stationery), contagions (contingency), perdiem."
-   ]
+   ],
+   "default_requester": "Mr. Arkbom Hailu",
+   "reported_spent": 224695,
+   "reported_balance": 156125,
+   "reported_perdiem": {
+    "budget": 40000,
+    "spent": 34695,
+    "balance": 5305
+   },
+   "ledger_notes": "The 80,000 advance payment is entered as its three listed components (20,000 + 50,000 + 10,000) so it is not counted twice."
   },
   {
    "project_id": "ig-30-2022",
@@ -1971,21 +2522,74 @@
      ]
     }
    ],
-   "records": [],
-   "updated": "13 December 2026",
+   "records": [
+    {
+     "no": 1,
+     "date_original": "19/03/2016",
+     "requested_by": "Dr. Teshome Goa",
+     "activity": "Per diem",
+     "details": "Per diem for 25 days for two investigators to Adama",
+     "amount": 22950,
+     "category": "2",
+     "line": "ig-28-2022-b-21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 2,
+     "date_original": "25/03/2016",
+     "requested_by": "Dr. Teshome Goa",
+     "activity": "Per diem",
+     "details": "Per diem for 15 days for two investigators to Adama",
+     "amount": 13770,
+     "category": "2",
+     "line": "ig-28-2022-b-21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 3,
+     "requested_by": "Dr. Teshome Goa",
+     "activity": "Daily labour",
+     "details": "Advance payment",
+     "amount": 13000,
+     "category": "1",
+     "line": "ig-28-2022-b-13",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 4,
+     "date_original": "20/3/2015",
+     "requested_by": "Dr. Teshome Goa",
+     "activity": "Data collection",
+     "details": "Advance payment",
+     "amount": 80000,
+     "category": "1",
+     "line": "ig-28-2022-b-11",
+     "map_basis": "activity label matches an approved budget line",
+     "review_note": "This date is earlier than the other requests (2015 against 2016). Confirm the date."
+    }
+   ],
+   "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Teshome Goa, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
    },
    "source_corrections": [
     "Subtotal written as 50.000.00 read as 50,000.",
     "Spelling: priniting, visting, miscellaneouse, perdiem."
-   ]
+   ],
+   "default_requester": "Dr. Teshome Goa",
+   "reported_spent": 129720,
+   "reported_balance": 342780,
+   "reported_perdiem": {
+    "budget": 90000,
+    "spent": 36720,
+    "balance": 53280
+   }
   },
   {
    "project_id": "ig-29-2022",
    "currency": "ETB",
-   "allocated": 498280.68,
+   "allocated": 488600,
    "categories": [
     {
      "code": "1",
@@ -2097,16 +2701,331 @@
      ]
     }
    ],
-   "records": [],
-   "updated": "13 December 2026",
+   "records": [
+    {
+     "no": 1,
+     "date_original": "26/2/2017",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Per diem",
+     "details": "Per diem for 15 days to Sendafa",
+     "amount": 6885,
+     "category": "2",
+     "line": "ig-29-2022-21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 2,
+     "date_original": "26/2/2017",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "River water level data collection",
+     "amount": 50000,
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 3,
+     "date_original": "26/2/2017",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "River water flow data collection",
+     "amount": 50000,
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 4,
+     "date_original": "4/13/2016",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Per diem",
+     "details": "Per diem for 15 days to Sendafa",
+     "amount": 6885,
+     "category": "2",
+     "line": "ig-29-2022-21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 5,
+     "date_original": "4/13/2016",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "River water level data collection",
+     "amount": 60000,
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 6,
+     "date_original": "4/13/2016",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "River water flow data collection",
+     "amount": 60000,
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 7,
+     "date_original": "21/9/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Data collectors",
+     "amount": 5000
+    },
+    {
+     "no": 8,
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Per diem",
+     "details": "River water level and stream flow, per diem for 14 days for data collectors",
+     "amount": 6426,
+     "category": "2",
+     "line": "ig-29-2022-21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 9,
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Training for data collectors",
+     "amount": 20000,
+     "category": "2",
+     "line": "ig-29-2022-23",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 10,
+     "date_original": "23/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Per diem",
+     "details": "15 days for two investigators to Sendafa (11) and A.A. (4)",
+     "amount": 13770,
+     "category": "2",
+     "line": "ig-29-2022-21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 11,
+     "date_original": "23/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "River water level data collectors",
+     "amount": 14000,
+     "category": "2",
+     "line": "ig-29-2022-24",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 12,
+     "date_original": "23/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Technical assistance, streamflow measurement",
+     "details": "River water level and flow measurement",
+     "amount": 18000,
+     "category": "2",
+     "line": "ig-29-2022-22",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 13,
+     "date_original": "23/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Labour",
+     "details": "Transport of measuring devices",
+     "amount": 4000,
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 14,
+     "date_original": "24/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "River water level data collectors",
+     "amount": 14000,
+     "category": "2",
+     "line": "ig-29-2022-24",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 15,
+     "date_original": "24/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Technical assistance, streamflow measurement",
+     "details": "River water level and flow measurement",
+     "amount": 11000,
+     "category": "2",
+     "line": "ig-29-2022-22",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 16,
+     "date_original": "24/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Stakeholder consultation",
+     "details": "For extracting historical information",
+     "amount": 15000,
+     "category": "2",
+     "line": "ig-29-2022-25",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 17,
+     "date_original": "24/5/2015",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Per diem",
+     "details": "15 days for one investigator to Sendafa (12) and A.A. (3)",
+     "amount": 6885,
+     "category": "2",
+     "line": "ig-29-2022-21",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 18,
+     "date_original": "2/10/2014",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Per diem",
+     "details": "Per diem for 10 days for two investigators to Sendafa and around A.A.",
+     "amount": 9180,
+     "category": "2",
+     "line": "ig-29-2022-21",
+     "map_basis": "activity label matches an approved budget line"
+    },
+    {
+     "no": 19,
+     "date_original": "2/10/2014",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "River water level data collectors",
+     "amount": 16000,
+     "category": "2",
+     "line": "ig-29-2022-24",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 20,
+     "date_original": "2/10/2014",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Technical assistance, streamflow measurement",
+     "details": "River water level and flow measurement",
+     "amount": 14000,
+     "category": "2",
+     "line": "ig-29-2022-22",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    },
+    {
+     "no": 21,
+     "date_original": "2/10/2014",
+     "requested_by": "Dr. Yohannes Degu",
+     "activity": "Transportation",
+     "details": "For investigators and measuring devices",
+     "amount": 6000,
+     "category": "3",
+     "line": "ig-29-2022-31",
+     "map_basis": "activity label matches an approved budget line",
+     "date_note": "Date taken from the request line above."
+    }
+   ],
+   "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Yohannes Degu, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
    },
    "budget_note": "The stated subtotal for category 1 (91,500) does not match its items (84,500) and category 2 (278,502) differs from its items (278,482.44). The stated total before miscellaneous expenses (452,982) agrees with the items.",
    "source_corrections": [
     "Spelling: patment, theree, techinical, traning, co;;ectors, stackecholder, measurnment, reserviors, meteological, remot, tubi (read as tubes), stationary (stationery), perdiem."
-   ]
+   ],
+   "default_requester": "Dr. Yohannes Degu",
+   "reported_spent": 407031,
+   "reported_balance": 81569,
+   "ledger_notes": "The ledger shows an allocated budget of 488,600, while the approved proposal items total 498,280.68. Both are shown and flagged for verification. Lines under one request carry that request's date."
+  },
+  {
+   "project_id": "ig-15-2022",
+   "currency": "ETB",
+   "allocated": 498729,
+   "categories": [],
+   "budget": [],
+   "records": [
+    {
+     "no": 1,
+     "date_original": "19/03/2016",
+     "requested_by": "Dr. Getachew Adam",
+     "activity": "Per diem",
+     "details": "Per diem for 24 days for two investigators to Adama",
+     "amount": 22560
+    },
+    {
+     "no": 2,
+     "date_original": "8/4/2016",
+     "requested_by": "Dr. Getachew Adam",
+     "activity": "Sample collection, data collection",
+     "details": "Per diem for 24 days for four investigators to Hawassa",
+     "amount": 45120
+    }
+   ],
+   "default_requester": "Dr. Getachew Adam",
+   "reported_spent": 67680,
+   "reported_balance": 431049,
+   "updated": "15 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+   }
+  },
+  {
+   "project_id": "irg-32-2024",
+   "currency": "ETB",
+   "allocated": 455006,
+   "categories": [],
+   "budget": [],
+   "records": [
+    {
+     "no": 1,
+     "date_original": "1/4/2017",
+     "requested_by": "Dr. Milkias Berhanu",
+     "activity": "Advance payment",
+     "details": "Cost for data collector/expert and data cleaning and processing",
+     "amount": 281566
+    },
+    {
+     "no": 2,
+     "date_original": "30/3/2017",
+     "requested_by": "Dr. Milkias Berhanu",
+     "activity": "Per diem",
+     "details": "Per diem for 3 investigators for 15 days to Adama",
+     "amount": 21465
+    },
+    {
+     "no": 3,
+     "date_original": "15/1/2018",
+     "requested_by": "Dr. Milkias Berhanu",
+     "activity": "Per diem",
+     "details": "Per diem for 1 investigator for 22 days to Adama",
+     "amount": 10494
+    },
+    {
+     "no": 4,
+     "date_original": "22/1/2018",
+     "requested_by": "Dr. Milkias Berhanu",
+     "activity": "Per diem",
+     "details": "Per diem for 1 investigator for 15 days to Adama",
+     "amount": 7155
+    },
+    {
+     "no": 5,
+     "date_original": "17/4/2018",
+     "requested_by": "Dr. Milkias Berhanu",
+     "activity": "Per diem",
+     "details": "Per diem for 1 investigator for 8 days to Adama",
+     "amount": 3816
+    }
+   ],
+   "default_requester": "Dr. Milkias Berhanu",
+   "reported_spent": 324496,
+   "reported_balance": 130510,
+   "reported_perdiem": {
+    "budget": 89001,
+    "spent": 42930,
+    "balance": 46071
+   },
+   "updated": "15 December 2026",
+   "verification": {
+    "confirmed": false,
+    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+   }
   }
  ]
 }
