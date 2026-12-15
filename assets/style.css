@@ -493,3 +493,4 @@ footer .copy p{margin:0}
 .signin .go{padding:13px}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.signin{--glass:.8}}
 @media(max-height:760px){.signin .box{padding:20px 24px 16px}.signin .logo{width:66px;margin-bottom:8px}.signin h1{font-size:18px}.signin .sub{margin-bottom:12px}.signin label{margin-bottom:9px}.signin .show{margin-bottom:10px}.signin .go{padding:10px}}
+.inote{display:block;margin-top:2px;font-size:12px;line-height:1.4;color:var(--mut)}
