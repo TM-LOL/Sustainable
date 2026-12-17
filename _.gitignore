@@ -1,0 +1,7 @@
+# Never commit secrets or private records
+.env
+.env.*
+*.key
+*service_role*
+*.pem
+node_modules/

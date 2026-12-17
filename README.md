@@ -46,3 +46,6 @@ Each page reads a JSON file in `data/`. Add a record to the list and the page, f
 - `infrastructure.json`: `available`, `procurement` and `planned` equipment. Move an item between stages only when the change is confirmed (planned, under_procurement, delivered, installed, commissioned, operational).
 - Facility photographs go in `assets/images/facilities/` and are named `3d-printer`, `workstations`, `interactive-classroom` and `meeting-room`, with the extension `.webp` (`.jpg`, `.jpeg` or `.png` also work). Upload them with **Add file > Upload files**, not **Create new file**.
 - Budgets and other financial figures are intentionally not stored in these public files.
+
+## Management Portal (separate application)
+The login-protected portal lives in `portal/` and is reached from the **Management Portal** button on the website. It has its own code, styles and configuration. See `portal/docs/ARCHITECTURE.md` for the technology comparison, the security model and the setup steps, and `portal/database/schema.sql` for the database. In its current "preview" mode nothing is protected: switch `mode` to `"live"` in `portal/assets/js/config.js` only after the Supabase backend is created. Never commit the service_role key or any password.
