@@ -7,7 +7,7 @@
    "allocated": 498100,
    "verification": {
     "confirmed": false,
-    "note": "Ethiopian-calendar dates are converted to Gregorian for display. The link between these records and grant IGP 014/2023, and the category assignments below, are awaiting institutional confirmation."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "budget": [
     {
@@ -32,7 +32,7 @@
       {
        "id": "a3",
        "name": "ethanol",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 10,
        "unit_cost": 500,
        "amount": 5000
@@ -40,7 +40,7 @@
       {
        "id": "a4",
        "name": "petroleum ether",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 7.5,
        "unit_cost": 700,
        "amount": 5250
@@ -48,7 +48,7 @@
       {
        "id": "a5",
        "name": "n-Hexane HPLC grade",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 10,
        "unit_cost": 1000,
        "amount": 10000
@@ -56,7 +56,7 @@
       {
        "id": "a6",
        "name": "propanol",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 10,
        "unit_cost": 700,
        "amount": 7000
@@ -64,7 +64,7 @@
       {
        "id": "a7",
        "name": "Acetone",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 7.5,
        "unit_cost": 700,
        "amount": 5250
@@ -72,7 +72,7 @@
       {
        "id": "a8",
        "name": "Methanol HPLC grade",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 10,
        "unit_cost": 1000,
        "amount": 10000
@@ -80,87 +80,157 @@
       {
        "id": "a9",
        "name": "sulfuric acid",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 2.5,
        "unit_cost": 1000,
-       "amount": 1000
+       "amount": 2500.0,
+       "source": {
+        "unit": "liter",
+        "quantity": 2.5,
+        "unit_cost": 1000,
+        "amount": 1000
+       },
+       "correction": "Corrected to 2.5 L × ETB 1,000 per L = ETB 2,500. Source: 2.5 liter, total ETB 1,000."
       },
       {
        "id": "a10",
        "name": "Hydrochloric acid",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 2.5,
        "unit_cost": 1000,
-       "amount": 1000
+       "amount": 2500.0,
+       "source": {
+        "unit": "liter",
+        "quantity": 2.5,
+        "unit_cost": 1000,
+        "amount": 1000
+       },
+       "correction": "Corrected to 2.5 L × ETB 1,000 per L = ETB 2,500. Source: 2.5 liter, total ETB 1,000."
       },
       {
        "id": "a11",
        "name": "potassium oxide",
-       "unit": "gram",
-       "quantity": 500,
+       "unit": "kg",
+       "quantity": 0.5,
        "unit_cost": 1000,
-       "amount": 1000
+       "amount": 500.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 500,
+        "unit_cost": 1000,
+        "amount": 1000
+       },
+       "correction": "Corrected to 0.5 kg × ETB 1,000 per kg = ETB 500. Source: 500 gram, total ETB 1,000."
       },
       {
        "id": "a12",
        "name": "sodium hydroxide",
-       "unit": "gram",
-       "quantity": 500,
+       "unit": "kg",
+       "quantity": 0.5,
        "unit_cost": 1000,
-       "amount": 1000
+       "amount": 500.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 500,
+        "unit_cost": 1000,
+        "amount": 1000
+       },
+       "correction": "Corrected to 0.5 kg × ETB 1,000 per kg = ETB 500. Source: 500 gram, total ETB 1,000."
       },
       {
        "id": "a13",
        "name": "barium oxide",
-       "unit": "gram",
-       "quantity": 500,
+       "unit": "kg",
+       "quantity": 0.5,
        "unit_cost": 2000,
-       "amount": 2000
+       "amount": 1000.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 500,
+        "unit_cost": 2000,
+        "amount": 2000
+       },
+       "correction": "Corrected to 0.5 kg × ETB 2,000 per kg = ETB 1,000. Source: 500 gram, total ETB 2,000."
       },
       {
        "id": "a14",
        "name": "zirconium",
-       "unit": "gram",
-       "quantity": 500,
+       "unit": "kg",
+       "quantity": 0.5,
        "unit_cost": 3000,
-       "amount": 3000
+       "amount": 1500.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 500,
+        "unit_cost": 3000,
+        "amount": 3000
+       },
+       "correction": "Corrected to 0.5 kg × ETB 3,000 per kg = ETB 1,500. Source: 500 gram, total ETB 3,000."
       },
       {
        "id": "a15",
        "name": "potassium nitrate",
-       "unit": "gram",
-       "quantity": 500,
+       "unit": "kg",
+       "quantity": 0.5,
        "unit_cost": 3500,
-       "amount": 3500
+       "amount": 1750.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 500,
+        "unit_cost": 3500,
+        "amount": 3500
+       },
+       "correction": "Corrected to 0.5 kg × ETB 3,500 per kg = ETB 1,750. Source: 500 gram, total ETB 3,500."
       },
       {
        "id": "a16",
        "name": "starch soluble",
-       "unit": "gram",
-       "quantity": 100,
+       "unit": "kg",
+       "quantity": 0.1,
        "unit_cost": 500,
-       "amount": 500
+       "amount": 50.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 100,
+        "unit_cost": 500,
+        "amount": 500
+       },
+       "correction": "Corrected to 0.1 kg × ETB 500 per kg = ETB 50. Source: 100 gram, total ETB 500."
       },
       {
        "id": "a17",
        "name": "potassium iodide",
-       "unit": "gram",
-       "quantity": 250,
+       "unit": "kg",
+       "quantity": 0.25,
        "unit_cost": 1500,
-       "amount": 1500
+       "amount": 375.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 250,
+        "unit_cost": 1500,
+        "amount": 1500
+       },
+       "correction": "Corrected to 0.25 kg × ETB 1,500 per kg = ETB 375. Source: 250 gram, total ETB 1,500."
       },
       {
        "id": "a18",
        "name": "sodium thiosulfate",
-       "unit": "gram",
-       "quantity": 250,
+       "unit": "kg",
+       "quantity": 0.25,
        "unit_cost": 500,
-       "amount": 500
+       "amount": 125.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 250,
+        "unit_cost": 500,
+        "amount": 500
+       },
+       "correction": "Corrected to 0.25 kg × ETB 500 per kg = ETB 125. Source: 250 gram, total ETB 500."
       },
       {
        "id": "a19",
        "name": "ethyl acetate",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 5,
        "unit_cost": 1000,
        "amount": 5000
@@ -168,18 +238,32 @@
       {
        "id": "a20",
        "name": "benzoic acid",
-       "unit": "gram",
-       "quantity": 500,
+       "unit": "kg",
+       "quantity": 0.5,
        "unit_cost": 1000,
-       "amount": 1000
+       "amount": 500.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 500,
+        "unit_cost": 1000,
+        "amount": 1000
+       },
+       "correction": "Corrected to 0.5 kg × ETB 1,000 per kg = ETB 500. Source: 500 gram, total ETB 1,000."
       },
       {
        "id": "a21",
        "name": "zircony nitrate",
-       "unit": "gram",
-       "quantity": 500,
+       "unit": "kg",
+       "quantity": 0.5,
        "unit_cost": 1500,
-       "amount": 1500
+       "amount": 750.0,
+       "source": {
+        "unit": "gram",
+        "quantity": 500,
+        "unit_cost": 1500,
+        "amount": 1500
+       },
+       "correction": "Corrected to 0.5 kg × ETB 1,500 per kg = ETB 750. Source: 500 gram, total ETB 1,500."
       }
      ]
     },
@@ -309,7 +393,7 @@
       {
        "id": "b16",
        "name": "liquide detergent",
-       "unit": "liter",
+       "unit": "L",
        "quantity": 2,
        "unit_cost": 200,
        "amount": 400
@@ -490,7 +574,14 @@
        "unit": "# of samples",
        "quantity": 7,
        "unit_cost": 1000,
-       "amount": 5000
+       "amount": 7000,
+       "source": {
+        "unit": "# of samples",
+        "quantity": 7,
+        "unit_cost": 1000,
+        "amount": 5000
+       },
+       "correction": "Corrected to 7 samples × ETB 1,000 = ETB 7,000. Source total: ETB 5,000."
       }
      ]
     },
@@ -526,10 +617,17 @@
        "name": "daily labor cost",
        "unit": "# of person",
        "quantity": 12,
-       "days": 384,
+       "days": 32,
        "unit_cost": 200,
        "amount": 76800,
-       "days_text": "32*12"
+       "source": {
+        "unit": "# of person",
+        "quantity": 12,
+        "days": 384,
+        "unit_cost": 200,
+        "amount": 76800
+       },
+       "correction": "Shown as 12 persons × 32 days × ETB 200 = ETB 76,800. The source entered the days as 32*12 (384), which counted the 12 persons twice; the amount is unchanged."
       }
      ]
     }
@@ -544,7 +642,8 @@
      "date_original": "24/01/2016",
      "category": "E",
      "map_basis": "activity label",
-     "line": "e1"
+     "line": "e1",
+     "person_days": 30
     },
     {
      "no": 2,
@@ -555,7 +654,8 @@
      "line": "e1",
      "map_basis": "ledger lists this record in its per diem column",
      "activity": "Per diem",
-     "note": "Activity not stated in the original ledger row; the ledger shows the amount in its per diem column."
+     "note": "Activity not stated in the original ledger row; the ledger shows the amount in its per diem column.",
+     "person_days": 30
     },
     {
      "no": 3,
@@ -575,7 +675,8 @@
      "date_original": "15/04/2016",
      "category": "E",
      "map_basis": "activity label",
-     "line": "e1"
+     "line": "e1",
+     "person_days": 30
     },
     {
      "no": 5,
@@ -597,7 +698,8 @@
      "date_original": "27/12/2016",
      "category": "E",
      "map_basis": "activity label",
-     "line": "e1"
+     "line": "e1",
+     "person_days": 48
     },
     {
      "no": 7,
@@ -608,7 +710,8 @@
      "date_original": "14/01/2018",
      "category": "E",
      "map_basis": "activity label",
-     "line": "e1"
+     "line": "e1",
+     "person_days": 45
     },
     {
      "no": 8,
@@ -635,7 +738,9 @@
      "date_original": "30/06/2018",
      "category": "E",
      "map_basis": "activity label",
-     "line": "e1"
+     "line": "e1",
+     "note": "Included in the corrected per diem total.",
+     "person_days": 6
     },
     {
      "no": 11,
@@ -645,8 +750,7 @@
      "requested_by": "Dr. Ali",
      "date_original": "22/11/2018",
      "category": "F",
-     "map_basis": "activity label",
-     "review_note": "The ledger's per diem column omits this amount (9,600), so its per diem total (86,766) is 9,600 lower than the per diem records listed here (96,366)."
+     "map_basis": "activity label"
     },
     {
      "no": 12,
@@ -684,17 +788,25 @@
     }
    ],
    "reported_spent": 329466,
-   "calendar": "Dates are recorded in the Ethiopian calendar where the year is below 2020 and are converted to Gregorian for display. The original Ethiopian date is kept in the record.",
    "_note": "budget: list of {code, items:[{id,name,unit,quantity,days,unit_cost,amount}]} using the category codes above. records: category/line link a record to the approved budget (leave out when unsure; it is then shown as 'Unmapped – Requires Financial Review'). The approved budget is the baseline and is never changed by expenditure.",
-   "budget_note": "Entered exactly as in the approved proposal. Item names, units, quantities, unit costs and totals are not corrected. Where the source shows an expression (3*4, 950*2, 32*12) the expression is displayed and its calculated value is used for checking. The source lists chemicals and glassware under one heading; items are grouped here as A (chemicals, reagents, raw materials) and B (glassware, equipment, consumables).",
+   "budget_note": "Entered as in the approved proposal. Items whose total did not equal quantity × unit cost have been corrected and their source values kept. The source lists chemicals and glassware under one heading; items are grouped here as A (chemicals, reagents, raw materials) and B (glassware, equipment, consumables).",
    "default_requester": "Dr. Ali",
    "updated": "15 December 2026",
    "reported_perdiem": {
     "budget": 96600,
-    "spent": 86766,
-    "balance": 9834
+    "spent": 96366,
+    "balance": 234,
+    "original_spent": 86766,
+    "note": "The ledger per diem total of ETB 86,766 omitted ETB 9,600. It is corrected to ETB 96,366, the total of the per diem records, subject to verification against the underlying transactions."
    },
-   "reported_balance": 168634
+   "reported_balance": 168634,
+   "per_diem_review": {
+    "approved_allocation": 96600,
+    "approved_basis": "3 persons × 70 days × ETB 460",
+    "approved_rates": [
+     460
+    ]
+   }
   },
   {
    "project_id": "ext-wind",
@@ -839,7 +951,7 @@
    "updated": "13 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Milkias Berhanu, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "budget_note": "Matches the external project 'Small-Scale Wind Turbine Development' (grand total 994,750).",
    "source_corrections": [
@@ -849,7 +961,7 @@
   {
    "project_id": "irg-33-2024",
    "currency": "ETB",
-   "allocated": 494500,
+   "allocated": 265000,
    "categories": [
     {
      "code": "1",
@@ -961,7 +1073,8 @@
      "amount": 7080,
      "category": "4",
      "line": "irg-33-2024-41",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 15
     },
     {
      "no": 2,
@@ -981,7 +1094,8 @@
      "amount": 7155,
      "category": "4",
      "line": "irg-33-2024-41",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 15
     },
     {
      "no": 4,
@@ -992,7 +1106,8 @@
      "amount": 7155,
      "category": "4",
      "line": "irg-33-2024-41",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 15
     },
     {
      "no": 5,
@@ -1005,19 +1120,128 @@
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "budget_note": "Category headings 1 and 3 are descriptive labels added for presentation; the source gives no heading for item 1.",
    "source_corrections": [
     "Spelling: surtace, sedment, measurnment, metreological, reaserchers, perdiem."
    ],
    "default_requester": "Dr. Mulugeta Admas",
-   "reported_spent": 236390,
-   "reported_balance": 258110,
+   "reported_spent": 209000,
    "reported_perdiem": {
     "budget": 60000,
     "spent": 21390,
     "balance": 38610
+   },
+   "summary_basis": "final_report",
+   "allocation_note": "The allocated budget is ETB 265,000, as stated in the final financial report submitted by the Principal Investigator. The itemized proposal budget (stated total ETB 494,500) is kept as the original proposal reference.",
+   "final_report": {
+    "title": "Final financial report submitted by the Principal Investigator",
+    "budget_total": 265000,
+    "availed_total": 209000,
+    "lines": [
+     {
+      "sn": "1",
+      "particulars": "Equipment",
+      "budget": null,
+      "availed": null
+     },
+     {
+      "sn": "2",
+      "particulars": "Stationery",
+      "budget": null,
+      "availed": null
+     },
+     {
+      "sn": "3",
+      "particulars": "Materials",
+      "header": true
+     },
+     {
+      "particulars": "Remote Sensing Data (LISS IV, Landsat, CARTOSAT-I, MODIS, SPOT)",
+      "budget": 100000,
+      "availed": 39000
+     },
+     {
+      "particulars": "GIS Data (Drainage, Soil and LULC Metadata)",
+      "budget": 10000,
+      "availed": null
+     },
+     {
+      "particulars": "Topographic Sheet Data (1:25,000)",
+      "budget": 10000,
+      "availed": null
+     },
+     {
+      "particulars": "Sediment Data (USGS, ASTER)",
+      "budget": 15000,
+      "availed": null
+     },
+     {
+      "particulars": "Meteorological Data",
+      "budget": 10000,
+      "availed": null
+     },
+     {
+      "sn": "4",
+      "particulars": "Travel and Transportation (20 man-visits)",
+      "budget": 80000,
+      "availed": 80000
+     },
+     {
+      "sn": "5",
+      "particulars": "Researchers' Per Diem (150 man-days × ETB 200)",
+      "budget": 30000,
+      "availed": 30000
+     },
+     {
+      "sn": "6",
+      "particulars": "Subsistence",
+      "budget": null,
+      "availed": null
+     },
+     {
+      "sn": "7",
+      "particulars": "Skilled Personnel",
+      "header": true
+     },
+     {
+      "particulars": "Per diem for hydrologist from AASTU",
+      "budget": 30000,
+      "availed": null
+     },
+     {
+      "particulars": "Per diem for field personnel from AASTU",
+      "budget": 30000,
+      "availed": 60000
+     },
+     {
+      "sn": "8",
+      "particulars": "Services (Secretarial, Photocopying, Printing and Binding)",
+      "budget": null,
+      "availed": null
+     },
+     {
+      "sn": "9",
+      "particulars": "Dissemination (Publishing, Conferences, etc.)",
+      "budget": null,
+      "availed": null
+     },
+     {
+      "sn": "10",
+      "particulars": "Miscellaneous (Cost Variation of Materials)",
+      "budget": 10000,
+      "availed": null,
+      "availed_text": "Not Availed"
+     }
+    ]
+   },
+   "per_diem_review": {
+    "approved_allocation": 30000,
+    "approved_basis": "150 man-days × ETB 200 (final financial report)",
+    "approved_rates": [
+     200
+    ]
    }
   },
   {
@@ -1101,7 +1325,8 @@
      "amount": 14100,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 30
     },
     {
      "no": 2,
@@ -1122,7 +1347,8 @@
      "amount": 6110,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 13
     },
     {
      "no": 4,
@@ -1150,7 +1376,8 @@
      "amount": 10098,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 22
     },
     {
      "no": 7,
@@ -1172,7 +1399,8 @@
      "amount": 18800,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 40
     },
     {
      "no": 9,
@@ -1201,7 +1429,8 @@
      "amount": 16482,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 41
     },
     {
      "no": 12,
@@ -1212,7 +1441,8 @@
      "amount": 4700,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 10
     },
     {
      "no": 13,
@@ -1223,7 +1453,8 @@
      "amount": 4020,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 10
     },
     {
      "no": 14,
@@ -1256,7 +1487,8 @@
      "amount": 1836,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 4
     },
     {
      "no": 17,
@@ -1275,7 +1507,8 @@
      "amount": 7050,
      "category": "A",
      "line": "irg-20-2024-a3",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 15
     },
     {
      "no": 19,
@@ -1291,9 +1524,9 @@
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
-   "budget_note": "The source numbering skips item 5. The stated grand total (488,760) is 28,800 more than the listed items (459,960); a missing item may explain this.",
+   "budget_note": "The source numbering skips item 5. The itemized lines total ETB 459,960, which is ETB 28,800 less than the approved project budget of ETB 488,760. No document explains the difference, so it is flagged for verification and the approved budget is kept as the reference amount.",
    "source_corrections": [
     "Spelling: discription, reaserchers, perdiem; 'Jima university' read as Jimma University."
    ],
@@ -1304,6 +1537,11 @@
     "budget": 78660,
     "spent": 83196,
     "balance": -4536
+   },
+   "per_diem_review": {
+    "approved_allocation": 78660,
+    "approved_basis": "Per diem for two researchers (rate not stated)",
+    "approved_rates": []
    }
   },
   {
@@ -1693,14 +1931,17 @@
      "details": "Per diem for 26 days for two investigators",
      "amount": 23868,
      "category": "B",
-     "map_basis": "activity label matches an approved budget category"
+     "map_basis": "activity label matches an approved budget category",
+     "person_days": 52
     },
     {
      "no": 2,
      "requested_by": "Dr. Aklilu Tesfamichael",
      "activity": "Preliminary survey and data collection",
      "details": "Advance payment for fuel",
-     "amount": 8608
+     "amount": 8608,
+     "category": "B",
+     "map_basis": "activity label matches an approved budget category"
     },
     {
      "no": 3,
@@ -1710,7 +1951,8 @@
      "details": "Per diem for 16 days for two investigators to Adama",
      "amount": 14688,
      "category": "B",
-     "map_basis": "activity label matches an approved budget category"
+     "map_basis": "activity label matches an approved budget category",
+     "person_days": 32
     },
     {
      "no": 4,
@@ -1728,8 +1970,7 @@
      "requested_by": "Dr. Aklilu Tesfamichael",
      "activity": "Purchase request",
      "requested_amount": 107610,
-     "note": "Shown in the request column of the ledger, not in the utilized column. It is a pending request and is not counted as expenditure.",
-     "date_note": "Written as 20/10/17; read as 2017."
+     "note": "Shown in the request column of the ledger, not in the utilized column. It is a pending request and is not counted as expenditure."
     },
     {
      "no": 6,
@@ -1768,8 +2009,7 @@
      "activity": "Per diem",
      "details": "Per diem for data collection during turbine field test at AASTU",
      "amount": 6000,
-     "category": "B",
-     "map_basis": "activity label matches an approved budget category"
+     "unplanned": true
     },
     {
      "no": 10,
@@ -1779,7 +2019,8 @@
      "details": "Per diem for 9 days for 2 investigators to Adama",
      "amount": 28926,
      "category": "B",
-     "map_basis": "activity label matches an approved budget category"
+     "map_basis": "activity label matches an approved budget category",
+     "person_days": 18
     },
     {
      "no": 11,
@@ -1790,7 +2031,7 @@
      "category": "A",
      "line": "igp-015-2023-a23",
      "map_basis": "activity label matches an approved budget line",
-     "review_note": "Same activity and amount as record 8. Confirm this is not a duplicate entry."
+     "review_note": "Same activity and amount as record 8. Possible duplicate: it has not been removed because the records do not confirm that it is the same transaction."
     },
     {
      "no": 12,
@@ -1801,7 +2042,7 @@
      "category": "B",
      "line": "igp-015-2023-b7",
      "map_basis": "activity label matches an approved budget line",
-     "review_note": "Same activity and amount as record 7. Confirm this is not a duplicate entry."
+     "review_note": "Same activity and amount as record 7. Possible duplicate: it has not been removed because the records do not confirm that it is the same transaction."
     },
     {
      "no": 13,
@@ -1809,13 +2050,14 @@
      "activity": "Advance payment",
      "details": "Data collection",
      "amount": 6000,
-     "review_note": "Same activity and amount as record 9. Confirm this is not a duplicate entry."
+     "review_note": "Same activity and amount as record 9. Possible duplicate: it has not been removed because the records do not confirm that it is the same transaction.",
+     "unplanned": true
     }
    ],
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "budget_note": "Per diem lines with a unit cost of 144.8 are rounded to whole birr in the source (3,475 and 2,317).",
    "source_corrections": [
@@ -1828,6 +2070,16 @@
     "budget": 98928,
     "spent": 114002,
     "balance": -15074
+   },
+   "per_diem_review": {
+    "approved_allocation": 98928,
+    "approved_basis": "Ledger per diem budget, equal to the approved personnel and transport lines together (personnel lines alone total ETB 61,328)",
+    "approved_rates": [
+     459,
+     500,
+     363,
+     144.8
+    ]
    }
   },
   {
@@ -1907,8 +2159,15 @@
        "unit": "pages",
        "quantity": 40,
        "unit_cost": 10,
-       "amount": 1000,
-       "id": "igp-010-2023-22"
+       "amount": 400,
+       "id": "igp-010-2023-22",
+       "source": {
+        "unit": "pages",
+        "quantity": 40,
+        "unit_cost": 10,
+        "amount": 1000
+       },
+       "correction": "Corrected to 40 pages × ETB 10 = ETB 400. Source total: ETB 1,000."
       }
      ],
      "stated_subtotal": 4000
@@ -1973,9 +2232,14 @@
       {
        "name": "Miscellaneous expenses",
        "unit": "%",
-       "amount": 17920,
+       "amount": 17860,
        "note": "Source line shows 17,720; the subtotal (17,920) and 10% of 179,200 both give 17,920, so 17,920 is used.",
-       "id": "igp-010-2023-61"
+       "id": "igp-010-2023-61",
+       "source": {
+        "unit": "%",
+        "amount": 17920
+       },
+       "correction": "10% of the corrected subtotal of ETB 178,600. Source: ETB 17,920."
       }
      ],
      "stated_subtotal": 17920
@@ -1991,7 +2255,8 @@
      "amount": 7050,
      "category": "3",
      "line": "igp-010-2023-31",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 15
     },
     {
      "no": 2,
@@ -2012,13 +2277,14 @@
      "amount": 7050,
      "category": "3",
      "line": "igp-010-2023-31",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 15
     }
    ],
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "source_corrections": [
     "Amounts: 2,00 read as 200; 5,00 read as 500; miscellaneous line 17,720 read as 17,920.",
@@ -2030,6 +2296,12 @@
    "reported_perdiem": {
     "budget": 38000,
     "spent": 14100
+   },
+   "allocation_note": "After the arithmetic correction the itemized total is ETB 196,460. The approved project budget of ETB 197,120 is kept as the reference amount; the difference is ETB 660.",
+   "per_diem_review": {
+    "approved_allocation": 38000,
+    "approved_basis": "Lump sum for main researchers",
+    "approved_rates": []
    }
   },
   {
@@ -2097,8 +2369,14 @@
        "name": "Metal sheet (2X1)",
        "quantity": 4,
        "unit_cost": 1400,
-       "amount": 6400,
-       "id": "ig-32-2022-a7"
+       "amount": 5600,
+       "id": "ig-32-2022-a7",
+       "source": {
+        "quantity": 4,
+        "unit_cost": 1400,
+        "amount": 6400
+       },
+       "correction": "Corrected to 4 × ETB 1,400 = ETB 5,600. Source total: ETB 6,400."
       },
       {
        "name": "Black spray",
@@ -2133,8 +2411,14 @@
        "name": "Labour",
        "quantity": 5,
        "unit_cost": 2000,
-       "amount": 20000,
-       "id": "ig-32-2022-a12"
+       "amount": 10000,
+       "id": "ig-32-2022-a12",
+       "source": {
+        "quantity": 5,
+        "unit_cost": 2000,
+        "amount": 20000
+       },
+       "correction": "Corrected to 5 × ETB 2,000 = ETB 10,000, without a further multiplier. Source total: ETB 20,000."
       },
       {
        "name": "Food cost",
@@ -2193,9 +2477,14 @@
       {
        "name": "Contingency (10%)",
        "unit": "%",
-       "amount": 34620,
+       "amount": 33540,
        "note": "Source line reads 'contagions 10%'; read as contingency.",
-       "id": "ig-32-2022-b1"
+       "id": "ig-32-2022-b1",
+       "source": {
+        "unit": "%",
+        "amount": 34620
+       },
+       "correction": "10% of the corrected subtotal of ETB 335,400. Source: ETB 34,620."
       }
      ]
     }
@@ -2210,7 +2499,8 @@
      "amount": 13770,
      "category": "A",
      "line": "ig-32-2022-a21",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 30
     },
     {
      "no": 2,
@@ -2221,8 +2511,7 @@
      "amount": 20000,
      "category": "A",
      "line": "ig-32-2022-a12",
-     "map_basis": "activity label matches an approved budget line",
-     "date_note": "Date of the 80,000 advance payment request."
+     "map_basis": "activity label matches an approved budget line"
     },
     {
      "no": 3,
@@ -2233,8 +2522,7 @@
      "amount": 50000,
      "category": "A",
      "line": "ig-32-2022-a14",
-     "map_basis": "activity label matches an approved budget line",
-     "date_note": "Date of the 80,000 advance payment request."
+     "map_basis": "activity label matches an approved budget line"
     },
     {
      "no": 4,
@@ -2245,8 +2533,7 @@
      "amount": 10000,
      "category": "A",
      "line": "ig-32-2022-a13",
-     "map_basis": "activity label matches an approved budget line",
-     "date_note": "Date of the 80,000 advance payment request."
+     "map_basis": "activity label matches an approved budget line"
     },
     {
      "no": 5,
@@ -2257,7 +2544,8 @@
      "amount": 7155,
      "category": "A",
      "line": "ig-32-2022-a21",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 15
     },
     {
      "no": 6,
@@ -2268,7 +2556,8 @@
      "amount": 13770,
      "category": "A",
      "line": "ig-32-2022-a21",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 30
     },
     {
      "no": 7,
@@ -2279,8 +2568,7 @@
      "amount": 20000,
      "category": "A",
      "line": "ig-32-2022-a17",
-     "map_basis": "activity label matches an approved budget line",
-     "date_note": "Written as 28/9/18; read as 2018."
+     "map_basis": "activity label matches an approved budget line"
     },
     {
      "no": 8,
@@ -2297,9 +2585,9 @@
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
-   "budget_note": "Source dimension column values are shown in the item names. Two lines do not multiply out (metal sheet, labour); they are flagged and not changed.",
+   "budget_note": "Source dimension column values are shown in the item names. Lines whose total did not equal quantity × unit cost were corrected, and their source values are kept.",
    "source_corrections": [
     "Spelling: maylar (mylar), tylers (tiles), adhesieve, coooked, stationary (stationery), contagions (contingency), perdiem."
    ],
@@ -2311,7 +2599,13 @@
     "spent": 34695,
     "balance": 5305
    },
-   "ledger_notes": "The 80,000 advance payment is entered as its three listed components (20,000 + 50,000 + 10,000) so it is not counted twice."
+   "ledger_notes": "The 80,000 advance payment is entered as its three listed components (20,000 + 50,000 + 10,000) so it is not counted twice.",
+   "allocation_note": "After the arithmetic corrections the itemized total is ETB 368,940. The approved project budget of ETB 380,820 is kept as the reference amount; the difference is ETB 11,880.",
+   "per_diem_review": {
+    "approved_allocation": 40000,
+    "approved_basis": "Per diem for field test in different areas of Ethiopia (total man-days not stated)",
+    "approved_rates": []
+   }
   },
   {
    "project_id": "ig-30-2022",
@@ -2419,7 +2713,7 @@
    "updated": "13 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Approved proposal budget for Dr. Getachew Tegegne, entered from the proposal document. Expenditure records have not been entered."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "budget_note": "This amount (495,500) also matches the external project 'Climate Change and Hydrological Drought Assessment'.",
    "source_corrections": [
@@ -2532,7 +2826,8 @@
      "amount": 22950,
      "category": "2",
      "line": "ig-28-2022-b-21",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 50
     },
     {
      "no": 2,
@@ -2543,7 +2838,8 @@
      "amount": 13770,
      "category": "2",
      "line": "ig-28-2022-b-21",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 30
     },
     {
      "no": 3,
@@ -2564,14 +2860,13 @@
      "amount": 80000,
      "category": "1",
      "line": "ig-28-2022-b-11",
-     "map_basis": "activity label matches an approved budget line",
-     "review_note": "This date is earlier than the other requests (2015 against 2016). Confirm the date."
+     "map_basis": "activity label matches an approved budget line"
     }
    ],
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "source_corrections": [
     "Subtotal written as 50.000.00 read as 50,000.",
@@ -2584,6 +2879,11 @@
     "budget": 90000,
     "spent": 36720,
     "balance": 53280
+   },
+   "per_diem_review": {
+    "approved_allocation": 90000,
+    "approved_basis": "Per diem for five investigators (rate not stated)",
+    "approved_rates": []
    }
   },
   {
@@ -2719,7 +3019,8 @@
      "requested_by": "Dr. Yohannes Degu",
      "activity": "River water level data collection",
      "amount": 50000,
-     "date_note": "Date taken from the request line above."
+     "date_note": "Date taken from the request line above.",
+     "unplanned": true
     },
     {
      "no": 3,
@@ -2727,7 +3028,8 @@
      "requested_by": "Dr. Yohannes Degu",
      "activity": "River water flow data collection",
      "amount": 50000,
-     "date_note": "Date taken from the request line above."
+     "date_note": "Date taken from the request line above.",
+     "unplanned": true
     },
     {
      "no": 4,
@@ -2746,7 +3048,8 @@
      "requested_by": "Dr. Yohannes Degu",
      "activity": "River water level data collection",
      "amount": 60000,
-     "date_note": "Date taken from the request line above."
+     "date_note": "Date taken from the request line above.",
+     "unplanned": true
     },
     {
      "no": 6,
@@ -2754,14 +3057,18 @@
      "requested_by": "Dr. Yohannes Degu",
      "activity": "River water flow data collection",
      "amount": 60000,
-     "date_note": "Date taken from the request line above."
+     "date_note": "Date taken from the request line above.",
+     "unplanned": true
     },
     {
      "no": 7,
      "date_original": "21/9/2015",
      "requested_by": "Dr. Yohannes Degu",
      "activity": "Data collectors",
-     "amount": 5000
+     "amount": 5000,
+     "category": "2",
+     "line": "ig-29-2022-24",
+     "map_basis": "activity label matches an approved budget line"
     },
     {
      "no": 8,
@@ -2791,7 +3098,8 @@
      "amount": 13770,
      "category": "2",
      "line": "ig-29-2022-21",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 30
     },
     {
      "no": 11,
@@ -2823,7 +3131,9 @@
      "activity": "Labour",
      "details": "Transport of measuring devices",
      "amount": 4000,
-     "date_note": "Date taken from the request line above."
+     "date_note": "Date taken from the request line above.",
+     "category": "3",
+     "map_basis": "activity description (transport of measuring devices) matches an approved transport item"
     },
     {
      "no": 14,
@@ -2869,7 +3179,8 @@
      "category": "2",
      "line": "ig-29-2022-21",
      "map_basis": "activity label matches an approved budget line",
-     "date_note": "Date taken from the request line above."
+     "date_note": "Date taken from the request line above.",
+     "person_days": 15
     },
     {
      "no": 18,
@@ -2880,7 +3191,8 @@
      "amount": 9180,
      "category": "2",
      "line": "ig-29-2022-21",
-     "map_basis": "activity label matches an approved budget line"
+     "map_basis": "activity label matches an approved budget line",
+     "person_days": 20
     },
     {
      "no": 19,
@@ -2921,7 +3233,7 @@
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    },
    "budget_note": "The stated subtotal for category 1 (91,500) does not match its items (84,500) and category 2 (278,502) differs from its items (278,482.44). The stated total before miscellaneous expenses (452,982) agrees with the items.",
    "source_corrections": [
@@ -2930,7 +3242,12 @@
    "default_requester": "Dr. Yohannes Degu",
    "reported_spent": 407031,
    "reported_balance": 81569,
-   "ledger_notes": "The ledger shows an allocated budget of 488,600, while the approved proposal items total 498,280.68. Both are shown and flagged for verification. Lines under one request carry that request's date."
+   "ledger_notes": "The ledger shows an allocated budget of 488,600, while the approved proposal items total 498,280.68. Both are shown and flagged for verification. Lines under one request carry that request's date.",
+   "per_diem_review": {
+    "approved_allocation": null,
+    "approved_basis": "Per diem for three investigators (rate not stated)",
+    "approved_rates": []
+   }
   },
   {
    "project_id": "ig-15-2022",
@@ -2945,7 +3262,8 @@
      "requested_by": "Dr. Getachew Adam",
      "activity": "Per diem",
      "details": "Per diem for 24 days for two investigators to Adama",
-     "amount": 22560
+     "amount": 22560,
+     "person_days": 48
     },
     {
      "no": 2,
@@ -2953,7 +3271,8 @@
      "requested_by": "Dr. Getachew Adam",
      "activity": "Sample collection, data collection",
      "details": "Per diem for 24 days for four investigators to Hawassa",
-     "amount": 45120
+     "amount": 45120,
+     "person_days": 96
     }
    ],
    "default_requester": "Dr. Getachew Adam",
@@ -2962,7 +3281,7 @@
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
    }
   },
   {
@@ -2986,7 +3305,8 @@
      "requested_by": "Dr. Milkias Berhanu",
      "activity": "Per diem",
      "details": "Per diem for 3 investigators for 15 days to Adama",
-     "amount": 21465
+     "amount": 21465,
+     "person_days": 45
     },
     {
      "no": 3,
@@ -2994,7 +3314,8 @@
      "requested_by": "Dr. Milkias Berhanu",
      "activity": "Per diem",
      "details": "Per diem for 1 investigator for 22 days to Adama",
-     "amount": 10494
+     "amount": 10494,
+     "person_days": 22
     },
     {
      "no": 4,
@@ -3002,7 +3323,8 @@
      "requested_by": "Dr. Milkias Berhanu",
      "activity": "Per diem",
      "details": "Per diem for 1 investigator for 15 days to Adama",
-     "amount": 7155
+     "amount": 7155,
+     "person_days": 15
     },
     {
      "no": 5,
@@ -3010,7 +3332,8 @@
      "requested_by": "Dr. Milkias Berhanu",
      "activity": "Per diem",
      "details": "Per diem for 1 investigator for 8 days to Adama",
-     "amount": 3816
+     "amount": 3816,
+     "person_days": 8
     }
    ],
    "default_requester": "Dr. Milkias Berhanu",
@@ -3024,7 +3347,12 @@
    "updated": "15 December 2026",
    "verification": {
     "confirmed": false,
-    "note": "Expenditure records are entered from the Center's expenditure ledger. Ethiopian-calendar dates are converted to Gregorian for display. Budget category assignments are indicative and require financial review."
+    "note": "Records are shown as supplied by the Center and remain subject to financial review."
+   },
+   "per_diem_review": {
+    "approved_allocation": 89001,
+    "approved_basis": "Per diem budget in the ledger (rate not stated)",
+    "approved_rates": []
    }
   }
  ]
