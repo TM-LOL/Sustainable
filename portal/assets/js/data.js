@@ -15,10 +15,12 @@
     ((tt && tt.projects) || []).forEach(p => projects.push({ id: p.id, category: "transfer", title: p.title, ref: p.year, pi: p.pi, status: p.status || "unspecified" }));
     const title = id => (projects.find(p => p.id === id) || {}).title || id;
     const finance = ((fin && fin.finances) || []).map(f => {
-      const recs = f.records || [], items = (f.budget || []).filter(g => !g.outside_total).reduce((t, g) => t + sumAmt(g.items, "amount"), 0), rp = f.reported_perdiem;
-      return { id: f.project_id, title: title(f.project_id), currency: f.currency || "ETB", allocated: +f.allocated || 0,
-        spent: recs.some(r => r.amount != null) ? sumAmt(recs, "amount") : null,
-        itemsTotal: (f.budget || []).length ? items : null,
+      const recs = f.records || [], items = (f.budget || []).filter(g => !g.outside_total).reduce((t, g) => t + sumAmt(g.items, "amount"), 0), rp = f.reported_perdiem,
+        fr = f.final_report && f.summary_basis === "final_report" ? f.final_report : null;
+      return { id: f.project_id, title: title(f.project_id), currency: f.currency || "ETB", allocated: fr ? +fr.budget_total : +f.allocated || 0,
+        spent: fr ? +fr.availed_total : recs.some(r => r.amount != null) ? sumAmt(recs, "amount") : null,
+        unplanned: recs.filter(r => r.unplanned).reduce((t, r) => t + (+r.amount || 0), 0),
+        itemsTotal: (f.budget || []).length && !f.allocation_note ? items : null,
         perdiemBalance: rp ? (rp.balance != null ? rp.balance : rp.budget - rp.spent) : null,
         pending: sumAmt(recs, "requested_amount") };
     });
@@ -60,6 +62,8 @@
     if (mism) a.push({ level: "warn", text: `${mism} project${mism > 1 ? "s have" : " has"} approved budget lines that do not add up to the allocated budget.` });
     const pd = f.filter(x => x.perdiemBalance != null && x.perdiemBalance < 0).length;
     if (pd) a.push({ level: "warn", text: `${pd} project${pd > 1 ? "s have" : " has"} per diem spending above the per diem budget.` });
+    const up = f.filter(x => x.unplanned > 0).length;
+    if (up) a.push({ level: "warn", text: `${up} project${up > 1 ? "s have" : " has"} expenditure classified as unplanned (not included in the original approved proposal), identified for financial review.` });
     const pend = f.filter(x => x.pending > 0).length;
     if (pend) a.push({ level: "info", text: `${pend} project${pend > 1 ? "s have" : " has"} pending financial requests not yet counted as expenditure.` });
     const unk = snap.projects.filter(p => p.status === "tbc" || p.status === "unspecified").length;
