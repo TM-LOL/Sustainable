@@ -59,10 +59,10 @@ create table projects (
   start_date     date,
   end_date       date,
   objectives     text,
-  approved_budget numeric(14,2),
   currency       text not null default 'ETB',
   publish_status publish_status not null default 'internal_only',
   public_summary text,
+  release_note   text,                                   -- reviewer's note when a release request is returned
   created_by     uuid default auth.uid(),
   created_at     timestamptz not null default now(),
   updated_at     timestamptz not null default now()
@@ -73,7 +73,7 @@ create table project_members (
   project_id uuid not null references projects(id) on delete cascade,
   profile_id uuid references profiles(id),
   person_name text,
-  role text not null check (role in ('pi','co_pi','member')),
+  role text not null check (role in ('pi','co_pi','co_investigator','member')),
   check (profile_id is not null or person_name is not null)
 );
 
@@ -219,9 +219,9 @@ create table liquidations (id uuid primary key default gen_random_uuid(), expend
 
 create view project_financial_summary with (security_invoker = true) as
 select p.id as project_id, p.title, p.currency,
-  coalesce((select sum(l.amount) from budget_versions v join budget_lines l on l.version_id = v.id
+  (select sum(l.amount) from budget_versions v join budget_lines l on l.version_id = v.id
             where v.project_id = p.id and v.status = 'locked' and not l.outside_total
-              and v.version = (select max(version) from budget_versions where project_id = p.id and status = 'locked')), p.approved_budget) as approved_budget,
+              and v.version = (select max(version) from budget_versions where project_id = p.id and status = 'locked')) as approved_budget,
   coalesce((select sum(e.amount) from expenditures e where e.project_id = p.id), 0) as spent,
   coalesce((select sum(r.amount) from financial_requests r where r.project_id = p.id and r.status in ('submitted','under_review')), 0) as requested
 from projects p;
@@ -250,6 +250,73 @@ create table tasks (id uuid primary key default gen_random_uuid(), title text no
 create table documents (id uuid primary key default gen_random_uuid(), title text not null, category text not null, storage_path text, project_id uuid references projects(id), uploaded_by uuid default auth.uid(), created_at timestamptz not null default now());
 create table notifications (id uuid primary key default gen_random_uuid(), user_id uuid not null references profiles(id) on delete cascade, title text not null, body text, read boolean not null default false, created_at timestamptz not null default now());
 
+
+-- ---------- project progress: milestones and progress notes ----------
+create function is_project_lead(pid uuid) returns boolean language sql stable security definer set search_path = public as $$
+  select has_role('system_admin','research_coordinator') or exists (select 1 from projects p where p.id = pid and p.pi_id = auth.uid())
+$$;
+create table project_updates (
+  id uuid primary key default gen_random_uuid(),
+  project_id uuid not null references projects(id) on delete cascade,
+  kind text not null check (kind in ('milestone','progress')),
+  title text not null,
+  body text,
+  due_date date,
+  done boolean not null default false,
+  created_by uuid default auth.uid(),
+  created_at timestamptz not null default now()
+);
+
+-- people directory: names and roles only, readable by any active user (used to pick investigators)
+create view staff_directory as select id, full_name, role from profiles where active;
+
+-- ---------- public release workflow (rules enforced here, not in the browser) ----------
+create function request_public_release(pid uuid) returns void language plpgsql security definer set search_path = public as $$
+declare p projects;
+begin
+  select * into p from projects where id = pid;
+  if not found then raise exception 'Project not found'; end if;
+  if not (has_role('system_admin','research_coordinator') or p.pi_id = auth.uid()) then raise exception 'You are not authorized to request release of this project'; end if;
+  if coalesce(trim(p.public_summary),'') = '' then raise exception 'Add a public summary before requesting public release'; end if;
+  if p.publish_status not in ('internal_only','withdrawn') then raise exception 'This record is already in the release process'; end if;
+  update projects set publish_status = 'pending_review', release_note = null where id = pid;
+end $$;
+create function review_public_release(pid uuid, approve boolean, note text default null) returns void language plpgsql security definer set search_path = public as $$
+declare p projects;
+begin
+  if not has_role('system_admin','director','research_coordinator') then raise exception 'Only an authorized reviewer can review a release request'; end if;
+  select * into p from projects where id = pid;
+  if not found then raise exception 'Project not found'; end if;
+  if p.pi_id = auth.uid() then raise exception 'You cannot review your own project. Ask another reviewer'; end if;
+  if p.publish_status <> 'pending_review' then raise exception 'This record is not waiting for review'; end if;
+  if approve then
+    update projects set publish_status = 'approved', release_note = null where id = pid;
+  else
+    if coalesce(trim(note),'') = '' then raise exception 'Please give a reason when returning a request'; end if;
+    update projects set publish_status = 'internal_only', release_note = note where id = pid;
+  end if;
+end $$;
+create function withdraw_public_release(pid uuid) returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not has_role('system_admin','director','research_coordinator') then raise exception 'Only an authorized reviewer can withdraw a public record'; end if;
+  update projects set publish_status = 'withdrawn' where id = pid and publish_status = 'approved';
+  if not found then raise exception 'This record is not currently public'; end if;
+end $$;
+revoke execute on function request_public_release(uuid), review_public_release(uuid, boolean, text), withdraw_public_release(uuid) from public, anon;
+grant  execute on function request_public_release(uuid), review_public_release(uuid, boolean, text), withdraw_public_release(uuid) to authenticated;
+
+-- the system must always keep at least one active administrator
+create function guard_last_admin() returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if old.role = 'system_admin' and old.active and (tg_op = 'DELETE' or new.role <> 'system_admin' or not new.active) then
+    if not exists (select 1 from profiles where role = 'system_admin' and active and id <> old.id) then
+      raise exception 'At least one active system administrator is required';
+    end if;
+  end if;
+  return case when tg_op = 'DELETE' then old else new end;
+end $$;
+create trigger profiles_last_admin before update or delete on profiles for each row execute function guard_last_admin();
+
 -- ---------- audit trail (append-only) ----------
 create table audit_log (id bigserial primary key, at timestamptz not null default now(), actor uuid, table_name text not null, row_id text, action text not null, old_row jsonb, new_row jsonb);
 create function audit_trigger() returns trigger language plpgsql security definer set search_path = public as $$
@@ -261,7 +328,7 @@ begin
   return coalesce(new, old);
 end $$;
 do $$ declare t text; begin
-  foreach t in array array['profiles','projects','project_members','budget_versions','budget_lines','financial_requests','disbursements','expenditures','liquidations','equipment','activities','publications','tasks','documents'] loop
+  foreach t in array array['profiles','projects','project_members','budget_versions','budget_lines','financial_requests','disbursements','expenditures','liquidations','equipment','activities','publications','tasks','documents','project_updates'] loop
     execute format('create trigger audit_%1$s after insert or update or delete on %1$s for each row execute function audit_trigger()', t);
   end loop;
 end $$;
@@ -279,7 +346,7 @@ create view public_publications as
 
 -- ---------- row level security ----------
 do $$ declare t text; begin
-  foreach t in array array['profiles','research_themes','projects','project_themes','project_members','budget_versions','budget_lines','financial_requests','disbursements','expenditures','liquidations','equipment','activities','publications','tasks','documents','notifications','audit_log'] loop
+  foreach t in array array['profiles','research_themes','projects','project_themes','project_members','budget_versions','budget_lines','financial_requests','disbursements','expenditures','liquidations','equipment','activities','publications','tasks','documents','notifications','audit_log','project_updates'] loop
     execute format('alter table %I enable row level security', t);
   end loop;
 end $$;
@@ -303,6 +370,11 @@ create policy bversion_write  on budget_versions for insert with check (has_role
 create policy bversion_upd    on budget_versions for update using (has_role('system_admin','director','finance_officer'));
 create policy bline_read      on budget_lines for select using (exists (select 1 from budget_versions v where v.id = version_id and can_see_project(v.project_id)));
 create policy bline_write     on budget_lines for all    using (has_role('system_admin','director','finance_officer')) with check (has_role('system_admin','director','finance_officer'));
+
+create policy pupd_read       on project_updates for select using (can_see_project(project_id));
+create policy pupd_insert     on project_updates for insert with check (is_project_lead(project_id));
+create policy pupd_update     on project_updates for update using (is_project_lead(project_id)) with check (is_project_lead(project_id));
+create policy pupd_delete     on project_updates for delete using (has_role('system_admin','research_coordinator'));
 
 create policy freq_read       on financial_requests for select using (can_see_project(project_id));
 create policy freq_insert     on financial_requests for insert with check (requested_by = auth.uid() and status in ('draft','submitted') and (can_see_project(project_id)));
@@ -332,3 +404,4 @@ create policy audit_read      on audit_log    for select using (has_role('system
 revoke all on all tables in schema public from anon;
 revoke update, delete, truncate on audit_log from authenticated;
 grant select on public_projects, public_activities, public_publications to anon, authenticated;
+grant select on staff_directory to authenticated;
