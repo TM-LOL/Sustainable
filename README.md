@@ -49,3 +49,10 @@ Each page reads a JSON file in `data/`. Add a record to the list and the page, f
 
 ## Management Portal (separate application)
 The login-protected portal lives in `portal/` and is reached from the **Management Portal** button on the website. It has its own code, styles and configuration. See `portal/docs/ARCHITECTURE.md` for the technology comparison, the security model and the setup steps, and `portal/database/schema.sql` for the database. In its current "preview" mode nothing is protected: switch `mode` to `"live"` in `portal/assets/js/config.js` only after the Supabase backend is created. Never commit the service_role key or any password.
+
+## Financial records: conventions used in `data/grant-finances.json`
+- **Unplanned expenditure:** set `"unplanned": true` on a record that has no matching item in the approved budget. It is shown as "Unplanned Expenditure – Not Included in the Original Approved Proposal", separately from approved-budget utilization, and identified for financial review. It is not described as unauthorized.
+- **Corrected budget lines:** an item keeps its source values in `source` and the corrected amount in `amount`, with a `correction` note.
+- **Per diem review:** give each per diem record `person_days` and add a `per_diem_review` block (`approved_allocation`, `approved_basis`, `approved_rates`). If an official rate change is verified, record it in `per_diem_review.rate_revisions`, for example `[{"original":460,"revised":500,"from":"2025-01-01","to":"2025-12-31","period":"2025","source":"circular reference"}]`. The page then shows the original rate, the revised rate, the period, the expenditure at the revised rate and the difference attributable to the revision.
+- **Final financial report:** a `final_report` block with `"summary_basis": "final_report"` makes the project summary follow that report, and the Center's ledger total is shown beside it for reconciliation.
+- **Duplicates:** a possible duplicate is flagged with `review_note`, not deleted, until the transaction records confirm it.
