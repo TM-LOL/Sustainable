@@ -540,3 +540,6 @@ footer{background:linear-gradient(rgba(12,19,50,.95),rgba(12,19,50,.92)),url(../
 nav .portal-btn{display:inline-flex;align-items:center;gap:8px;margin-left:12px;padding:9px 14px;border-radius:6px;background:var(--gold);color:var(--navy-d);font-weight:800;font-size:12px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;border:2px solid var(--gold);transition:background .2s,color .2s}
 nav .portal-btn:hover,nav .portal-btn:focus-visible{background:#fff;border-color:#fff;color:var(--navy)}
 @media(max-width:1240px){nav .portal-btn{margin:12px 0 0;justify-content:center;padding:12px 14px}}
+.pbar span.unp{background:repeating-linear-gradient(45deg,#B8923A 0 6px,#e6d3a0 6px 12px)}
+.pbar{display:flex}
+.ft tr.unm th,.ft tr.unm td{background:#fff9ea}
