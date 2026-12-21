@@ -34,3 +34,24 @@ window.SP = window.SP || {};
     return `<svg class="donut" viewBox="0 0 140 140" role="img" aria-label="${SP.esc(desc || "No data")}"><circle cx="70" cy="70" r="${R}" fill="none" stroke="#e6e9f0" stroke-width="18"/>${arcs}<text x="70" y="68" text-anchor="middle" class="dv">${SP.esc(centerValue)}</text><text x="70" y="86" text-anchor="middle" class="dl">${SP.esc(centerLabel)}</text></svg>`;
   };
 })(window.SP);
+/* ---- toasts and dialogs ---- */
+(function (SP) {
+  SP.toast = (msg, kind) => {
+    let box = document.getElementById("toasts");
+    if (!box) { box = document.createElement("div"); box.id = "toasts"; box.setAttribute("aria-live", "polite"); document.body.appendChild(box); }
+    const t = document.createElement("div"); t.className = "toast " + (kind || ""); t.textContent = msg; box.appendChild(t);
+    setTimeout(() => t.remove(), kind === "err" ? 7000 : 3500);
+  };
+  /* Accessible dialog. opts: {title, body (html), confirm, cancel, field:{label,multiline,required,type}}  ->  Promise<{ok, value}> */
+  SP.dialog = opts => new Promise(res => {
+    const prev = document.activeElement, bd = document.createElement("div"); bd.className = "backdrop";
+    bd.innerHTML = `<div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlg-t"><h2 id="dlg-t">${SP.esc(opts.title)}</h2><div class="dlg-b">${opts.body || ""}${opts.field ? `<label for="dlg-f">${SP.esc(opts.field.label)}</label>${opts.field.multiline ? '<textarea id="dlg-f" rows="4"></textarea>' : `<input id="dlg-f" type="${opts.field.type || "text"}" autocomplete="off">`}` : ""}<p class="dlg-e" role="alert"></p></div><div class="dlg-a"><button type="button" class="btn ghost" id="dlg-c">${SP.esc(opts.cancel || "Cancel")}</button><button type="button" class="btn navy" id="dlg-ok">${SP.esc(opts.confirm || "OK")}</button></div></div>`;
+    document.body.appendChild(bd);
+    const q = s => bd.querySelector(s), close = v => { bd.remove(); document.removeEventListener("keydown", key); if (prev && prev.focus) prev.focus(); res(v); };
+    const ok = () => { const f = q("#dlg-f"), v = f ? f.value.trim() : ""; if (opts.field && opts.field.required && !v) { q(".dlg-e").textContent = "This field is required."; f.focus(); return; } if (opts.validate) { const m = opts.validate(v); if (m) { q(".dlg-e").textContent = m; return; } } close({ ok: true, value: v }); };
+    const key = e => { if (e.key === "Escape") close({ ok: false }); };
+    document.addEventListener("keydown", key); q("#dlg-ok").onclick = ok; q("#dlg-c").onclick = () => close({ ok: false });
+    bd.addEventListener("click", e => { if (e.target === bd) close({ ok: false }); });
+    (q("#dlg-f") || q("#dlg-ok")).focus();
+  });
+})(window.SP);

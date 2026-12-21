@@ -14,9 +14,12 @@
     { id: "tasks", label: "Tasks", icon: "tasks", phase: 5, roles: ALL, about: ["Create and assign tasks with deadlines", "Progress tracking, reminders and overdue tasks"] },
     { id: "reports", label: "Reports", icon: "chart", phase: 6, roles: ["system_admin", "director", "research_coordinator", "finance_officer"], about: ["Annual, project, financial, research output, consultancy, engagement and facilities reports", "PDF and Excel export"] },
     { id: "documents", label: "Documents", icon: "file", phase: 3, roles: ALL, about: ["Central storage for proposals, approved budgets, agreements, reports and templates", "Search, filtering and access permissions"] },
-    { id: "admin", label: "Administration", icon: "shield", phase: 2, roles: ["system_admin"], about: ["User management, role assignment and permissions", "Activity and audit logs, system configuration, backups"] }
+    { id: "admin", label: "Administration", icon: "shield", phase: 2, roles: ["system_admin", "director"], about: ["User management, role assignment and permissions", "Activity and audit logs, system configuration, backups"] }
   ];
   const S = { who: null, snap: null, mod: "dashboard" };
+  const READY = { dashboard: true, projects: true, admin: true };
+  SP.ctx = () => ({ mode: C.mode, role: role(), userId: S.who && S.who.user ? S.who.user.id : null, snap: S.snap, profile: S.who && S.who.profile });
+  SP.refresh = async () => { try { S.snap = await SP.data.snapshot(SP.auth.client()); fillBell(); } catch (e) {} };
   const initials = s => String(s || "?").replace(/^(Dr|Mr|Mrs|Ms|Prof)\.?\s+/i, "").split(/\s+/).map(x => x[0]).slice(0, 2).join("").toUpperCase();
   const mount = h => { root.innerHTML = h; };
 
@@ -47,7 +50,7 @@ ${pv ? `<div class="pv" role="note"><b>Design preview.</b> No sign-in is enforce
   const role = () => (S.who && S.who.profile && S.who.profile.role) || "staff";
   const allowed = md => role() === "preview" || md.roles.includes(role());
   function nav() {
-    return MODS.filter(allowed).map(md => `<li><a href="#/${md.id}" class="${S.mod === md.id ? "on" : ""}${md.phase > 2 || (md.id === "admin") ? " soon" : ""}" ${S.mod === md.id ? 'aria-current="page"' : ""} data-m="${md.id}" title="${esc(md.label)}">${icon(md.icon)}<span class="nl">${esc(md.label)}</span>${md.id !== "dashboard" ? `<em class="ph">Phase ${md.phase}</em>` : ""}</a></li>`).join("");
+    return MODS.filter(allowed).map(md => `<li><a href="#/${md.id}" class="${S.mod === md.id ? "on" : ""}${READY[md.id] ? "" : " soon"}" ${S.mod === md.id ? 'aria-current="page"' : ""} data-m="${md.id}" title="${esc(md.label)}">${icon(md.icon)}<span class="nl">${esc(md.label)}</span>${READY[md.id] ? "" : `<em class="ph">Phase ${md.phase}</em>`}</a></li>`).join("");
   }
   function showApp() {
     const p = S.who.profile, nm = p.full_name || "User";
@@ -55,7 +58,7 @@ ${pv ? `<div class="pv" role="note"><b>Design preview.</b> No sign-in is enforce
 <div class="main"><header class="top"><button type="button" class="icon-btn burger" id="burger" aria-label="Open the menu">${icon("menu")}</button>
 <div class="search" role="search"><label class="sr" for="gs">Search projects</label><span class="si">${icon("search", 18)}</span><input id="gs" type="search" placeholder="Search projects by title, reference or investigator" autocomplete="off"><div id="gsr" class="gsr" hidden></div></div>
 <div class="top-r"><div class="wrap"><button type="button" class="icon-btn" id="bell" aria-haspopup="true" aria-expanded="false" aria-label="Notifications">${icon("bell")}<span class="badge" id="bb" hidden></span></button><div class="pop" id="bp" hidden></div></div>
-<div class="wrap"><button type="button" class="usr" id="usr" aria-haspopup="true" aria-expanded="false"><span class="av">${esc(initials(nm))}</span><span class="un"><b>${esc(nm)}</b><small>${esc(ROLE[p.role] || p.role)}</small></span></button><div class="pop" id="up" hidden><div class="pi"><b>${esc(nm)}</b><small>${esc(ROLE[p.role] || p.role)}</small></div><button type="button" class="pbtn" id="out">${icon("logout", 16)} ${C.mode === "live" ? "Sign out" : "Exit preview"}</button></div></div></div></header>
+<div class="wrap"><button type="button" class="usr" id="usr" aria-haspopup="true" aria-expanded="false"><span class="av">${esc(initials(nm))}</span><span class="un"><b>${esc(nm)}</b><small>${esc(ROLE[p.role] || p.role)}</small></span></button><div class="pop" id="up" hidden><div class="pi"><b>${esc(nm)}</b><small>${esc(ROLE[p.role] || p.role)}</small></div>${C.mode === "live" ? `<button type="button" class="pbtn" id="pw">${icon("lock", 16)} Change password</button>` : ""}<button type="button" class="pbtn" id="out">${icon("logout", 16)} ${C.mode === "live" ? "Sign out" : "Exit preview"}</button></div></div></div></header>
 ${C.mode !== "live" ? '<div class="pvbar" role="note"><b>Design preview.</b> Sign-in is not enforced. Figures come from data that is already public on the website. Do not use this mode for real work.</div>' : ""}
 <main id="view" tabindex="-1"><p class="loading">Loading…</p></main></div></div>`);
     wire();
@@ -67,7 +70,8 @@ ${C.mode !== "live" ? '<div class="pvbar" role="note"><b>Design preview.</b> Sig
     $("burger").onclick = () => app.classList.toggle("open"); $("scrim").onclick = () => app.classList.remove("open");
     $("bell").onclick = e => { e.stopPropagation(); const o = $("bp").hidden; closeAll(); $("bp").hidden = !o; $("bell").setAttribute("aria-expanded", String(o)); };
     $("usr").onclick = e => { e.stopPropagation(); const o = $("up").hidden; closeAll(); $("up").hidden = !o; $("usr").setAttribute("aria-expanded", String(o)); };
-    $("out").onclick = async () => { await SP.auth.signOut(); S.who = null; S.snap = null; loginView(); };
+    $("out").onclick = async () => { stopIdle(); await SP.auth.signOut(); S.who = null; S.snap = null; loginView(); };
+    if ($("pw")) $("pw").onclick = changePassword;
     document.addEventListener("click", e => { if (!e.target.closest(".wrap,.search")) closeAll(); });
     document.addEventListener("keydown", e => { if (e.key === "Escape") { closeAll(); app.classList.remove("open"); } });
     $("gs").oninput = e => search(e.target.value);
@@ -86,16 +90,29 @@ ${C.mode !== "live" ? '<div class="pvbar" role="note"><b>Design preview.</b> Sig
     document.getElementById("bp").innerHTML = `<div class="pi"><b>Notifications</b></div>${al.length ? `<ul class="pl">${al.map(a => `<li class="${a.level}">${esc(a.text)}</li>`).join("")}</ul>` : '<p class="gsn">No notifications.</p>'}`;
   }
   function route() {
-    const id = (location.hash.match(/^#\/(\w+)/) || [0, "dashboard"])[1], md = MODS.find(m => m.id === id && allowed(m)) || MODS[0];
+    const parts = location.hash.replace(/^#\//, "").split("/").filter(Boolean), id = parts[0] || "dashboard", md = MODS.find(m => m.id === id && allowed(m)) || MODS[0];
     S.mod = md.id; const v = document.getElementById("view"); if (!v) return;
     document.querySelectorAll("#navl a").forEach(a => { const on = a.dataset.m === md.id; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
     document.title = md.label + " | SECoE Management Portal";
     if (md.id === "dashboard") v.innerHTML = S.snap ? SP.views.dashboard(S.snap) : '<p class="loading">Loading…</p>';
+    else if (SP.mods && SP.mods[md.id]) { if (!S.snap) { v.innerHTML = '<p class="loading">Loading…</p>'; return; } SP.mods[md.id].render(v, md.id === parts[0] ? parts.slice(1) : []); }
     else v.innerHTML = `<div class="page-head"><h1>${esc(md.label)}</h1></div><section class="card soonc"><span class="chip">Planned for Phase ${md.phase}</span><h2>This module is not built yet</h2><p>The portal is being delivered in stages. This module will provide:</p><ul>${md.about.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>`;
     v.focus({ preventScroll: true }); window.scrollTo(0, 0);
   }
+  const PW = [[/.{10,}/, "at least 10 characters"], [/[A-Z]/, "a capital letter"], [/[a-z]/, "a small letter"], [/\d/, "a number"], [/[^A-Za-z0-9]/, "a special character"]];
+  async function changePassword() {
+    closeAll();
+    const r = await SP.dialog({ title: "Change your password", body: "<p>Use at least 10 characters with a capital letter, a small letter, a number and a special character.</p>", confirm: "Change password", field: { label: "New password", type: "password", required: true },
+      validate: v => { const miss = PW.filter(x => !x[0].test(v)).map(x => x[1]); return miss.length ? "The password needs " + miss.join(", ") + "." : ""; } });
+    if (!r.ok) return;
+    try { await SP.api.account.setPassword(r.value); SP.toast("Your password has been changed", "ok"); } catch (e) { SP.toast(e.message, "err"); }
+  }
+  let idleT = null, idleOn = false;
+  const idleBump = () => { clearTimeout(idleT); idleT = setTimeout(async () => { stopIdle(); await SP.auth.signOut(); S.who = null; S.snap = null; loginView("You were signed out after " + (C.idleMinutes || 30) + " minutes of inactivity.", "ok"); }, (C.idleMinutes || 30) * 60000); };
+  function startIdle() { if (C.mode !== "live" || idleOn) return; idleOn = true; ["mousemove", "keydown", "click", "touchstart", "scroll"].forEach(e => document.addEventListener(e, idleBump, { passive: true })); idleBump(); }
+  function stopIdle() { idleOn = false; clearTimeout(idleT); ["mousemove", "keydown", "click", "touchstart", "scroll"].forEach(e => document.removeEventListener(e, idleBump)); }
   async function enter(who) {
-    S.who = who; showApp(); window.addEventListener("hashchange", route); route();
+    S.who = who; showApp(); startIdle(); window.removeEventListener("hashchange", route); window.addEventListener("hashchange", route); route();
     try { S.snap = await SP.data.snapshot(SP.auth.client()); } catch (e) { S.snap = null; }
     if (!S.snap) { document.getElementById("view").innerHTML = '<p class="empty">The data could not be loaded. Please refresh the page or contact the system administrator.</p>'; return; }
     fillBell(); route();

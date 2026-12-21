@@ -9,5 +9,6 @@ window.PORTAL_CONFIG = {
   mode: "preview",
   supabaseUrl: "",       // for example https://abcdxyz.supabase.co
   supabaseAnonKey: "",   // the public anon key (Project Settings > API)
+  idleMinutes: 30,       // live mode signs the user out after this many minutes without activity
   dataBase: "../data/"   // preview mode reads the website's public data files from here
 };

@@ -9,10 +9,15 @@
     const get = async f => { try { const r = await fetch(C.dataBase + f, { cache: "no-cache" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
     const [ig, ex, co, tt, ce, inf, fin, pubs] = await Promise.all(["internal-grants.json", "external-projects.json", "consultancy-projects.json", "technology-transfer.json", "community-engagement.json", "infrastructure.json", "grant-finances.json", "publications.json"].map(get));
     const projects = [];
-    ((ig && ig.years) || []).forEach(y => (y.projects || []).forEach(p => projects.push({ id: p.id, category: "internal", title: p.title, ref: p.ref, pi: p.pi, status: p.status || "unspecified" })));
-    ((ex && ex.projects) || []).forEach(p => projects.push({ id: p.id, category: "external", title: p.title, ref: p.code, pi: p.pi, status: p.status || "unspecified", deadline: p.deadline }));
-    ((co && co.projects) || []).forEach(p => projects.push({ id: p.id, category: "consultancy", title: p.title, ref: p.client, pi: p.pi, status: p.status || "unspecified" }));
-    ((tt && tt.projects) || []).forEach(p => projects.push({ id: p.id, category: "transfer", title: p.title, ref: p.year, pi: p.pi, status: p.status || "unspecified" }));
+    const ROLE = { "Co-Principal Investigators": "co_pi", "Co-Investigators": "co_investigator", "Co-Investigators and Members": "co_investigator" };
+    ((ig && ig.years) || []).forEach(y => (y.projects || []).forEach(p => projects.push({ id: p.id, category: "internal", title: p.title, ref: p.ref, pi: p.pi, status: p.status || "unspecified", year: y.year,
+      team: (p.team || []).flatMap(g => g.names.map(n => ({ name: n, role: ROLE[g.role] || "member" }))) })));
+    ((ex && ex.projects) || []).forEach(p => projects.push({ id: p.id, category: "external", title: p.title, ref: p.code, pi: p.pi, status: p.status || "unspecified", deadline: p.deadline, start: p.grant_date, topic: p.topic,
+      team: (p.coinv || []).map(n => ({ name: n, role: "co_investigator" })), partners: p.institutions }));
+    ((co && co.projects) || []).forEach(p => projects.push({ id: p.id, category: "consultancy", title: p.title, ref: null, pi: p.pi, status: p.status || "unspecified", start: p.grant_date, funding: "Client: " + p.client,
+      team: (p.experts || []).map(n => ({ name: n, role: "member" })) }));
+    ((tt && tt.projects) || []).forEach(p => projects.push({ id: p.id, category: "transfer", title: p.title, ref: null, pi: p.pi, status: p.status || "tbc", year: p.year,
+      team: (p.copi || []).map(x => ({ name: x.name + (x.affiliation ? " (" + x.affiliation + ")" : ""), role: "co_pi" })).concat((p.members || []).map(x => ({ name: x.name + (x.affiliation ? " (" + x.affiliation + ")" : ""), role: "member" }))) }));
     const title = id => (projects.find(p => p.id === id) || {}).title || id;
     const finance = ((fin && fin.finances) || []).map(f => {
       const recs = f.records || [], items = (f.budget || []).filter(g => !g.outside_total).reduce((t, g) => t + sumAmt(g.items, "amount"), 0), rp = f.reported_perdiem,
