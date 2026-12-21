@@ -11,7 +11,9 @@
 | Dashboard (13 indicators, status chart, finance summary, recent activity, deadlines, approvals, documents, alerts) | Done |
 | Database schema with roles, row level security, locked budget baseline, request checks and audit log | Done and tested against PostgreSQL 16 |
 | Real sign-in, user accounts and live data | **Needs the backend to be created (section 5)** |
-| Project, finance, facilities, tasks, reports and document modules | Not built (Phases 3 to 6) |
+| Administration: user accounts, roles, activation, audit log (Phase 2) | Built; needs the backend |
+| Projects: list, search, records, team, themes, milestones, public release workflow (Phase 3) | Built; needs the backend. Document attachments are still to do |
+| Finance, facilities, tasks, reports and document modules | Not built (Phases 4 to 6) |
 
 Until the backend exists, the portal runs in **design preview** mode. In that mode nothing is protected, and the dashboard only shows data that is already public on the website. It is for design review, not for real work.
 
@@ -55,7 +57,8 @@ Staff ──► GitHub Pages: /portal/ (static app, holds only the public anon k
 5. In the SQL Editor make that account an active administrator:
    `update profiles set role = 'system_admin', active = true where email = 'you@aastu.edu.et';`
 6. **Project Settings > API**: copy the Project URL and the **anon** key into `portal/assets/js/config.js` and change `mode` to `"live"`. Never copy the service_role key.
-7. Commit, open `/portal/`, and sign in. Add the other users the same way (steps 4 and 5), choosing a role for each.
+7. Commit, open `/portal/`, and sign in. Add the other users in **Authentication > Users**, then activate them and choose a role in the portal under **Administration**.
+7a. To load the 33 projects already shown on the website, run `portal/database/import_projects.sql` once in the SQL Editor. Records are imported as *internal only*; nothing becomes public until a reviewer approves it. Financial data is not imported.
 8. Turn on backups (Supabase paid plan: daily backups). Test a restore before holding real records.
 
 ## 6. Security rules built into the schema
@@ -74,8 +77,8 @@ Staff ──► GitHub Pages: /portal/ (static app, holds only the public anon k
 | Phase | Scope | State |
 |---|---|---|
 | 1 | Public site kept, portal button, login page, separate app | Done |
-| 2 | Real sign-in, users, roles, dashboard on live data | Code and schema ready; needs the backend (section 5) |
-| 3 | Projects, research, documents | Not started |
+| 2 | Real sign-in, users, roles, dashboard on live data | Built and tested; needs the backend (section 5) |
+| 3 | Projects, research, documents | Projects built and tested (documents and the research module to follow) |
 | 4 | Finance: baseline, requests, approvals, expenditure, liquidation | Not started (data model ready) |
 | 5 | Facilities and assets, community engagement, tasks | Not started |
 | 6 | Reports and analytics, PDF and Excel export | Not started |
