@@ -552,3 +552,31 @@ nav .portal-btn{display:inline-flex;align-items:center;gap:7px;margin-left:10px;
 nav .portal-btn span{display:block;max-width:6.4em}
 nav .portal-btn svg{width:15px;height:15px;flex:0 0 auto}
 @media(max-width:1240px){nav .portal-btn{margin:12px 0 0;padding:12px 14px;font-size:12px;justify-content:center;white-space:nowrap}nav .portal-btn span{max-width:none}}
+
+/* ===== Welcome overlay (shown above the homepage on a first visit) ===== */
+html.welcome-open{overflow:hidden}
+#welcome{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:20px;overflow:auto;opacity:0;transition:opacity .3s ease;
+ background:radial-gradient(ellipse at center,rgba(18,28,66,.06) 0%,rgba(18,28,66,.45) 100%),url(images/welcome.webp) center 30%/cover no-repeat,url(images/welcome.jpg) center 30%/cover no-repeat,url(images/hero.jpg) center 30%/cover no-repeat,#121c42}
+#welcome.on{opacity:1}
+.wl-panel{position:relative;width:min(760px,100%);padding:clamp(24px,4vw,44px);border-radius:14px;color:#1B2A5E;
+ background:rgba(255,255,255,0.25);backdrop-filter:blur(4px) brightness(1.25);-webkit-backdrop-filter:blur(4px) brightness(1.25);border:1px solid rgba(255,255,255,.35)}
+.wl-panel b,.wl-panel span,.wl-panel h2,.wl-panel p{color:#1B2A5E}
+/* a soft white halo around the lettering keeps navy text legible where the photograph behind the glass is dark */
+.wl-panel h2,.wl-panel p,.wl-id div{text-shadow:0 0 3px rgba(255,255,255,.95),0 0 10px rgba(255,255,255,.75),0 0 22px rgba(255,255,255,.45)}
+.wl-id{display:flex;align-items:center;gap:14px;padding-right:44px;margin-bottom:18px}
+.wl-id img{flex:0 0 auto;width:60px;height:auto;background:#fff;border-radius:8px;padding:4px}
+.wl-id b{display:block;font-size:clamp(15px,2vw,18px);line-height:1.25;font-weight:800}.wl-id span{display:block;font-size:clamp(12.5px,1.7vw,14.5px);font-weight:600;margin-top:2px}
+.wl-panel h2{margin:0 0 14px;padding-top:14px;border-top:4px solid #B8923A;font-size:clamp(28px,4.6vw,44px);line-height:1.12;letter-spacing:-.015em;font-weight:800}
+.wl-panel p{margin:0 0 12px;font-size:clamp(16px,2vw,18px);line-height:1.6;font-weight:600}.wl-panel .wl-lead{font-size:clamp(17px,2.2vw,20px);font-weight:700}
+.wl-act{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.wl-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:8px;font:700 15.5px/1.2 inherit;cursor:pointer;border:2px solid transparent;transition:background .2s,color .2s,transform .15s;text-shadow:none}
+.wl-btn.gold{background:#B8923A;border-color:#B8923A;color:#121c42}.wl-btn.gold:hover{background:#cfa94d;border-color:#cfa94d}
+.wl-btn.navy{background:#1B2A5E;border-color:#1B2A5E;color:#fff}.wl-btn.navy:hover{background:#121c42;border-color:#121c42}
+.wl-btn:hover{transform:translateY(-1px)}
+.wl-btn:focus-visible,.wl-x:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #1B2A5E}
+.wl-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.35);color:#1B2A5E;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center;text-shadow:none}
+.wl-x:hover{background:rgba(255,255,255,.6)}
+@media(max-width:560px){.wl-act{flex-direction:column}.wl-btn{width:100%}.wl-id img{width:52px}}
+@media(max-height:560px){#welcome{place-items:start center}}
+@media(prefers-reduced-motion:reduce){#welcome,.wl-btn{transition:none}.wl-btn:hover{transform:none}}
+@media print{#welcome{display:none!important}}
